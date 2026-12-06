@@ -1,0 +1,4 @@
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at hallway end", "preference_verdict": "FAIL at circulation", "chars": 5480}
+{"verdict": "FAIL at unit access", "first_failure": "unit access", "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 5909}
+{"verdict": "FAIL at unit access", "first_failure": "unit access", "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 5909}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 6220}

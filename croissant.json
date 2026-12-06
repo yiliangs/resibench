@@ -1,0 +1,671 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "sc": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "dct": "http://purl.org/dc/terms/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "ResiBench",
+  "description": "Runs of three coding agents on a whole-floor residential layout benchmark, in every batch of the paper: one row per run with its verdicts under the freeze-18 grader, and per run the answer, the grade and the files the agent wrote; the grades of the built plan of each floor; the rules of rule sets v1 and v2. The data is released under CC BY 4.0; the code in code/ (the grader, the harness and the number scripts) under the MIT licence.",
+  "url": "https://github.com/yiliangs/resibench",
+  "version": "1.0.0",
+  "license": [
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://opensource.org/license/mit"
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "runs.jsonl",
+      "name": "runs.jsonl",
+      "contentUrl": "runs.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "61077d8299af177e9d929c815e868bc9876b1e32d06a73cfcbfc95a778fe46a6"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "run-files",
+      "name": "run-files",
+      "encodingFormat": "application/json",
+      "includes": "runs/**/*"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "built-grades",
+      "name": "built-grades",
+      "encodingFormat": "application/json",
+      "includes": "built/*.json"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "prompts",
+      "name": "prompts",
+      "encodingFormat": "text/markdown",
+      "includes": "prompts/**/*.md"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "instances",
+      "name": "instances",
+      "encodingFormat": "application/json",
+      "includes": "instances/*.json"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "built-plans",
+      "name": "built-plans",
+      "encodingFormat": "application/json",
+      "includes": "instances/answers/*.json"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "rules",
+      "name": "rules",
+      "encodingFormat": "text/tab-separated-values",
+      "includes": "rules/*.tsv"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "code",
+      "name": "code",
+      "encodingFormat": "text/plain",
+      "includes": "code/**/*"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "runs",
+      "name": "runs",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "runs/batch",
+          "name": "batch",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.batch"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/vendor",
+          "name": "vendor",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.vendor"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/model",
+          "name": "model",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.model"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/agent_version",
+          "name": "agent_version",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.agent_version"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/effort",
+          "name": "effort",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.effort"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/cell",
+          "name": "cell",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.cell"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/prompt",
+          "name": "prompt",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.prompt"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/mode",
+          "name": "mode",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.mode"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/grader",
+          "name": "grader",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.grader"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/floor_id",
+          "name": "floor_id",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.floor_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/attempt",
+          "name": "attempt",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.attempt"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/date",
+          "name": "date",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.date"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/wall_s",
+          "name": "wall_s",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.wall_s"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/timed_out",
+          "name": "timed_out",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.timed_out"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/exit_code",
+          "name": "exit_code",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.exit_code"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/output_found",
+          "name": "output_found",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.output_found"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/grader_calls",
+          "name": "grader_calls",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.grader_calls"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/grade_freeze",
+          "name": "grade_freeze",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.grade_freeze"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/ruleset",
+          "name": "ruleset",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.ruleset"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/verdict",
+          "name": "verdict",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.verdict"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/first_failure",
+          "name": "first_failure",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.first_failure"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/practice_verdict",
+          "name": "practice_verdict",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.practice_verdict"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/practice_first_failure",
+          "name": "practice_first_failure",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.practice_first_failure"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/practice_rules_broken",
+          "name": "practice_rules_broken",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.practice_rules_broken"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/preference_verdict",
+          "name": "preference_verdict",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.preference_verdict"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/preference_first_failure",
+          "name": "preference_first_failure",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.preference_first_failure"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/architect_verdict",
+          "name": "architect_verdict",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.architect_verdict"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/architect_first_failure",
+          "name": "architect_first_failure",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.architect_first_failure"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/format_error",
+          "name": "format_error",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.format_error"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/repeated_points",
+          "name": "repeated_points",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.repeated_points"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/format",
+          "name": "format",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.format"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/usage",
+          "name": "usage",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.usage"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/freeze",
+          "name": "freeze",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.freeze"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/vendor_part",
+          "name": "vendor_part",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.vendor_part"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/instrument_sha256",
+          "name": "instrument_sha256",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.instrument_sha256"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/prompt_sha256",
+          "name": "prompt_sha256",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.prompt_sha256"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/vendor_sha256",
+          "name": "vendor_sha256",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.vendor_sha256"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/flags",
+          "name": "flags",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.flags"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "runs/path",
+          "name": "path",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "runs.jsonl"
+            },
+            "extract": {
+              "jsonPath": "$.path"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

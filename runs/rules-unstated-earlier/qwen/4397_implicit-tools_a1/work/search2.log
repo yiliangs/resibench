@@ -1,0 +1,65 @@
+start 435.844
+best 435.844
+{'south_split': 9.1, 'cs_y': 9.9, 'm1': 20.625, 'm2': 29.025, 'l2': 34.225, 'n_split': 7.675, 'u6_liv': 49.0, 'u4_liv': 49.125, 'u1_f': 0.439, '_sy0': 23.813, '_sy1': 24.813, '_bz': 22.473, '_hy': 32.625, '_by': 31.625, '_sz': 30.645, '_k6': 44.226, '_b6': 46.536, '_b1': 42.22, '_b2': 45.61, '_b4': 43.925, '_k4': 47.419}
+uNone corridor    9.69
+uNone corridor   23.40
+uNone corridor   11.69
+u2 living     13.40
+u2 bedroom    17.28
+u2 bedroom     8.82
+u2 kitchen    11.33
+u2 bathroom    2.94
+u2 corridor    6.07
+u2 storeroom   6.26
+u3 kitchen    25.68
+u3 bathroom    5.29
+u3 corridor    9.78
+u3 bedroom    11.73
+u3 living     25.68
+u0 bedroom    11.24
+u0 bedroom    11.27
+u0 living     28.46
+u0 kitchen    19.48
+u0 bedroom    10.73
+u0 bathroom    4.79
+u0 storeroom   3.80
+u0 corridor   11.26
+u1 corridor   10.91
+u1 corridor    4.52
+u1 living     31.45
+u1 bedroom    11.28
+u1 bedroom    17.91
+u1 bedroom    16.21
+u1 kitchen    31.45
+u1 bathroom    3.97
+u1 storeroom   5.16
+u5 corridor    6.67
+u5 kitchen     8.08
+u5 storeroom   3.14
+u5 bathroom    3.95
+u5 living     15.70
+u5 bedroom    15.67
+u6 corridor   15.57
+u6 kitchen     6.73
+u6 bathroom    5.86
+u6 storeroom   6.26
+u6 bedroom    10.57
+u6 bedroom    10.56
+u6 bedroom    10.51
+u6 living     23.44
+u6 storeroom   3.34
+u4 corridor   12.08
+u4 bathroom    5.37
+u4 kitchen     6.45
+u4 storeroom   3.05
+u4 bedroom    10.51
+u4 bedroom    11.07
+u4 living     16.16
+unit 0: 101.02 target 101 diff +0.02
+unit 1: 132.85 target 101 diff +31.85
+unit 2:  66.10 target 65 diff +1.10
+unit 3:  78.15 target 53 diff +25.15
+unit 4:  64.69 target 65 diff -0.31
+unit 5:  53.21 target 53 diff +0.21
+unit 6:  92.83 target 93 diff -0.17
+public 44.78 dup {26: [(3, 'kitchen'), (3, 'living')], 7: [(1, 'living'), (1, 'kitchen')]}

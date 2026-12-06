@@ -1,0 +1,4 @@
+{"verdict": "FAIL at window wall", "first_failure": "window wall", "practice_verdict": "FAIL at glazing area", "preference_verdict": "FAIL at living split", "chars": 6424}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at hallway end", "preference_verdict": "PASS", "chars": 6591}
+{"verdict": "FAIL at room minimum", "first_failure": "room minimum", "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 6591}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 6591}

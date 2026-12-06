@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="1080" viewBox="0 0 880 1080">
+<rect width="880" height="1080" fill="white"/>
+<polygon points="117.6,514.8 62.8,535.6 24.0,432.0 78.8,411.2 16.8,246.8 6.4,250.8 0.0,233.6 247.2,141.2 432.4,71.6 438.8,88.4 424.8,94.0 486.4,258.0 541.2,237.6 580.0,341.2 525.2,361.6 546.8,419.6 595.6,549.6 597.2,548.8 609.2,580.8 630.8,638.8 684.8,618.4 722.8,720.0 668.8,740.0 731.6,907.6 732.0,907.6 737.6,922.4 505.2,1009.6 317.2,1080.0 311.6,1064.8 322.8,1060.8 262.8,900.4 261.2,896.4 206.4,917.2 167.6,813.2 221.6,792.8 180.8,684.0" fill="#eeeeee" stroke="#333" stroke-width="12.0"/>
+<polygon points="374.0,559.6 357.6,515.6 416.0,493.6 420.4,504.8 546.0,458.0 581.6,552.4 456.0,599.6 461.2,613.6 403.6,635.2 385.6,587.6 381.2,589.2 381.2,588.4 370.4,592.4 360.4,565.2 368.0,562.4 368.0,562.0" fill="#999" stroke="#555" stroke-width="2"/>
+<polyline points="307.2,874.0 240.4,696.4" fill="none" stroke="#222" stroke-width="6.0" stroke-linejoin="miter"/>
+<polyline points="195.6,576.4 128.4,396.8" fill="none" stroke="#222" stroke-width="6.0" stroke-linejoin="miter"/>
+<polyline points="307.2,874.0 722.8,718.0" fill="none" stroke="#222" stroke-width="6.0" stroke-linejoin="miter"/>
+<polyline points="128.4,396.8 544.0,240.8" fill="none" stroke="#222" stroke-width="6.0" stroke-linejoin="miter"/>
+<polyline points="192.4,714.4 403.6,635.2" fill="none" stroke="#222" stroke-width="6.0" stroke-linejoin="miter"/>
+<polyline points="147.2,594.4 357.6,515.6" fill="none" stroke="#222" stroke-width="6.0" stroke-linejoin="miter"/>
+<polyline points="374.0,559.6 357.6,515.6 416.0,493.6 420.4,504.8 546.0,458.0 581.6,552.4 456.0,599.6 461.2,613.6 403.6,635.2 385.6,587.6 381.2,589.2 381.2,588.4 370.4,592.4 360.4,565.2 368.0,562.4 368.0,562.0 374.0,559.6" fill="none" stroke="#222" stroke-width="6.0" stroke-linejoin="miter"/>
+<polyline points="542.0,987.6 476.0,811.6" fill="none" stroke="#222" stroke-width="4.0" stroke-linejoin="miter"/>
+<polyline points="287.6,933.6 492.8,856.8" fill="none" stroke="#222" stroke-width="4.0" stroke-linejoin="miter"/>
+<polyline points="478.4,1011.6 429.2,880.4" fill="none" stroke="#222" stroke-width="4.0" stroke-linejoin="miter"/>
+<polyline points="492.8,856.8 674.4,788.8" fill="none" stroke="#888" stroke-width="1" stroke-dasharray="4,3"/>
+<polyline points="297.6,336.0 228.8,152.4" fill="none" stroke="#222" stroke-width="4.0" stroke-linejoin="miter"/>
+<polyline points="75.2,368.4 280.8,291.2" fill="none" stroke="#222" stroke-width="4.0" stroke-linejoin="miter"/>
+<polyline points="217.2,315.2 165.2,176.4" fill="none" stroke="#222" stroke-width="4.0" stroke-linejoin="miter"/>
+<polyline points="280.8,291.2 464.4,222.4" fill="none" stroke="#888" stroke-width="1" stroke-dasharray="4,3"/>
+<polyline points="360.0,855.2 293.2,676.8" fill="none" stroke="#222" stroke-width="4.0" stroke-linejoin="miter"/>
+<polyline points="340.4,802.8 692.4,670.8" fill="none" stroke="#222" stroke-width="4.0" stroke-linejoin="miter"/>
+<polyline points="409.2,712.8 382.8,642.8" fill="none" stroke="#222" stroke-width="4.0" stroke-linejoin="miter"/>
+<polyline points="319.2,746.8 409.2,712.8" fill="none" stroke="#222" stroke-width="4.0" stroke-linejoin="miter"/>
+<polyline points="400.8,690.4 610.4,612.0" fill="none" stroke="#888" stroke-width="1" stroke-dasharray="4,3"/>
+<polyline points="248.0,556.8 181.6,379.6" fill="none" stroke="#222" stroke-width="4.0" stroke-linejoin="miter"/>
+<polyline points="200.4,429.6 552.4,297.6" fill="none" stroke="#222" stroke-width="4.0" stroke-linejoin="miter"/>
+<polyline points="338.0,523.2 311.2,452.0" fill="none" stroke="#222" stroke-width="4.0" stroke-linejoin="miter"/>
+<polyline points="221.2,485.6 311.2,452.0" fill="none" stroke="#222" stroke-width="4.0" stroke-linejoin="miter"/>
+<polyline points="319.6,474.4 529.6,395.6" fill="none" stroke="#888" stroke-width="1" stroke-dasharray="4,3"/>
+<circle cx="365.6" cy="579.6" r="20.0" fill="none" stroke="#06c" stroke-width="2"/>
+<circle cx="220.8" cy="703.6" r="18.0" fill="none" stroke="#c00" stroke-width="2"/>
+<circle cx="358.0" cy="907.2" r="16.0" fill="none" stroke="#06c" stroke-width="2"/>
+<circle cx="461.2" cy="868.8" r="16.0" fill="none" stroke="#06c" stroke-width="2"/>
+<circle cx="485.2" cy="836.0" r="16.0" fill="none" stroke="#06c" stroke-width="2"/>
+<circle cx="175.6" cy="584.0" r="18.0" fill="none" stroke="#c00" stroke-width="2"/>
+<circle cx="146.0" cy="341.6" r="16.0" fill="none" stroke="#06c" stroke-width="2"/>
+<circle cx="249.2" cy="303.2" r="16.0" fill="none" stroke="#06c" stroke-width="2"/>
+<circle cx="289.2" cy="313.6" r="16.0" fill="none" stroke="#06c" stroke-width="2"/>
+<circle cx="266.8" cy="686.4" r="18.0" fill="none" stroke="#c00" stroke-width="2"/>
+<circle cx="348.8" cy="825.2" r="16.0" fill="none" stroke="#06c" stroke-width="2"/>
+<circle cx="326.4" cy="765.2" r="16.0" fill="none" stroke="#06c" stroke-width="2"/>
+<circle cx="305.2" cy="709.2" r="14.0" fill="none" stroke="#06c" stroke-width="2"/>
+<circle cx="222.0" cy="566.8" r="18.0" fill="none" stroke="#c00" stroke-width="2"/>
+<circle cx="191.6" cy="406.0" r="16.0" fill="none" stroke="#06c" stroke-width="2"/>
+<circle cx="214.0" cy="465.6" r="16.0" fill="none" stroke="#06c" stroke-width="2"/>
+<circle cx="235.2" cy="522.0" r="14.0" fill="none" stroke="#06c" stroke-width="2"/>
+<circle cx="274.0" cy="614.0" r="3" fill="#ddd" stroke="#333"/>
+<text x="279.0" y="610.0" font-size="11" font-family="sans-serif">corr pub</text>
+<circle cx="261.2" cy="811.2" r="3" fill="#f4cccc" stroke="#333"/>
+<text x="266.2" y="807.2" font-size="11" font-family="sans-serif">corr u0</text>
+<circle cx="387.6" cy="986.0" r="3" fill="#f4cccc" stroke="#333"/>
+<text x="392.6" y="982.0" font-size="11" font-family="sans-serif">bedr u0</text>
+<circle cx="490.8" cy="947.2" r="3" fill="#f4cccc" stroke="#333"/>
+<text x="495.8" y="943.2" font-size="11" font-family="sans-serif">bath u0</text>
+<circle cx="606.8" cy="886.8" r="3" fill="#f4cccc" stroke="#333"/>
+<text x="611.8" y="882.8" font-size="11" font-family="sans-serif">livi u0</text>
+<circle cx="574.4" cy="800.4" r="3" fill="#f4cccc" stroke="#333"/>
+<text x="579.4" y="796.4" font-size="11" font-family="sans-serif">kitc u0</text>
+<circle cx="136.0" cy="478.0" r="3" fill="#fff2cc" stroke="#333"/>
+<text x="141.0" y="474.0" font-size="11" font-family="sans-serif">corr u3</text>
+<circle cx="120.8" cy="274.4" r="3" fill="#fff2cc" stroke="#333"/>
+<text x="125.8" y="270.4" font-size="11" font-family="sans-serif">bedr u3</text>
+<circle cx="223.6" cy="235.6" r="3" fill="#fff2cc" stroke="#333"/>
+<text x="228.6" y="231.6" font-size="11" font-family="sans-serif">bath u3</text>
+<circle cx="345.6" cy="190.0" r="3" fill="#fff2cc" stroke="#333"/>
+<text x="350.6" y="186.0" font-size="11" font-family="sans-serif">livi u3</text>
+<circle cx="379.2" cy="280.0" r="3" fill="#fff2cc" stroke="#333"/>
+<text x="384.2" y="276.0" font-size="11" font-family="sans-serif">kitc u3</text>
+<circle cx="300.0" cy="775.2" r="3" fill="#cce5ff" stroke="#333"/>
+<text x="305.0" y="771.2" font-size="11" font-family="sans-serif">corr u1</text>
+<circle cx="502.4" cy="767.6" r="3" fill="#cce5ff" stroke="#333"/>
+<text x="507.4" y="763.6" font-size="11" font-family="sans-serif">bedr u1</text>
+<circle cx="350.0" cy="692.4" r="3" fill="#cce5ff" stroke="#333"/>
+<text x="355.0" y="688.4" font-size="11" font-family="sans-serif">bath u1</text>
+<circle cx="480.0" cy="708.0" r="3" fill="#cce5ff" stroke="#333"/>
+<text x="485.0" y="704.0" font-size="11" font-family="sans-serif">livi u1</text>
+<circle cx="500.8" cy="627.2" r="3" fill="#cce5ff" stroke="#333"/>
+<text x="505.8" y="623.2" font-size="11" font-family="sans-serif">kitc u1</text>
+<circle cx="187.6" cy="475.6" r="3" fill="#d9ead3" stroke="#333"/>
+<text x="192.6" y="471.6" font-size="11" font-family="sans-serif">corr u2</text>
+<circle cx="345.2" cy="348.4" r="3" fill="#d9ead3" stroke="#333"/>
+<text x="350.2" y="344.4" font-size="11" font-family="sans-serif">bedr u2</text>
+<circle cx="280.0" cy="505.2" r="3" fill="#d9ead3" stroke="#333"/>
+<text x="285.0" y="501.2" font-size="11" font-family="sans-serif">bath u2</text>
+<circle cx="367.6" cy="408.0" r="3" fill="#d9ead3" stroke="#333"/>
+<text x="372.6" y="404.0" font-size="11" font-family="sans-serif">livi u2</text>
+<circle cx="436.4" cy="455.2" r="3" fill="#d9ead3" stroke="#333"/>
+<text x="441.4" y="451.2" font-size="11" font-family="sans-serif">kitc u2</text>
+</svg>

@@ -1,0 +1,6 @@
+{"verdict": "FAIL at unit access", "first_failure": "unit access", "practice_verdict": "PASS", "preference_verdict": "FAIL at corridor.width", "architect_verdict": "FAIL at arch.bedroom_entry", "chars": 16311}
+{"verdict": "FAIL at unit access", "first_failure": "unit access", "practice_verdict": "PASS", "preference_verdict": "FAIL at corridor.width", "architect_verdict": "FAIL at arch.bedroom_entry", "chars": 16311}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "FAIL at corridor.width", "architect_verdict": "FAIL at arch.bedroom_entry", "chars": 16325}
+{"verdict": "FAIL at unit access", "first_failure": "unit access", "practice_verdict": "PASS", "preference_verdict": "FAIL at storeroom.width", "architect_verdict": "FAIL at arch.bedroom_entry", "chars": 15897}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "FAIL at corridor.width", "architect_verdict": "FAIL at arch.bedroom_entry", "chars": 16111}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "FAIL at arch.bedroom_entry", "chars": 15503}

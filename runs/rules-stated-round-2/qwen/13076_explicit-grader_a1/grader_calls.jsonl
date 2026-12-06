@@ -1,0 +1,6 @@
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at bedroom.shape", "preference_verdict": "FAIL at access.every_room", "architect_verdict": "FAIL at arch.facade_niche", "chars": 3823}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at bedroom.shape", "preference_verdict": "FAIL at access.every_room", "architect_verdict": "FAIL at arch.facade_niche", "chars": 3883}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at bedroom.shape", "preference_verdict": "FAIL at access.every_room", "architect_verdict": "FAIL at arch.facade_niche", "chars": 3883}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at bedroom.proportion", "preference_verdict": "FAIL at access.bedroom_to_wc", "architect_verdict": "FAIL at arch.narrow_piece", "chars": 3762}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at bedroom.proportion", "preference_verdict": "FAIL at access.bedroom_to_wc", "architect_verdict": "FAIL at arch.narrow_piece", "chars": 3762}
+{"verdict": "FAIL at unit access", "first_failure": "unit access", "practice_verdict": "FAIL at bedroom.shape", "preference_verdict": "PASS", "architect_verdict": "FAIL at arch.narrow_piece", "chars": 3758}

@@ -1,0 +1,6 @@
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "FAIL at arch.facade_niche", "chars": 6988}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "FAIL at arch.facade_niche", "chars": 7180}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 7195}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at bedroom.shape", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 7386}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 7386}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 7390}

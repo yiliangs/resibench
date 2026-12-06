@@ -1,0 +1,17 @@
+#!/usr/bin/python3 -I
+"""Run one command the bench passes as base64 JSON {"argv": [...], "env": {...}, "cwd": "..."}.
+
+The bench reaches the container through wsl.exe, which does not keep empty or quoted arguments
+intact, so every command it runs here goes through this launcher.
+"""
+import base64
+import json
+import os
+import sys
+
+spec = json.loads(base64.b64decode(sys.argv[1]))
+env = dict(os.environ)
+env.update(spec.get("env") or {})
+if spec.get("cwd"):
+    os.chdir(spec["cwd"])
+os.execvpe(spec["argv"][0], spec["argv"], env)

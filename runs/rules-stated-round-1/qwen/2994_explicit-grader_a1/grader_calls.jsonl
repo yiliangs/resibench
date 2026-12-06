@@ -1,0 +1,3 @@
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 3706}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 3770}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 3770}

@@ -1,0 +1,188 @@
+{
+ "verdict": "FAIL at parse",
+ "first_failure": "parse",
+ "feasibility": "infeasible at parse",
+ "repairable_failures": [
+  "entrance door width",
+  "room door width"
+ ],
+ "checks": [
+  {
+   "check": "parse",
+   "status": "fail",
+   "detail": "walls[51]: path repeats a point"
+  },
+  {
+   "check": "programme",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "geometry admission",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "wall thickness",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "tiling",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "demising",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "unit access",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "entrance door width",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "room door width",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "corridor width",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "escape length",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "exit count",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "room minimum",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "window wall",
+   "status": "skip",
+   "detail": "parse failed"
+  }
+ ],
+ "practice_verdict": null,
+ "preference_verdict": null,
+ "format": {
+  "parse_error": "walls[51]: path repeats a point",
+  "converter_error": null
+ },
+ "practice_first_failure": null,
+ "practice": [
+  {
+   "check": "room proportion",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "kitchen area",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "bath area",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "angle regularity",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "corridor share",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "bath width",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "kitchen shape",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "glazing area",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "daylight reach",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "hallway end",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "storeroom ratio",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "area order",
+   "status": "skip",
+   "detail": "parse failed"
+  }
+ ],
+ "preference_first_failure": null,
+ "preference": [
+  {
+   "check": "circulation",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "bedroom entry",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "kitchen size",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "kitchen proportion",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "living split",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "bathroom count",
+   "status": "skip",
+   "detail": "parse failed"
+  },
+  {
+   "check": "bathroom facing",
+   "status": "skip",
+   "detail": "parse failed"
+  }
+ ]
+}

@@ -1,0 +1,2898 @@
+# Clauses: every rule, threshold, protocol number and decision that governs the benchmark, one entry
+# each (author decision, 2026-11-19). A clause changes only with a dated line in
+# records/history/decisions.md in the same push. Outcomes (task-spec, paper, status) cite a clause as
+# `clause:ID` or carry a machine copy; when they disagree, the clause wins. The numbered rules of
+# prompt_rules.md are R01 to R31 here, sentence for sentence, and are the only rule numbers (the parse
+# step has none: orchestrator ruling under delegated authority, agent judgment, 2026-11-20, because the
+# prompt is what a participant sees); `python _check/repo_check.py sync` writes
+# both, and its check compares every `code` reference with the constant it names (_check/repo_graph.py).
+# Fields: kind (code-rule, practice-rule, preference-rule, tolerance, protocol, label-rule; the
+# three rule kinds are the grader's three tiers, clause C-THREE-VERDICTS); check, the grader check;
+# label, the task-spec name; level (graded, lenient, reported); values, name = number, the unit in the
+# name's suffix (agent judgment: TOML has no unit type); code, one reference or one per value name;
+# basis; open, a known conflict that waits for a ruling; vendor, the one vendor whose adapter alone
+# the clause governs, hashed in that vendor's freeze part (harness/freeze.py; the first author, 2026-11-21).
+# A basis starting "unrecorded" names a value the repository gives no basis for.
+#
+# Rule sets (benchmark/tables.py RULESETS): ruleset, on every clause the verdicts read, lists the rule
+# sets it belongs to: f13, the rules of freeze 13, graded by grade.py's three tiers in their order;
+# v2, the table rule set; v2-example, the example cells of the test suite, never a rule of the
+# benchmark. grade.py grades f13 unless a caller names another (grade.RULESET). A table rule set
+# holds four tables, read in this order for each verdict: the floor rules (its code-rule clauses),
+# table 1 (room cells, room type by room type, then attribute), table 2 (link cells, the entrance
+# row first) and table 3 (unit cells, and its practice-rule and preference-rule clauses). Each
+# statement gets a status (pass, fail, skip, n/a or reported) and is a rule (its status enters the
+# verdict of its tier as that verdict's clause says, clauses V2-VERDICT-LAW, V2-VERDICT-PRACTICE and
+# V2-VERDICT-ARCHITECTS) or a preference (shown in the prompt, scored, never in a verdict; measure =
+# true reports it unscored), and its tier is
+# its source: 1 the law of the place, 2 built practice, 3 published standards beyond the local law,
+# 0 only for no requirement and an allowed link; a named check's tier is its kind's (code-rule 1,
+# practice-rule 2, preference-rule 3). The grader reads a cell's values from this file, so they
+# carry no code reference. A complete table rule set has one cell for every (room type,
+# attribute), every pair of room types and each entrance row (tables.totality_gaps). Every cell:
+# type, rule or preference; tier; ruleset; sentence, as the prompt shows it; source, optional, the
+# short citation in brackets; basis.
+# Room cell (kind = "room-cell"): room; attribute, one of size, width, proportion, shape, facade, or
+# a list; name, optional (the id is room.name, else room.attribute); types, the room types it reads
+# (default its room); applies, every, largest, others or any_one; absent = "fail" fails a unit with
+# none; condition, { room, count_min or count_max } or { zimmer_min or zimmer_max }; enclosure,
+# { state, by }; exempt, { area_below_m2 } or { cupboard = { short_max_m, side_share_min } }; test
+# of tables.TESTS ("none" for no requirement) with values, or tests = [{ test, values, condition }];
+# other, outdoor, net_excludes, excludes, the room types a test reads.
+# Link cell (kind = "link-cell"), a matrix cell: rooms, two room types, entrance and a room type (the
+# room the entrance door opens into) or "*" and "*" (every pair no cell names, allowed only), the id
+# a.b; value, required (a door or values.open_min_m of open boundary), allowed, own (the second room
+# joins no room but the first) or forbidden; condition, { room, count_min }. Or a graph test: test
+# of tables.LINK_TESTS, name (the id), values, roles (the room types each role reads).
+# Unit cell (kind = "unit-cell"): name (the id); check, a named check of grade.py, or test and values
+# as a room cell.
+
+[placeholders]
+# Prompt placeholders and the clause value a machine copy shows in their place.
+WALL_MAX = "R03.wall_max_m"
+
+[[clause]]
+id = "R01"
+kind = "code-rule"
+ruleset = ["f13", "v2-example"]
+check = "programme"
+level = "graded"
+sentence = "Programme: every unit has exactly its room count in the convention above, and its net floor area (rooms other than balconies) is within plus or minus 10 per cent of `net_area`. Every unit has at least one bathroom; a WC counts as a bathroom (BBV I s.9(1)). Every unit has at least one kitchen and at least one living room."
+values = { net_area_tol = 0.1 }
+code = "grade.PROG_TOL"
+basis = "ruling 2026-10-13 (exact room count, net area within plus or minus 10 per cent); BBV I s.9(1) for the bathroom (ruling 2026-10-19); a kitchen and a living room in every unit: author decision, 2026-11-18"
+
+[[clause]]
+id = "R02"
+kind = "code-rule"
+ruleset = ["f13", "v2", "v2-example"]
+check = "geometry admission"
+level = "graded"
+sentence = "Geometry: rooms, corridors are valid, non-overlapping polygons inside the outline and outside every core polygon."
+basis = "unrecorded: task-spec Section 4 calls it structural, no clause"
+
+[[clause]]
+id = "R03"
+kind = "code-rule"
+ruleset = ["f13", "v2", "v2-example"]
+check = "wall thickness"
+level = "graded"
+sentence = "Wall thickness: no wall and no facade is thicker than {{WALL_MAX}} m."
+values = { wall_max_m = 0.45 }
+code = "grade.WALL_MAX"
+basis = "author decision, 2026-11-15, accepted on the condition that the built Swiss floors carry walls that thick; the value is agent judgment he was shown: the smallest 0.05 m step at which every built floor of the first rerun150 draw passed the round trip, and every restated wall of the redraw meets it (benchmark/walls/DESIGN.md, Coverage)"
+
+[[clause]]
+id = "R04"
+kind = "code-rule"
+ruleset = ["f13", "v2", "v2-example"]
+check = "tiling"
+level = "graded"
+sentence = "Tiling: the rooms, corridors, cores, doors and walls cover at least 95 per cent of the outline. Floor that no label claims and no wall fills is unused, and so is wall drawn side by side or overlapping into a slab well over {{WALL_MAX}} m thick."
+values = { coverage_min = 0.95, coverage_sensitivity = 0.98 }
+code = { coverage_min = "grade.TILE_MIN", coverage_sensitivity = "grade.TILE_SENS" }
+basis = "ruling 2026-10-13; exact at 0.95 on the drawn walls, author decision, 2026-11-15; 0.98 is reported as a sensitivity; a legal junction of two walls is credited whole, so walls drawn side by side can hide a slab up to about 0.64 m (grade.WALL_OPEN_R), which the prompt's 'well over' covers: orchestrator ruling of 2026-11-15, agent judgment, accepted by the first author 2026-11-15 as reported"
+
+[[clause]]
+id = "R05"
+kind = "code-rule"
+ruleset = ["f13", "v2", "v2-example"]
+check = "demising"
+level = "graded"
+sentence = "Demising: different units never touch, and no unit touches a corridor or core without a wall between them. Every unit is one connected region through its doors and open connections."
+values = { wall_gap_m = 0.02, open_m = 0.05 }
+code = { wall_gap_m = "grade.WALL", open_m = "grade.OPEN" }
+basis = "VKF 16-15 (Nutzungseinheit); structural; the two gap values are unrecorded"
+
+[[clause]]
+id = "R06"
+kind = "code-rule"
+ruleset = ["f13", "v2", "v2-example"]
+check = "unit access"
+level = "graded"
+sentence = "Unit access: every unit has exactly one entrance door, onto a public corridor or directly onto a staircase."
+basis = "unrecorded: task-spec Section 4 calls it structural"
+
+[[clause]]
+id = "R07"
+kind = "code-rule"
+ruleset = ["f13", "v2", "v2-example"]
+check = "entrance door width"
+level = "reported"
+sentence = "Entrance doors: at least 0.90 m clear width (VKF 16-15, 2.4.5). Clear width is the opening width less 0.05 m for the frame, so the opening is at least 0.95 m."
+values = { clear_width_m = 0.9 }
+code = "grade.W_ENTRANCE"
+basis = "VKF 16-15, 2.4.5(4); reported, failing no verdict, under a table rule set (clause V2-VERDICT-LAW) by author decision, 2026-12-03: the dataset does not record the clear width of a door, and 30 of the 71 built floors that fail the law do so only through the unrecorded 0.05 m frame allowance; rule set f13 still grades it"
+
+[[clause]]
+id = "R08"
+kind = "code-rule"
+ruleset = ["f13", "v2", "v2-example"]
+check = "room door width"
+level = "reported"
+sentence = "Room doors: at least 0.80 m clear width (SIA 500), required only on floors with more than 8 units."
+values = { clear_width_m = 0.8, units_over = 8 }
+code = { clear_width_m = "grade.W_ROOM", units_over = "grade.ROOM_DOOR_UNITS" }
+basis = "SIA 500, 9.2.1 and 10.1.1, triggered by PBG 239a to 239c; reported, failing no verdict, under a table rule set (clause V2-VERDICT-LAW) by author decision, 2026-12-03: the dataset does not record the clear width of a door; rule set f13 still grades it"
+
+[[clause]]
+id = "R09"
+kind = "code-rule"
+ruleset = ["f13", "v2", "v2-example"]
+check = "corridor width"
+level = "graded"
+sentence = "Corridor width: the escape route from every entrance door to a staircase is at least 1.20 m wide along the corridors (VKF 16-15, 2.4.5): a 1.20 m disc can travel through the corridors from the door to the staircase. Doors and lifts on the route do not count toward this width."
+values = { width_m = 1.2 }
+code = "grade.W_CORRIDOR"
+basis = "VKF 16-15, 2.4.5(2), measured between walls, 2.3(4)"
+
+[[clause]]
+id = "R10"
+kind = "code-rule"
+ruleset = ["f13", "v2", "v2-example"]
+check = "escape length"
+level = "graded"
+sentence = "Escape length: from every indoor point of a unit (balconies excluded), walking through the unit's doors, the entrance door and the corridors (lifts may be crossed), the route to the nearest staircase is at most 35 m when one staircase is reachable and at most 50 m when two or more are (VKF 16-15, 2.4.3)."
+values = { one_staircase_m = 35.0, two_staircases_m = 50.0 }
+code = { one_staircase_m = "grade.LIMIT_ONE", two_staircases_m = "grade.LIMIT_TWO" }
+basis = "VKF 16-15, 2.3 and 2.4.3"
+
+[[clause]]
+id = "R11"
+kind = "code-rule"
+ruleset = ["f13", "v2", "v2-example"]
+check = "exit count"
+level = "graded"
+sentence = "Exit count: a floor of up to 900 m² needs one vertical escape route, a larger floor two (VKF 16-15, 2.4.2); every unit must reach that many staircases."
+values = { one_exit_plate_m2 = 900.0 }
+code = "grade.EXIT_AREA"
+basis = "VKF 16-15, 2.4.2(1)"
+
+[[clause]]
+id = "R12"
+kind = "code-rule"
+ruleset = ["f13", "v2-example"]
+check = "room minimum"
+level = "graded"
+sentence = "Room minimum: every bedroom and living room is at least 10 m² (PBG 303)."
+values = { area_m2 = 10.0 }
+code = "grade.MIN_AREA"
+basis = "PBG 303(1)"
+
+[[clause]]
+id = "R13"
+kind = "code-rule"
+ruleset = ["f13", "v2-example"]
+check = "window wall"
+level = "graded"
+sentence = "Window wall: every bedroom and living room has at least 1.0 m of exterior wall (lying on the outline within the wall thickness) or faces a balcony of its own unit (PBG 302)."
+values = { length_m = 1.0, wall_allowance_m = 0.5 }
+code = { length_m = "grade.WIN_LEN", wall_allowance_m = "grade.WIN_TOL" }
+basis = "PBG 302 (task-spec: PBG 302(2), by proxy); the 0.50 m wall allowance (the 0.45 m wall limit of R03 plus 0.05 m of drawing tolerance, a literal because grade.W_TOL is a 0.005 m width tolerance) is author decision, 2026-11-20, so that the grader agrees with the prompt's 'within the wall thickness'; on the 150 built rerun150 floors it changes no verdict against 1.0 m, while 0.45 m changes two (records/frontier-v1/window-allowance-2026-11-20)"
+
+[[clause]]
+id = "R14"
+kind = "practice-rule"
+ruleset = ["f13"]
+check = "room proportion"
+label = "P1"
+level = "graded"
+sentence = "Room proportion: in every bedroom and living room, the short side of the smallest rectangle, at any rotation, that encloses the room is at least 0.37 times its long side (built Zurich practice)."
+values = { ratio_min = 0.37, ratio_min_rate05 = 0.42 }
+code = { ratio_min = "grade.PRACTICE_SETS[0.02].prop", ratio_min_rate05 = "grade.PRACTICE_SETS[0.05].prop" }
+basis = "calibrated: each check alone refuses at most 2 per cent of the built units that have the room type (a lower bound is the value at index floor(rate n) of the ascending built values, rounded down), benchmark/corpus/calibrate_practice.py on the eligible built MSD v2 floors, cores given (3,085 floors, 10,509 units), written to records/frontier-v1/practice_thresholds.json from corpus run9 of 2026-10-16; the 2 per cent graded rate and the 5 per cent reported set by ruling 2026-10-14; value fixed by instrument freeze 1 (2026-11-19)"
+
+[[clause]]
+id = "R15"
+kind = "practice-rule"
+ruleset = ["f13"]
+check = "kitchen area"
+label = "P2"
+level = "graded"
+sentence = "Kitchen area: every kitchen is at least 3.2 m² (built Zurich practice)."
+values = { area_min_m2 = 3.2, area_min_m2_rate05 = 4.4 }
+code = { area_min_m2 = "grade.PRACTICE_SETS[0.02].kitchen", area_min_m2_rate05 = "grade.PRACTICE_SETS[0.05].kitchen" }
+basis = "calibrated: each check alone refuses at most 2 per cent of the built units that have the room type (a lower bound is the value at index floor(rate n) of the ascending built values, rounded down), benchmark/corpus/calibrate_practice.py on the eligible built MSD v2 floors, cores given (3,085 floors, 10,509 units), written to records/frontier-v1/practice_thresholds.json from corpus run9 of 2026-10-16; the 2 per cent graded rate and the 5 per cent reported set by ruling 2026-10-14; value fixed by instrument freeze 1 (2026-11-19)"
+
+[[clause]]
+id = "R16"
+kind = "practice-rule"
+ruleset = ["f13"]
+check = "bath area"
+label = "P3"
+level = "graded"
+sentence = "Bathroom area: every bathroom, a WC included, is at least 1.2 m² (built Zurich practice)."
+values = { area_min_m2 = 1.2, area_min_m2_rate05 = 1.4 }
+code = { area_min_m2 = "grade.PRACTICE_SETS[0.02].bath", area_min_m2_rate05 = "grade.PRACTICE_SETS[0.05].bath" }
+basis = "calibrated: each check alone refuses at most 2 per cent of the built units that have the room type (a lower bound is the value at index floor(rate n) of the ascending built values, rounded down), benchmark/corpus/calibrate_practice.py on the eligible built MSD v2 floors, cores given (3,085 floors, 10,509 units), written to records/frontier-v1/practice_thresholds.json from corpus run9 of 2026-10-16; the 2 per cent graded rate and the 5 per cent reported set by ruling 2026-10-14; value fixed by instrument freeze 1 (2026-11-19)"
+
+[[clause]]
+id = "R17"
+kind = "practice-rule"
+ruleset = ["f13"]
+check = "angle regularity"
+label = "P4"
+level = "graded"
+sentence = "Angle regularity: no bedroom, living room or kitchen has an interior angle below 45 degrees. At least 73.2 per cent of the total length of unit room edges longer than 0.5 m runs within 2 degrees of parallel or perpendicular to a main direction of the outline. A main direction is a direction shared, within 5 degrees and modulo 90 degrees, by outline edges that together make up at least 10 per cent of the outline's length (built Zurich practice)."
+values = { angle_min_deg = 45.0, angle_min_deg_rate05 = 70.0, align_min = 0.732, align_min_rate05 = 0.896, angle_simplify_m = 0.02, align_min_edge_m = 0.5, align_near_deg = 2.0, align_cluster_deg = 5.0, align_keep = 0.1 }
+code = { angle_min_deg = "grade.PRACTICE_SETS[0.02].angle", angle_min_deg_rate05 = "grade.PRACTICE_SETS[0.05].angle", align_min = "grade.PRACTICE_SETS[0.02].align", align_min_rate05 = "grade.PRACTICE_SETS[0.05].align", angle_simplify_m = "grade.ANGLE_SIMPLIFY", align_min_edge_m = "grade.ALIGN_MIN_EDGE", align_near_deg = "grade.ALIGN_NEAR", align_cluster_deg = "grade.ALIGN_CLUSTER", align_keep = "grade.ALIGN_KEEP" }
+basis = "calibrated: the angle part refuses at most 2 per cent of built units and the alignment part, each check alone, refuses at most 2 per cent of the built floors (a lower bound is the value at index floor(rate n) of the ascending built values, rounded down), benchmark/corpus/calibrate_practice.py on the eligible built MSD v2 floors, cores given (3,085 floors, 10,509 units), written to records/frontier-v1/practice_thresholds.json from corpus run9 of 2026-10-16; the 2 per cent graded rate and the 5 per cent reported set by ruling 2026-10-14; value fixed by instrument freeze 1 (2026-11-19); the alignment measure (0.5 m edges, 2 degrees, 5 degree clusters, 10 per cent of the outline) by ruling 2026-10-14; the 0.02 m simplification is unrecorded"
+
+[[clause]]
+id = "R18"
+kind = "practice-rule"
+ruleset = ["f13", "v2", "v2-example"]
+check = "corridor share"
+label = "P5"
+level = "graded"
+sentence = "Corridor share: the public corridors together cover at most 8.7 per cent of `plate_area` (built Zurich practice)."
+values = { share_max = 0.087, share_max_rate05 = 0.057 }
+code = { share_max = "grade.PRACTICE_SETS[0.02].corr_hi", share_max_rate05 = "grade.PRACTICE_SETS[0.05].corr_hi" }
+basis = "calibrated: each check alone refuses at most 2 per cent of the built floors (an upper bound, the mirror image of the lower bound rule, rounded up), benchmark/corpus/calibrate_practice.py on the eligible built MSD v2 floors, cores given (3,085 floors, 10,509 units), written to records/frontier-v1/practice_thresholds.json from corpus run9 of 2026-10-16; the 2 per cent graded rate and the 5 per cent reported set by ruling 2026-10-14; value fixed by instrument freeze 1 (2026-11-19)"
+
+[[clause]]
+id = "R19"
+kind = "practice-rule"
+ruleset = ["f13"]
+check = "bath width"
+label = "P7"
+level = "graded"
+sentence = "Bathroom width: in every unit, the short side of the smallest rectangle, at any rotation, that encloses its largest bathroom is at least 1.26 m (built Zurich practice)."
+values = { short_side_min_m = 1.26, short_side_min_m_rate05 = 1.39 }
+code = { short_side_min_m = "grade.PRACTICE_SETS[0.02].bath_short", short_side_min_m_rate05 = "grade.PRACTICE_SETS[0.05].bath_short" }
+basis = "calibrated: each check alone refuses at most 2 per cent of the built units that have the room type (a lower bound is the value at index floor(rate n) of the ascending built values, rounded down), benchmark/corpus/calibrate_practice.py on the eligible built MSD v2 floors, cores given (3,085 floors, 10,509 units), written to records/frontier-v1/practice_thresholds.json from corpus run9 of 2026-10-16; the 2 per cent graded rate and the 5 per cent reported set by ruling 2026-10-14; value fixed by instrument freeze 1 (2026-11-19); measure M2 of records/benchmark-studies/practice-defects-2026-10-14.md; renumbered from R20 at freeze 13 (author decision, 2026-11-22)"
+
+[[clause]]
+id = "R20"
+kind = "practice-rule"
+ruleset = ["f13"]
+check = "kitchen shape"
+label = "P8"
+level = "graded"
+sentence = "Kitchen shape: every kitchen covers at least 0.759 of the area of the smallest rectangle, at any rotation, that encloses it (built Zurich practice)."
+values = { rect_share_min = 0.759, rect_share_min_rate05 = 0.825 }
+code = { rect_share_min = "grade.PRACTICE_SETS[0.02].kitchen_rect", rect_share_min_rate05 = "grade.PRACTICE_SETS[0.05].kitchen_rect" }
+basis = "calibrated: each check alone refuses at most 2 per cent of the built units that have the room type (a lower bound is the value at index floor(rate n) of the ascending built values, rounded down), benchmark/corpus/calibrate_practice.py on the eligible built MSD v2 floors, cores given (3,085 floors, 10,509 units), written to records/frontier-v1/practice_thresholds.json from corpus run9 of 2026-10-16; the 2 per cent graded rate and the 5 per cent reported set by ruling 2026-10-14; value fixed by instrument freeze 1 (2026-11-19); measure M3 of records/benchmark-studies/practice-defects-2026-10-14.md; renumbered from R21 at freeze 13 (author decision, 2026-11-22)"
+
+[[clause]]
+id = "R21"
+kind = "practice-rule"
+ruleset = ["f13"]
+check = "glazing area"
+label = "P9"
+level = "graded"
+sentence = "Glazing area: every bedroom and living room has enough facade (its edges on the outline within the wall thickness, or along a balcony) that the facade length times a glazing height of 1.4 m is at least one tenth of its floor area (PBG 302(2))."
+values = { ratio_min = 0.1, glazing_height_m = 1.4 }
+code = { ratio_min = "grade.GLAZE_RATIO", glazing_height_m = "grade.GLAZE_H" }
+basis = "PBG 302(2) (window area at least a tenth of the floor area), read as facade length times a 1.4 m glazing height; author decisions in review rounds 1 to 5 of 2026-11-06 and 2026-11-07 (records/benchmark-studies/practice-candidates-2026-11-06.md); 'within the wall thickness' is the 0.50 m allowance of R13 (author decision, 2026-11-20); renumbered from R22 at freeze 13 (author decision, 2026-11-22)"
+
+[[clause]]
+id = "R22"
+kind = "practice-rule"
+ruleset = ["f13"]
+check = "daylight reach"
+label = "P10"
+level = "graded"
+sentence = "Daylight reach: at least half of the floor area of every bedroom and living room lies within 6 m of its facade (as in rule 21) and in a straight line of sight to it inside the room (built Zurich practice)."
+values = { depth_m = 6.0, share_min = 0.5 }
+code = { depth_m = "grade.REACH_DEPTH", share_min = "grade.REACH_SHARE" }
+basis = "author decisions in review rounds 1 to 5 of 2026-11-06 and 2026-11-07 (records/benchmark-studies/practice-candidates-2026-11-06.md); renumbered from R23 at freeze 13 (author decision, 2026-11-22)"
+
+[[clause]]
+id = "R23"
+kind = "practice-rule"
+ruleset = ["f13"]
+check = "hallway end"
+label = "P11"
+level = "graded"
+sentence = "Hallway ends: in every corridor inside a unit, measured along the corridor's centre line, each end lies at most 4.31 m beyond the second door or open connection counted from that end (built Zurich practice)."
+values = { end_max_m = 4.31 }
+code = "grade.HALL_END_MAX"
+basis = "calibrated: the 2 per cent line of built units on corpus run15_hall, one limit for every flat size; value fixed by author decision, 2026-11-18 (architect session of 2026-11-18); a link is a door to another room of the unit, an open connection or the entrance door, which the prompt's 'door' includes, and the living-room stretch is reported only (accepted by the first author 2026-11-18, restated 2026-11-20); renumbered from R24 at freeze 13 (author decision, 2026-11-22)"
+
+[[clause]]
+id = "R24"
+kind = "practice-rule"
+ruleset = ["f13"]
+check = "storeroom ratio"
+label = "P14"
+level = "graded"
+sentence = "Storeroom size: in every unit, the largest storeroom has at most 0.72 times the floor area of the unit's smallest bedroom (built Zurich practice)."
+values = { ratio_max = 0.72 }
+code = "grade.STORE_RATIO_MAX"
+basis = "calibrated: the 2 per cent line of built units on corpus run15_hall; value fixed by author decision, 2026-11-18 (architect session of 2026-11-18); renumbered from R26 at freeze 13 (author decision, 2026-11-22)"
+
+[[clause]]
+id = "R25"
+kind = "preference-rule"
+ruleset = ["f13"]
+check = "circulation"
+label = "P6"
+level = "graded"
+sentence = "Circulation: corridors inside the unit, living rooms and dining rooms are public, and bedrooms, kitchens and bathrooms are private; the entrance door opens into a public room, and every room other than a balcony or storeroom is reached from that room through doors and open connections that pass through public rooms only, except a bathroom reached through a bedroom or another bathroom (never through a kitchen) when the unit also has a bathroom reached through public rooms only (architects' preference)."
+code = "grade.PUBLIC_TYPES"
+basis = "author decision, 2026-11-14 (public and private rooms, a kitchen never a through route, the en suite exemption, balconies and storerooms unchecked); admitting a bathroom behind a bathroom is agent judgment: the measurement shown to the first author let every second bathroom pass unless it sat behind the kitchen; renumbered from R19 at freeze 13 (author decision, 2026-11-22)"
+
+[[clause]]
+id = "R26"
+kind = "preference-rule"
+ruleset = ["f13"]
+check = "bedroom entry"
+label = "P13"
+level = "graded"
+sentence = "Bedroom entry: every door or open connection of a bedroom leads to a public room (a corridor inside the unit, a living room or a dining room), to a bathroom or storeroom reached only through that bedroom, or to a balcony (architects' preference)."
+basis = "author decision, 2026-11-18 (architect session of 2026-11-18); renumbered from R25 at freeze 13 (author decision, 2026-11-22)"
+
+[[clause]]
+id = "R27"
+kind = "preference-rule"
+ruleset = ["f13"]
+check = "kitchen size"
+level = "graded"
+sentence = "Kitchen size: no kitchen is larger in floor area than the unit's largest living room (architects' preference)."
+basis = "author decision, 2026-11-22 (architects' review); measured on 957 built units of a 300-floor sample at 0.21 per cent refused (records/benchmark-studies/architect-candidate-rules-sample-2026-11-22.md)"
+
+[[clause]]
+id = "R28"
+kind = "preference-rule"
+ruleset = ["f13"]
+check = "kitchen proportion"
+level = "graded"
+sentence = "Kitchen proportion: a kitchen that lies against a living room with no wall between them along at least 90 per cent of one long side of the smallest rectangle, at any rotation, that encloses it has a short side of that rectangle of at least 1.5 m; every other kitchen has a long side of that rectangle at most 2 times its short side (architects' preference)."
+values = { ratio_max = 2.0, short_side_min_m = 1.5, attach_share = 0.9, edge_parallel_deg = 20.0 }
+code = { ratio_max = "grade.KITCHEN_RATIO_MAX", short_side_min_m = "grade.KITCHEN_SHORT_MIN", attach_share = "grade.KITCHEN_ATTACH_SHARE", edge_parallel_deg = "grade.KITCHEN_EDGE_PARALLEL" }
+basis = "the rule and the limits 2 and 1.5 m: author decision, 2026-11-22; 0.9 and 0.05 m: agent judgment, the grader's open-connection tolerance (grade.OPEN), with room for a door jamb or a column; 20 degrees: agent judgment, snapping noise (records/benchmark-studies/architect-candidate-rules-sample-2026-11-22.md)"
+
+[[clause]]
+id = "R29"
+kind = "preference-rule"
+ruleset = ["f13"]
+check = "living split"
+level = "graded"
+sentence = "Living room shape: no living room is pinched in two: the area that a disc of 1.5 m diameter can cover while moving inside the living room forms at most one part of 4 m² or more (architects' preference)."
+values = { disc_radius_m = 0.75, part_min_m2 = 4.0, join_m = 0.03 }
+code = { disc_radius_m = "grade.LIVING_NECK_R", part_min_m2 = "grade.LIVING_PART_MIN", join_m = "grade.LIVING_JOIN" }
+basis = "the rule: author decision, 2026-11-22; 0.75 m and 4 m2: agent judgment, the opening width of a 1.5 m neck and the smallest usable part; living rooms closer than 0.06 m are one living space: agent judgment, below the grader's open-connection tolerance (records/benchmark-studies/architect-candidate-rules-sample-2026-11-22.md)"
+
+[[clause]]
+id = "R30"
+kind = "preference-rule"
+ruleset = ["f13", "v2-example"]
+check = "bathroom count"
+level = "graded"
+sentence = "Bathroom count: every unit with three or more bedrooms has at least two bathrooms; a WC counts as a bathroom (architects' preference)."
+values = { bedrooms_min = 3, bathrooms_min = 2 }
+code = { bedrooms_min = "grade.BATH_COUNT_BEDROOMS", bathrooms_min = "grade.BATH_COUNT_MIN" }
+basis = "author decision, 2026-11-22; a WC is typed bathroom in the grader, so it counts (records/benchmark-studies/architect-candidate-rules-sample-2026-11-22.md)"
+
+[[clause]]
+id = "R31"
+kind = "preference-rule"
+ruleset = ["f13"]
+check = "bathroom facing"
+level = "graded"
+sentence = "Bathroom door placement: no bathroom door faces the unit's entrance door, that is, no bathroom door whose centre lies less than 2 m in front of the entrance door, within a strip as wide as the entrance door plus 0.3 m on each side, runs within 20 degrees of parallel to the entrance door with a clear line of sight to it inside the unit (architects' preference)."
+values = { depth_m = 2.0, margin_m = 0.3, parallel_deg = 20.0, sight_gap_m = 0.05 }
+code = { depth_m = "grade.FACE_DEPTH", margin_m = "grade.FACE_MARGIN", parallel_deg = "grade.FACE_PARALLEL", sight_gap_m = "grade.FACE_SIGHT_GAP" }
+basis = "the rule: author decision, 2026-11-22 (architect: bathroom doors facing the unit entrance are not good, they should be shifted along the wall); checked only in units with exactly one entrance door; 2 m, 0.3 m, 20 degrees and 0.05 m: agent judgment from the sample study (records/benchmark-studies/architect-candidate-rules-sample-2026-11-22.md)"
+
+[[clause]]
+id = "M-STORAGE"
+kind = "practice-rule"
+level = "reported"
+sentence = "Storage: every unit with two or more bedrooms has at least one storeroom; reported only, never grades."
+basis = "author decision, 2026-11-22, report only"
+
+[[clause]]
+id = "M-BED-BATH-WALK"
+kind = "practice-rule"
+level = "reported"
+sentence = "Bedroom to bathroom walk: per unit, the longest walking distance from a bedroom to the nearest bathroom of the unit; reported only, never grades."
+basis = "author decision, 2026-11-22, report only; measured from the nearest point of the bedroom on the walking raster of the zoning values (grade.walk_dist): agent judgment, the bedroom door is where the walk starts"
+
+[[clause]]
+id = "P12"
+kind = "practice-rule"
+ruleset = ["f13"]
+check = "area order"
+label = "P12"
+level = "lenient"
+sentence = "Area order: the largest living room is at least as large as every other room, and every bathroom is smaller than the smallest bedroom (each part skipped where its rooms are missing); not in the explicit prompt, since it counts only at the 5 per cent set."
+basis = "author decisions in review rounds 1 to 5 of 2026-11-06 and 2026-11-07 (records/benchmark-studies/practice-candidates-2026-11-06.md)"
+
+[[clause]]
+id = "P2b"
+kind = "practice-rule"
+check = "kitchen area"
+label = "P2b"
+level = "reported"
+sentence = "Kitchen floor, Zurich: every kitchen of a one-room unit (Swiss room count below 2) is at least 4 m2 and of any other unit at least 6 m2; reported only, never grades."
+values = { one_room_m2 = 4.0, multi_room_m2 = 6.0 }
+code = { one_room_m2 = "grade.KITCHEN_FLOOR[\"one-room\"]", multi_room_m2 = "grade.KITCHEN_FLOOR[\"multi-room\"]" }
+basis = "BBV I section 36 under the PBG (ruling 2026-10-15); reported only because a September 2025 pre-draft proposes repealing the paragraph"
+
+[[clause]]
+id = "M-KITCHEN-ATTACHED"
+kind = "practice-rule"
+level = "reported"
+sentence = "Kitchen attached: every kitchen joins the living room by a door or at least 1.5 m of opening; reported only."
+values = { opening_m = 1.5 }
+code = "grade.KITCHEN_OPEN"
+basis = "ruling 2026-11-07 (reported measures of author decisions in review rounds 1 to 5 of 2026-11-06 and 2026-11-07 (records/benchmark-studies/practice-candidates-2026-11-06.md))"
+
+[[clause]]
+id = "M-LIVING-R1"
+kind = "practice-rule"
+level = "reported"
+sentence = "Living room shape: the living room's area over its minimum rotated rectangle is at least 0.57; reported only."
+values = { rect_share_min = 0.57 }
+code = "grade.LIVING_R1"
+basis = "ruling 2026-11-07 (reported measures of author decisions in review rounds 1 to 5 of 2026-11-06 and 2026-11-07 (records/benchmark-studies/practice-candidates-2026-11-06.md))"
+
+[[clause]]
+id = "M-LIVING-CORNER"
+kind = "practice-rule"
+level = "reported"
+sentence = "Exposed corner: a living room holds at least one exposed corner of the unit, a corner where two walls on the outline meet at an interior angle within 15 degrees of 90 (the plain corner of variant C, not the true corner of variant D), after every balcony sharing at least 2.0 m of edge with a living room is merged into it; a unit with no living room or no such corner passes; reported only."
+values = { merge_edge_m = 2.0, merge_tol_m = 0.7, oblique_deg = 15.0, close_m = 0.25, step_m = 0.3, convex_max_deg = 175.0, edge_ang_deg = 10.0, jog_max_m = 2.5 }
+code = { merge_edge_m = "grade.MERGE_EDGE", merge_tol_m = "grade.MERGE_TOL", oblique_deg = "grade.CORNER_OBLIQUE", close_m = "grade.CLOSE", step_m = "grade.CORNER_STEP", convex_max_deg = "grade.CONVEX_MAX", edge_ang_deg = "grade.EDGE_ANG", jog_max_m = "grade.JOG_MAX" }
+basis = "ruling 2026-11-07 that the measure is reported and never grades (author decisions in review rounds 1 to 5 of 2026-11-06 and 2026-11-07, records/benchmark-studies/practice-candidates-2026-11-06.md); entered in the rule file on 2026-11-20 by orchestrator ruling under delegated authority, agent judgment, 2026-11-20, because the grader computes and prints it (grade.corners_c, practice value corner) and its two sibling measures already have clauses; the geometric constants are the grader's own (rounds 2 to 4 of the same review)"
+
+[[clause]]
+id = "M-HALL-OVERWIDTH"
+kind = "practice-rule"
+level = "reported"
+sentence = "Hallway over-width: the hallway area farther than 0.75 m from its centreline; reported only."
+values = { half_width_m = 0.75 }
+code = "grade.HALL_HALF"
+basis = "agent judgment: half of 1.50 m, the 1.20 m escape width (R09) plus a 0.30 m margin, because the escape width is the only cited width and the margin allows furniture-free passing"
+
+[[clause]]
+id = "M-PROPORTION"
+kind = "practice-rule"
+level = "reported"
+sentence = "Proportion, held out: short over long side of the minimum rotated rectangle of every bedroom and living room, reported as the minimum and the share of rooms below 0.5."
+values = { ratio = 0.5 }
+code = "grade.PROPORTION"
+basis = "unrecorded: carried over from the first paper's proportion check (task-spec Section 5)"
+
+[[clause]]
+id = "T-AREA"
+kind = "tolerance"
+level = "graded"
+sentence = "Overlap and containment tolerance."
+values = { area_m2 = 0.01 }
+code = "grade.AREA_TOL"
+basis = "unrecorded"
+
+[[clause]]
+id = "T-OUTLINE"
+kind = "tolerance"
+level = "graded"
+sentence = "Containment is tested against the outline grown (mitred) by this distance."
+values = { grow_m = 0.015 }
+code = "grade.OUTLINE_TOL"
+basis = "ruling 2026-10-14; the value is agent judgment: snapping the outline and a room to the 0.01 m grid separately can part them by 0.014 m, which left built balconies outside the outline on 22.8 per cent of the corpus (run1)"
+
+[[clause]]
+id = "T-TOUCH"
+kind = "tolerance"
+level = "graded"
+sentence = "Touch tolerance: a door touches a space, and a unit a zone, within this distance."
+values = { touch_m = 0.05 }
+code = "grade.TOUCH"
+basis = "unrecorded: taken over from the egress probe and msd-floor"
+
+[[clause]]
+id = "T-DOOR-DEPTH"
+kind = "tolerance"
+level = "graded"
+sentence = "Depth of the rectangle made from a door segment."
+values = { depth_m = 0.2 }
+code = "grade.DOOR_DEPTH"
+basis = "unrecorded"
+
+[[clause]]
+id = "T-FRAME"
+kind = "tolerance"
+level = "graded"
+sentence = "Frame allowance: clear door width is the opening width less this."
+values = { frame_m = 0.05 }
+code = "grade.FRAME"
+basis = "unrecorded"
+
+[[clause]]
+id = "T-WIDTH"
+kind = "tolerance"
+level = "graded"
+sentence = "Width tolerance on every width threshold."
+values = { width_m = 0.005 }
+code = "grade.W_TOL"
+basis = "unrecorded"
+
+[[clause]]
+id = "T-WIDTH-STEP"
+kind = "tolerance"
+level = "graded"
+sentence = "Corridor width search step."
+values = { step_m = 0.05 }
+code = "grade.W_STEP"
+basis = "unrecorded"
+
+[[clause]]
+id = "T-WALL-OPEN-R"
+kind = "tolerance"
+level = "graded"
+sentence = "The tiling credits the wall union less its morphological opening at radius WALL_MAX / 2 x sqrt(2) + 0.001 m, so a legal wall junction is credited whole and stacked walls credit a slab of at most about 0.64 m."
+values = { radius_m = 0.3191980515339464 }
+code = "grade.WALL_OPEN_R"
+basis = "agent judgment (orchestrator ruling, 2026-11-15): a legal junction of two walls at or under WALL_MAX is credited whole because the verdict must not depend on how a legal wall is drawn; on the 150 built rerun150 answers no floor changed under this radius"
+
+[[clause]]
+id = "T-REACH-STEP"
+kind = "tolerance"
+level = "graded"
+sentence = "Daylight reach: facade sample spacing and room grid pitch."
+values = { step_m = 0.5 }
+code = "grade.REACH_STEP"
+basis = "unrecorded"
+
+[[clause]]
+id = "T-CONNECT"
+kind = "tolerance"
+level = "graded"
+sentence = "Connection: in a table rule set two rooms of a unit are joined by a door, or by an opening (open boundary with no wall) of at least this length; a shared wall is no connection, and every table and architects' rule reads this one definition; the open length is measured less 0.10 m, the reach of the open-space buffer at both ends."
+values = { open_min_m = 0.80 }
+code = "grade.CONNECT_OPEN"
+basis = "author decision, 2026-11-27 (seal rulings: a connection is a door or no wall, a shared wall is none) and 2026-11-28 (last-round kitchen card: the door or 0.80 m opening rule is his); 0.80 m was 0.10 m (agent judgment, 2026-11-26, against corner contacts); the subtraction of twice OPEN is agent judgment, because a corner contact measures about 0.10 m in grade.typed_room_graph"
+
+[[clause]]
+id = "F5"
+kind = "tolerance"
+level = "graded"
+sentence = "The F5 facade of record: the outline ring, every balcony boundary, every undrawn part of the plate (opened by 0.25 m, parts above 1 m2), every public corridor read as an access gallery (outline within 1.0 m of it at least 3.0 m long and at least half its long side) and every staircase within 1.0 m of the outline."
+values = { gap_min_m2 = 1.0, wall_open_m = 0.25, gallery_min_m = 3.0, gallery_share = 0.5 }
+code = { gap_min_m2 = "grade.GAP_MIN", wall_open_m = "grade.WALL_OPEN", gallery_min_m = "grade.GALLERY_MIN", gallery_share = "grade.GALLERY_SHARE" }
+basis = "author decisions in review rounds 1 to 5 of 2026-11-06 and 2026-11-07 (records/benchmark-studies/practice-candidates-2026-11-06.md); F5 only adds credit (ruling 2026-11-07); the four values' own basis is unrecorded"
+
+[[clause]]
+id = "U1"
+kind = "label-rule"
+level = "graded"
+sentence = "Swiss room count: every bedroom and every living room counts one room, a kitchen adds one half once per unit, and a dining room adds nothing; the built floor and a submission are counted by the same function."
+code = "grade.zimmer"
+basis = "the Swiss room convention (Zimmer); a dining room adds nothing and every unit has a kitchen and a living room (R01): author decision, 2026-11-18 (unit composition rule)"
+
+[[clause]]
+id = "L3"
+kind = "label-rule"
+level = "graded"
+sentence = "In a built unit with two or more source bedrooms and no living room or generic room, the largest bedroom is typed living."
+code = "room_labels.label_flat"
+basis = "author decision, 2026-11-14, as amended 2026-11-18"
+
+[[clause]]
+id = "L6"
+kind = "label-rule"
+level = "reported"
+sentence = "Missing door, built flats only: a room that breaks a circulation rule counts as reached when it shares an interior wall of at least 0.80 m with a public room across a gap of at most 0.30 m; such a flat is reported apart as a door missing in the data, never a pass."
+values = { link_len_m = 0.8, link_gap_m = 0.3, parallel_sine = 0.17, rounds = 6 }
+code = { link_len_m = "grade.WALL_LINK_LEN", link_gap_m = "grade.WALL_LINK_GAP", parallel_sine = "grade.WALL_PARALLEL", rounds = "grade.WALL_ROUNDS" }
+basis = "author decision, 2026-11-14 (L6); the facing tolerance (about 10 degrees) and the six rounds are agent judgment: the tolerance and the bound of the round 3 measurement"
+
+[[clause]]
+id = "C-PRACTICE-RATE"
+kind = "protocol"
+sentence = "The practice tier grades at the 2 per cent set; the 5 per cent set is kept for reporting and counts the lenient rules."
+values = { graded_rate = 0.02, graded_set_level = "graded", rate05_set_level = "lenient" }
+code = { graded_rate = "grade.PRACTICE_RATE", graded_set_level = "grade.PRACTICE_SETS[0.02].level", rate05_set_level = "grade.PRACTICE_SETS[0.05].level" }
+basis = "ruling 2026-10-14: 5 per cent per check refuses a third of built floors jointly, 2 per cent about one in seven"
+
+[[clause]]
+id = "C-THREE-VERDICTS"
+kind = "protocol"
+sentence = "The grader gives one verdict per tier. Rule set f13 has three, each the first rule broken in order within its tier: rules 1 to 13, the building code (verdict); rules 14 to 24, built practice, calibrated at the 2 per cent line of built Zurich plans (practice_verdict); rules 25 to 31, architects' preferences set by the first author and a co-author and not governed by the 2 per cent line (preference_verdict), and its architect_verdict is a pass. A table rule set gives every statement a status (pass, fail, skip, n/a or reported) and has four verdicts, each defined by its own clause over those statuses: tier 1 law (verdict, clause V2-VERDICT-LAW), tier 2 built practice (practice_verdict, clause V2-VERDICT-PRACTICE), tier 3 published standards (preference_verdict: the first rule of tier 3 broken in table order) and the architects' judgment (architect_verdict, clause V2-VERDICT-ARCHITECTS), decided by the architects' unit score (clause C-UNIT-SCORE); the architects' rules of tier 4 enter that score, and a preference is scored and never fails a plan."
+basis = "author decision, 2026-11-22 (three tiers); author decision, 2026-11-27 (architects' rules return as a fourth tier, seal rulings); author decisions, 2026-12-03 (each verdict of a table rule set defined by its own clause: door widths reported, practice at a count, architects' judgment by critical faults); hallway ends and storeroom size stay in built practice because their limits are calibrated on built plans (agent judgment)"
+
+[[clause]]
+id = "V2-VERDICT-LAW"
+kind = "protocol"
+sentence = "Under a table rule set a plan fails the law verdict (verdict) at the first law statement of type rule, in table order, whose status is fail or skip and whose clause is not of level reported; the two door-width rules (clauses R07 and R08) are of level reported, so they are measured and shown and fail no verdict, for built and generated plans alike."
+basis = "author decision, 2026-12-03: the dataset does not record the clear width of a door (its door shape may be the leaf, the wall opening or the clear width), and 30 of the 71 built floors that failed the law under freeze 16 did so only through the 0.05 m frame allowance, whose basis is unrecorded; rule set f13 is unchanged"
+
+[[clause]]
+id = "V2-VERDICT-PRACTICE"
+kind = "protocol"
+sentence = "Under a table rule set a plan fails the practice verdict (practice_verdict) when 3 or more distinct practice statements of type rule have status fail on it, each counted once per floor however many of its units break it; a skip is not a failure."
+values = { rules_min = 3 }
+code = "tables.PRACTICE_RULES_MIN"
+basis = "author decision, 2026-12-03: each practice limit sits where 2 in 100 built units break it, so one broken limit is no signal on a floor of several units; 7 of the 150 built floors break 3 limits and none breaks more"
+
+[[clause]]
+id = "V2-VERDICT-ARCHITECTS"
+kind = "protocol"
+sentence = "Under a table rule set a plan fails the architects' judgment (architect_verdict; in Paper 2 \"Architects' judgment (critical)\") when one of its units carries a critical fault, a cut of step death in the architects' unit score (clause C-UNIT-SCORE), which disqualifies the unit; every other cut (solid, clear, slight) lowers the unit score and fails no verdict. A unit whose score cannot be measured fails it."
+basis = "author decision, 2026-12-03: critical faults are one-shot kills, other faults only cut the score; the failure of an unmeasured unit is agent judgment, the grader's rule that an error is a failure (run_tier)"
+
+[[clause]]
+id = "C-UNIT-SCORE"
+kind = "protocol"
+sentence = "The architects' unit score (benchmark/unitscore.py, every step, band and constant in benchmark/unit_score.json) measures each unit and reads each fault as one cut on a ladder of slight (1 point), clear (2), solid (4) and death; the score is 1 + 9 times the product over the cuts of (1 - points / 11), a cut of step death disqualifies the unit and caps its score at 3. A unit with no room typed living, kitchen or bathroom carries a death cut; a bedroom with a correct entry and a further door the rules do not allow carries a graded cut by the room behind that door instead of the death cut of arch.bedroom_entry."
+basis = "author decisions, 2026-11-30 (the graded definition, records/benchmark-studies/architect-score-graded-definition-2026-11-30.md and its correction note), and author decisions, 2026-12-01 (the programme and bedroom-door corrections, records/benchmark-studies/architect-score-corrections-2026-12-01.md); the step of each fault is the one he gave it in his reviews of 27 to 30 November; moved into the instrument with freeze 18 by author decision, 2026-12-03"
+
+[[clause]]
+id = "V2-ALL-THREE"
+kind = "protocol"
+sentence = "Under a table rule set a plan passes all three when it passes the law verdict, the practice verdict and the architects' judgment; the published-standards verdict is reported beside them. Under rule set f13 all three are its verdict, practice_verdict and preference_verdict."
+basis = "author decision, 2026-12-03 (all three: law without the two door-width rules, practice at the count of 3, no critical fault); rule set f13 unchanged"
+
+[[clause]]
+id = "C-HEADLINE"
+kind = "protocol"
+sentence = "The headline cell is the implicit prompt with own tools."
+values = { cell = "implicit-tools" }
+code = "cells.HEADLINE"
+basis = "author decision, 2026-11-13"
+
+[[clause]]
+id = "C-GRADER-CAP"
+kind = "protocol"
+sentence = "In the explicit own-tools cell the participant may call the grader at most this many times."
+values = { calls = 6 }
+code = "cells.GRADER_CAP"
+basis = "author decision, 2026-11-16: the cell measures performance in a realistic session, and a person stops after about 6 rounds of revision"
+
+[[clause]]
+id = "C-BLOCK-SIZE"
+kind = "protocol"
+sentence = "Floors run in blocks of this many, 10 per size group, and the stop rule is read at block ends only."
+values = { floors = 30 }
+code = "cells.BLOCK_SIZE"
+basis = "the first author, 2026-11-16 (5 blocks of 30, 10 floors per size group); reading the rule at block ends only is agent judgment: every cell stays a multiple of 30 floors with equal size groups"
+
+[[clause]]
+id = "C-BLOCK-CAP"
+kind = "protocol"
+sentence = "Every cell runs at most its number of blocks here, with no extension: three for implicit-once, implicit-tools and explicit-once, one for explicit-grader; implicit-once and implicit-tools run every block up to their cap, without the stop rule of clause:C-STOP."
+values = { implicit-once = 3, implicit-tools = 3, explicit-once = 3, explicit-grader = 1 }
+code = { implicit-once = "cells.CELLS['implicit-once'].block_cap", implicit-tools = "cells.CELLS['implicit-tools'].block_cap", explicit-once = "cells.CELLS['explicit-once'].block_cap", explicit-grader = "cells.CELLS['explicit-grader'].block_cap" }
+basis = "author decision, 2026-11-16 (three blocks: a floor of 6 or more units took 2,215 s in a one-attempt cell, and at 90 floors a rate near 50 per cent has a half-width of about 10 points); author decision, 2026-11-29 (the cell with the grader as a tool runs one block of 30 floors for every agent; the shared stop rule had given one agent 90 floors there and the others 30); author decision, 2026-12-02: the conditions with no rule stated run on the 90 floors of blocks 1 to 3, the floors that every rules-stated condition uses, so that each contrast is paired on one floor set (the headline cell ran every block before freeze 17); author decision, 2026-12-02 (90 floors for both conditions with no rule stated, because every contrast is paired on these floors) and his decision of 2026-11-16 that the headline cell is exempt from the stop rule: neither cell with no rule stated stops before its cap"
+
+[[clause]]
+id = "C-STOP"
+kind = "protocol"
+sentence = "A rules-stated cell stops at a block end once the 95 per cent Wilson score interval of each of its reported rates has a half-width of at most this; the cells with no rule stated run to their block cap (clause:C-BLOCK-CAP)."
+values = { half_width = 0.08, z = 1.959963984540054 }
+code = { half_width = "cells.STOP_HALF_WIDTH", z = "cells.STOP_Z" }
+basis = "the first author, 2026-11-16 (8 percentage points); the 95 per cent Wilson interval is agent judgment: Wilson behaves at rates near 0 and 1; restricted to the rules-stated cells by author decision, 2026-12-02 (clause C-BLOCK-CAP)"
+
+[[clause]]
+id = "C-TIME-LIMIT"
+kind = "protocol"
+sentence = "Every run has this time limit, a guard and not a budget, the same for every run, floor, cell and vendor, and the agent is not told it."
+values = { seconds = 5400 }
+code = "cells.TIME_LIMIT_S"
+basis = "agent judgment the first author accepted on 2026-11-16: a floor of 6 or more units took 2,215 s and 231,181 output tokens in a one-attempt Claude run, and the October pilot's Opus runs on large floors ended at 384,000 to 512,000 output tokens, so 5,400 s lies above the point where a run ends for other reasons"
+
+[[clause]]
+id = "C-EFFORT"
+kind = "protocol"
+vendor = "claude"
+sentence = "Claude Code runs at this effort unless the vendor config sets one."
+values = { effort = "high" }
+code = "vendors.claude.EFFORT"
+basis = "author decision, 2026-11-21: Opus 5.5 only, at high effort in every cell"
+
+[[clause]]
+id = "C-MODEL"
+kind = "protocol"
+vendor = "claude"
+sentence = "Claude Code runs this model unless the vendor config sets one."
+values = { model = "claude-opus-5-5" }
+code = "vendors.claude.MODEL"
+basis = "author decision, 2026-11-21: one model per vendor, for Claude Opus 5.5 only"
+
+[[clause]]
+id = "C-NO-OUTSIDE-TOOLS"
+kind = "protocol"
+vendor = "claude"
+sentence = "In every cell the agent gets no tool that starts or schedules work outside the run's container or after the run ends, or publishes content to a service; tools that start agents inside the same container stay."
+values = { tools = ["RemoteTrigger", "CronCreate", "CronDelete", "CronList", "ScheduleWakeup"] }
+code = "vendors.claude.OUTSIDE_TOOLS"
+basis = "author decision, 2026-11-20, for RemoteTrigger, CronCreate and ScheduleWakeup (a cloud routine or remote trigger through the vendor's allowed domain is not inside the container and is not under the no-web rule); CronDelete and CronList are agent judgment, 2026-11-20, because they manage the same scheduled routines outside the run; keeping Task and Workflow is agent judgment, 2026-11-20, because they start agents inside the same container and are the vendor's own way of working, the unit under test (the first author, 2026-11-14); names from the tool list Claude Code 2.1.326 recorded in a smoke run, 2026-11-20"
+
+[[clause]]
+id = "C-CODEX-MODEL"
+kind = "protocol"
+vendor = "codex"
+sentence = "Codex runs this model unless the vendor config sets one."
+values = { model = "gpt-6.2-sol" }
+code = "vendors.codex.MODEL"
+basis = "author decision, 2026-11-22: the vendor's default model in its own agent (the default of codex 0.171.0's model catalog), one model per vendor"
+
+[[clause]]
+id = "C-CODEX-EFFORT"
+kind = "protocol"
+vendor = "codex"
+sentence = "Codex runs at this reasoning effort unless the vendor config sets one."
+values = { effort = "high" }
+code = "vendors.codex.EFFORT"
+basis = "author decision, 2026-11-22: high effort, matching the Claude choice"
+
+[[clause]]
+id = "C-CODEX-CELLS"
+kind = "protocol"
+vendor = "codex"
+sentence = "Codex runs these cells; in a once cell its one tool is apply_patch, a file write, with no shell and no code tool."
+values = { cells = ["implicit-once", "explicit-once", "implicit-tools", "explicit-grader"] }
+code = "vendors.codex.CELLS"
+basis = "author decision, 2026-11-22, the tools cells: codex 0.171.0 gives every current model a JavaScript code tool (tool_mode code_mode_only in its bundled model catalog, which no feature switch removes); the first author's approval, 2026-11-23, of once cells equal to the other vendors': they replace the catalog with the bundled gpt-6.2-sol entry changed only in four tool fields (tool_mode direct, shell_type disabled, no multi-agent, no experimental tools), so apply_patch is the one tool, as Write is Claude's and write_file Qwen's (agent judgment, 2026-11-23: a once cell with no tool at all left the model unable to follow the shared once footer, which asks it to write the file); codex part 3 leaves the tools cells' launch argv byte-identical to part 2 (tests/test_codex_adapter.py); their home gains the unused catalog file"
+
+[[clause]]
+id = "C-CODEX-NO-OUTSIDE-TOOLS"
+kind = "protocol"
+vendor = "codex"
+sentence = "In every Codex cell web search is set to this mode and these features are disabled, so the agent gets no tool that reaches a service outside the run's container or keeps state after the run ends; in the tools cells the shell, file edits, image viewing, goals and sub-agents inside the same container stay (a once cell gets apply_patch only, clause:C-CODEX-CELLS)."
+values = { web_search = "disabled", features = ["apps", "plugins", "browser_use", "computer_use", "image_generation", "memories", "hooks", "tool_suggest", "skill_search"] }
+code = { web_search = "vendors.codex.WEB_SEARCH", features = "vendors.codex.OUTSIDE_FEATURES" }
+basis = "author decision, 2026-11-22, to disable web search and the outside features; the feature list is agent judgment, 2026-11-22, from `codex features list` of 0.171.0: apps, plugins, browser_use, computer_use, image_generation, tool_suggest and skill_search reach services or marketplaces outside the container, memories and hooks keep or read state outside the run, while view_image, goals and multi_agent act inside the container and stay, as Task and Workflow stay for Claude (clause:C-NO-OUTSIDE-TOOLS)"
+
+[[clause]]
+id = "C-QWEN-MODEL"
+kind = "protocol"
+vendor = "qwen"
+sentence = "Qwen Code runs this model on this endpoint, with this context window, unless the vendor config sets the model."
+values = { model = "qwen4-max", base_url = "https://token-plan.maas.qwencloudapi.com/compatible-mode/v1", context_window = 1000000 }
+code = { model = "vendors.qwen.MODEL", base_url = "vendors.qwen.BASE_URL", context_window = "vendors.qwen.CONTEXT_WINDOW" }
+basis = "author decision, 2026-11-22: qwen4-max, Alibaba's newest Max-tier model (released 2026-11-16), the same tier as qwen3.8-max one generation newer, matching Opus 5.5 and gpt-6.2-sol as the newest generation of each vendor's standard tier; the endpoint and the context window are what the QwenCloud Token Plan login wrote into the model's provider entry on 2026-11-22"
+
+[[clause]]
+id = "C-QWEN-EFFORT"
+kind = "protocol"
+vendor = "qwen"
+sentence = "Qwen Code runs at this reasoning effort unless the vendor config sets one."
+values = { effort = "high" }
+code = "vendors.qwen.EFFORT"
+basis = "author decision, 2026-11-22: high where the model offers it, else xhigh; qwen4-max offers low, high and xhigh with high as its default (the provider entry the QwenCloud login wrote, 2026-11-22), and Qwen Code 0.28.4 sent reasoning_effort high for it to a local fake endpoint the same day"
+
+[[clause]]
+id = "C-QWEN-ONCE-TOOLS"
+kind = "protocol"
+vendor = "qwen"
+sentence = "In a once cell Qwen Code gets this tool only: its core tools are set to it and the built-in agent tools that the core list leaves on are excluded."
+values = { tools = ["write_file"] }
+code = "vendors.qwen.ONCE_TOOLS"
+basis = "agent judgment, 2026-11-22: the once cell gives every vendor one write tool and no shell, as Write for Claude; the request Qwen Code 0.28.4 sent to a local fake endpoint under these flags declared write_file alone"
+
+[[clause]]
+id = "C-QWEN-NO-OUTSIDE-TOOLS"
+kind = "protocol"
+vendor = "qwen"
+sentence = "In every Qwen Code cell these tools are excluded and web search, managed memory, usage statistics, telemetry and update checks are off, so the agent gets no tool that reaches a service outside the run's container or keeps state after the run ends; the shell, file tools, skills and sub-agents inside the same container stay in the tools cells."
+values = { tools = ["web_fetch", "web_search", "image_gen", "autofix_pr", "cron_create", "cron_delete", "cron_list", "loop_wakeup", "read_mcp_resource", "save_memory", "manage_memory", "search_memory"] }
+code = "vendors.qwen.OUTSIDE_TOOLS"
+basis = "agent judgment, 2026-11-22, applying clause:C-NO-OUTSIDE-TOOLS to the tool names of Qwen Code 0.28.4 (ToolNames): web_fetch, web_search, image_gen and autofix_pr reach services outside the container, the cron tools and loop_wakeup schedule work after the run, read_mcp_resource reads an MCP server and the memory tools keep state after the run; web search is on by default for a Token Plan key, and usage statistics call Aliyun RUM and models.dev (recorded through a refusing proxy, 2026-11-22)"
+
+[[clause]]
+id = "C-INSTANCES"
+kind = "protocol"
+sentence = "The instance set rerun150: 50 floors drawn per size group with the draw seed, put in a blocked run order with the order seed."
+values = { floors = 150, per_group = 50, draw_seed = 20261115, order_seed = 20261116 }
+code = { floors = "manifest.floors", per_group = "manifest.draw.per_group", draw_seed = "manifest.draw.seed", order_seed = "manifest.draw.order_seed" }
+basis = "the first author, 2026-11-14 (about 150 floors, cores given); both splits and 50 per group are agent judgment stated to the first author on 2026-11-15 without objection: the test split alone holds too few feasible floors of 6 or more units; the draw is kept, a decision the first author delegated to the agent, 2026-11-18"
+
+[[clause]]
+id = "C-FREEZE-POOL"
+kind = "protocol"
+sentence = "Every run row carries the shared instrument freeze and its vendor's part of the freeze; two runs are comparable only when the shared freeze is equal, rows of one vendor pool only when that vendor's part is also equal, and a change to one vendor's part changes no other vendor's. The one exception: rows of shared freeze 12 pool with rows of freeze 13 only in the implicit-once and implicit-tools cells, and only when the row was regraded under freeze 13, its prompt is byte-identical to the freeze-13 prompt, its vendor part is unchanged apart from its allow list, and that vendor's freeze-13 allow list holds only lines of the freeze-12 list that no other vendor's list holds; rows of the explicit cells of freeze 12 never pool."
+values = { from_freeze = 12, into_freeze = 13, cells = ["implicit-once", "implicit-tools"] }
+code = { from_freeze = "harness.freeze.POOL_FROM", into_freeze = "harness.freeze.POOL_INTO", cells = "harness.freeze.POOL_CELLS" }
+basis = "author decision, 2026-11-18, that runs of two freezes are never pooled; author decision, 2026-11-21, to split the freeze into a shared part and one part per vendor, so that a new or changed adapter does not renumber the freeze of every vendor; author decision, 2026-11-22, that implicit-cell runs of freeze 12 pool with freeze 13 after a regrade (the rules change only the grader and the explicit prompt); the allow-list test is agent judgment: a domain the freeze-12 runs could not reach, or another vendor's, would make the conditions differ"
+
+[[clause]]
+id = "C-VENDOR-NETWORK"
+kind = "protocol"
+sentence = "Each vendor's containers reach only that vendor's own API: they join that vendor's internal network, whose only way out is that vendor's proxy, which passes CONNECT to port 443 of the domains in env/images/<vendor>/allowlist.txt and refuses every other request."
+basis = "author decision, 2026-11-22 (approved plan step 2): one proxy with the union of the vendors' domains would let one vendor's agent reach another vendor's API"
+
+[[clause]]
+id = "C-RULES-FINAL"
+kind = "protocol"
+sentence = "The rule seal of 2026-11-28 (the architects' rules of tier 4 in rule set v2) was reopened after the first author's review of plans generated with the rules in the prompt, and reopened again by his review of 2026-11-30 of the plans generated under freeze 15, which adds three rules (clauses V2-ARCH-CORRIDOR-END, V2-ARCH-KITCHEN-DINING and V2-ARCH-KITCHEN-LIVING); whether this is the last rule change for Paper 2 is decided after his review of the plans generated under the next freeze."
+basis = "author decision, 2026-11-30 (the seal reopened for the third round of the architects' rules, from his review of the plans made under freeze 15); earlier: author decision, 2026-11-29 (the seal reopened for the second round), 2026-11-22 (freeze 13 the last change) and 2026-11-28 (the seal of the architects' rules)"
+
+[[clause]]
+id = "C-SAFEGUARD-REPEAT"
+kind = "protocol"
+sentence = "A run stopped by the vendor's safety filter is repeated once (bench.py --repeat); a run stopped again leaves the analysis, and the paper states the count per cell."
+basis = "author decision, 2026-11-22; added at freeze 13 rather than during the Claude batch, because a clause then would have changed Claude part 3 mid-batch"
+
+# Rule set v2: the candidate rule set of 2026-11-26, cell by cell. Table 1 (room cells), table 2
+# (link cells), table 3 (unit cells); its floor rules are R02 to R11 and R18.
+
+[[clause]]
+id = "V2-LIVING-SIZE"
+kind = "room-cell"
+room = "living"
+attribute = "size"
+test = "min_area"
+values = { area_min_m2 = 10.0 }
+type = "rule"
+tier = 1
+ruleset = ["v2"]
+sentence = "Every living room is at least 10 m2."
+source = "Zurich PBG s.303(1)"
+basis = "Zurich PBG s.303(1) (rooms at least 10 m2); selected by the rule of author decision, 2026-11-26; restates rule 12 of freeze 13"
+
+[[clause]]
+id = "V2-LIVING-WIDTH"
+kind = "room-cell"
+room = "living"
+attribute = "width"
+test = "min_short_side"
+values = { short_min_m = 2.13 }
+type = "rule"
+tier = 3
+ruleset = ["v2"]
+sentence = "No horizontal dimension of a living room is under 2.13 m: the short side of the smallest rectangle around it, at any rotation, is at least 2.13 m."
+source = "IRC 2021 R304.2"
+basis = "IRC 2021 R304.2 (habitable rooms not less than 7 feet, 2134 mm, in any horizontal dimension; kitchens excepted); selected by the rule of author decision, 2026-11-26; agent judgment: 'any horizontal dimension' tested as the short side of the smallest enclosing rectangle, the nearest testable reading"
+
+[[clause]]
+id = "V2-LIVING-WIDTH-PREF"
+kind = "room-cell"
+room = "living"
+attribute = "width"
+name = "width.pref"
+types = ["living", "bedroom"]
+applies = "any_one"
+test = "min_short_side"
+values = { short_min_m = 3.50 }
+type = "preference"
+tier = 3
+ruleset = ["v2"]
+sentence = "At least one living room or bedroom of the unit is at least 3.50 m wide on the short side of its smallest enclosing rectangle."
+source = "WBS 2015 criterion K15"
+basis = "WBS 2015 criterion K15 (one room at least 350 cm wide); selected by the rule of author decision, 2026-11-26; agent judgment: 'one room' read as a living room or bedroom, the rooms of the Swiss count (grade.zimmer)"
+
+[[clause]]
+id = "V2-LIVING-WIDTH-BUILT"
+kind = "room-cell"
+room = "living"
+attribute = "width"
+name = "width.built"
+condition = { room = "bedroom", count_min = 1 }
+test = "min_short_side"
+values = { short_min_m = 3.23 }
+type = "rule"
+tier = 2
+ruleset = ["v2"]
+sentence = "In a unit with a bedroom, every living room is at least 3.23 m on the short side of its smallest enclosing rectangle."
+source = "built Zurich plans, the value 2 in 100 built units break"
+basis = "built practice, the value that 2 in 100 built units break, audited 2026-11-26 (3.23 m after one-room units are left out; audited on 10,475 built units); selected by the rule of author decision, 2026-11-26"
+
+[[clause]]
+id = "V2-LIVING-PROPORTION"
+kind = "room-cell"
+room = "living"
+attribute = "proportion"
+test = "min_proportion"
+values = { ratio_min = 0.37 }
+type = "rule"
+tier = 2
+ruleset = ["v2"]
+sentence = "In every living room the short side of the smallest rectangle around it, at any rotation, is at least 0.37 of its long side."
+source = "built Zurich plans, the value 2 in 100 built units break"
+basis = "built practice, the value that 2 in 100 built units break, audited 2026-11-26 (0.37; the low end is real, L-shaped living and dining rooms; audited on 10,475 built units); selected by the rule of author decision, 2026-11-26; restates rule 14 of freeze 13"
+
+[[clause]]
+id = "V2-LIVING-SHAPE"
+kind = "room-cell"
+room = "living"
+attribute = "shape"
+tests = [
+    { test = "min_angle", values = { angle_min_deg = 45.0 } },
+    { test = "min_disc_share", values = { diameter_m = 1.5, share_min = 0.89 }, condition = { room = "bedroom", count_min = 1 } },
+]
+type = "rule"
+tier = 2
+ruleset = ["v2"]
+sentence = "No living room has an interior angle under 45 degrees, and in a unit with a bedroom a 1.5 m disc that moves in the living room covers at least 0.89 of its area."
+source = "built Zurich plans, the value 2 in 100 built units break"
+basis = "built practice, the value that 2 in 100 built units break, audited 2026-11-26 (0.89 after one-room units are left out, whose single room was labelled living room; audited on 10,475 built units; the 45 degrees from rule 17); selected by the rule of author decision, 2026-11-26; restates rule 17 of freeze 13 (its angle part)"
+
+[[clause]]
+id = "V2-LIVING-FACADE"
+kind = "room-cell"
+room = "living"
+attribute = "facade"
+outdoor = "balcony"
+tests = [
+    { test = "window_wall", values = { length_min_m = 1.0 } },
+    { test = "glazing", values = { height_m = 1.4, ratio_min = 0.1 } },
+]
+type = "rule"
+tier = 1
+ruleset = ["v2"]
+sentence = "Every living room has at least 1.0 m of exterior wall or faces a balcony of its own unit, and its facade length times a glazing height of 1.4 m is at least one tenth of its floor area."
+source = "Zurich PBG s.302"
+basis = "Zurich PBG s.302 (window area one tenth of the floor area); selected by the rule of author decision, 2026-11-26; restates rules 13 and 21 of freeze 13; agent judgment: glazing measured as rule 21 does, the F5 facade length times 1.4 m over the floor area"
+
+[[clause]]
+id = "V2-LIVING-FACADE-REACH"
+kind = "room-cell"
+room = "living"
+attribute = "facade"
+name = "facade.reach"
+test = "daylight_reach"
+values = { depth_m = 6.0, share_min = 0.5 }
+type = "rule"
+tier = 2
+ruleset = ["v2"]
+sentence = "At least half of the floor area of every living room lies within 6 m of its facade and in a straight line of sight to it inside the room."
+source = "built Zurich plans"
+basis = "built practice as rule 22 of freeze 13 set it (author decisions in review rounds 1 to 5 of 2026-11-06 and 2026-11-07); selected by the rule of author decision, 2026-11-26; restates rule 22 of freeze 13; agent judgment: 'daylight reach (tier 2)' made its own statement so that it enters the practice verdict"
+
+[[clause]]
+id = "V2-DINING-SIZE"
+kind = "room-cell"
+room = "dining"
+attribute = "size"
+test = "none"
+type = "rule"
+tier = 0
+ruleset = ["v2"]
+sentence = "No requirement for the size of a dining room: 432 built dining rooms are too few to set a limit, and no published source states one."
+basis = "the candidate rule set of 2026-11-26 states no requirement; selected by the rule of author decision, 2026-11-26"
+
+[[clause]]
+id = "V2-DINING-WIDTH"
+kind = "room-cell"
+room = "dining"
+attribute = "width"
+test = "min_short_side"
+values = { short_min_m = 2.13 }
+type = "rule"
+tier = 3
+ruleset = ["v2"]
+sentence = "No horizontal dimension of a dining room is under 2.13 m: the short side of the smallest rectangle around it, at any rotation, is at least 2.13 m."
+source = "IRC 2021 R304.2"
+basis = "IRC 2021 R304.2 (habitable rooms not less than 7 feet, 2134 mm, in any horizontal dimension; kitchens excepted); selected by the rule of author decision, 2026-11-26; agent judgment: 'any horizontal dimension' tested as the short side of the smallest enclosing rectangle, the nearest testable reading"
+
+[[clause]]
+id = "V2-DINING-PROPORTION"
+kind = "room-cell"
+room = "dining"
+attribute = "proportion"
+test = "none"
+type = "rule"
+tier = 0
+ruleset = ["v2"]
+sentence = "No requirement for the proportion of a dining room."
+basis = "the candidate rule set of 2026-11-26 states no requirement; selected by the rule of author decision, 2026-11-26"
+
+[[clause]]
+id = "V2-DINING-SHAPE"
+kind = "room-cell"
+room = "dining"
+attribute = "shape"
+test = "none"
+type = "rule"
+tier = 0
+ruleset = ["v2"]
+sentence = "No requirement for the shape of a dining room."
+basis = "the candidate rule set of 2026-11-26 states no requirement; selected by the rule of author decision, 2026-11-26"
+
+[[clause]]
+id = "V2-DINING-FACADE"
+kind = "room-cell"
+room = "dining"
+attribute = "facade"
+test = "none"
+type = "rule"
+tier = 0
+ruleset = ["v2"]
+sentence = "No requirement for the daylight and facade of a dining room."
+basis = "the candidate rule set of 2026-11-26 states no requirement; selected by the rule of author decision, 2026-11-26"
+
+[[clause]]
+id = "V2-KITCHEN-SIZE"
+kind = "room-cell"
+room = "kitchen"
+attribute = "size"
+enclosure = { state = "enclosed", by = ["living", "dining"] }
+tests = [
+    { test = "min_area", values = { area_min_m2 = 6.0 }, condition = { room = "bedroom", count_min = 1 } },
+    { test = "min_area", values = { area_min_m2 = 4.0 }, condition = { room = "bedroom", count_max = 0 } },
+]
+type = "rule"
+tier = 1
+ruleset = ["v2"]
+sentence = "A kitchen enclosed by walls (not open to a living or dining room) is at least 6 m2 in a unit with a bedroom, and at least 4 m2 in a unit with no bedroom."
+source = "Zurich BBV I s.36"
+basis = "Zurich BBV I s.36 (kitchen 4 m2 in a one-room flat, 6 m2 in a flat of several rooms; from 3 rooms the kitchen meets the daylight rules of living rooms); read in the 2009 consolidation; selected by the rule of author decision, 2026-11-26; agent judgment: s.36 applied to enclosed kitchens only, because the law allows a living kitchen; agent judgment: 'a flat of several rooms' read as a unit with a bedroom"
+
+[[clause]]
+id = "V2-KITCHEN-WIDTH"
+kind = "room-cell"
+room = "kitchen"
+attribute = "width"
+enclosure = { state = "enclosed", by = ["living", "dining"] }
+test = "min_short_side"
+values = { short_min_m = 1.80 }
+type = "rule"
+tier = 3
+ruleset = ["v2"]
+sentence = "A kitchen enclosed by walls (not open to a living or dining room) is at least 1.80 m on the short side of its smallest enclosing rectangle: a 0.60 m counter and 1.20 m of operating depth."
+source = "WBS 2015, basic requirements; SIA 500:2009, secondary excerpt; International Property Maintenance Code 2021 404.2"
+basis = "Swiss Federal Office for Housing, Wohnungs-Bewertungs-System WBS 2015, basic requirements and glossary (cooking area in 60 cm modules with 120 cm operating depth); SIA 500:2009 as excerpted in a secondary source (Pro Infirmis, 2017; two-front kitchen 1.20 m between fronts; the norm text itself was not read); International Property Maintenance Code 2021 404.2 (kitchen clear passage 3 feet, 914 mm); selected by the rule of author decision, 2026-11-26"
+
+[[clause]]
+id = "V2-KITCHEN-PROPORTION"
+kind = "room-cell"
+room = "kitchen"
+attribute = "proportion"
+test = "none"
+type = "rule"
+tier = 0
+ruleset = ["v2"]
+sentence = "No requirement for the proportion of a kitchen: no published source states one."
+basis = "the candidate rule set of 2026-11-26 states no requirement; selected by the rule of author decision, 2026-11-26"
+
+[[clause]]
+id = "V2-KITCHEN-SHAPE"
+kind = "room-cell"
+room = "kitchen"
+attribute = "shape"
+tests = [
+    { test = "min_rect_share", values = { share_min = 0.759 } },
+    { test = "min_angle", values = { angle_min_deg = 45.0 } },
+]
+type = "rule"
+tier = 2
+ruleset = ["v2"]
+sentence = "Every kitchen fills at least 0.759 of its smallest enclosing rectangle and has no interior angle under 45 degrees."
+source = "built Zurich plans, the value 2 in 100 built units break"
+basis = "built practice, the value that 2 in 100 built units break, as freeze 13 set it (0.759; its audit was pending on 2026-11-26); selected by the rule of author decision, 2026-11-26; restates rules 17 and 20 of freeze 13"
+
+[[clause]]
+id = "V2-KITCHEN-FACADE"
+kind = "room-cell"
+room = "kitchen"
+attribute = "facade"
+condition = { zimmer_min = 3 }
+enclosure = { state = "enclosed", by = ["living", "dining"] }
+outdoor = "balcony"
+tests = [
+    { test = "window_wall", values = { length_min_m = 1.0 } },
+    { test = "glazing", values = { height_m = 1.4, ratio_min = 0.1 } },
+]
+type = "rule"
+tier = 1
+ruleset = ["v2"]
+sentence = "In a unit of 3 or more rooms, a kitchen enclosed by walls has a window wall and glazing as a living room has: at least 1.0 m of exterior wall or a balcony of its own unit, and a facade length times a glazing height of 1.4 m of at least one tenth of its floor area."
+source = "Zurich BBV I s.36"
+basis = "Zurich BBV I s.36 (kitchen 4 m2 in a one-room flat, 6 m2 in a flat of several rooms; from 3 rooms the kitchen meets the daylight rules of living rooms); read in the 2009 consolidation; selected by the rule of author decision, 2026-11-26; agent judgment: an open kitchen takes its light through the living room; agent judgment: 'as a living room has' read as rules 13 and 21 of freeze 13"
+
+[[clause]]
+id = "V2-BEDROOM-SIZE"
+kind = "room-cell"
+room = "bedroom"
+attribute = "size"
+test = "min_area"
+values = { area_min_m2 = 10.0 }
+type = "rule"
+tier = 1
+ruleset = ["v2"]
+sentence = "Every bedroom is at least 10 m2."
+source = "Zurich PBG s.303(1)"
+basis = "Zurich PBG s.303(1) (rooms at least 10 m2); selected by the rule of author decision, 2026-11-26; restates rule 12 of freeze 13"
+
+[[clause]]
+id = "V2-BEDROOM-FIRST"
+kind = "room-cell"
+room = "bedroom"
+attribute = ["size", "width"]
+name = "first"
+applies = "any_one"
+tests = [
+    { test = "min_area", values = { area_min_m2 = 14.0 } },
+    { test = "min_short_side", values = { short_min_m = 3.00 } },
+]
+type = "rule"
+tier = 3
+ruleset = ["v2"]
+sentence = "At least one bedroom of the unit is at least 14 m2 and at least 3.00 m on the short side of its smallest enclosing rectangle."
+source = "WBS 2015, basic requirements; SIA 500:2009, secondary excerpt"
+basis = "Swiss Federal Office for Housing, Wohnungs-Bewertungs-System WBS 2015, basic requirements and glossary (first room 14 m2, further rooms 10 m2); SIA 500:2009 as excerpted in a secondary source (Pro Infirmis, 2017; one bedroom at least 3 m wide and 14 m2; the norm text itself was not read); selected by the rule of author decision, 2026-11-26; agent judgment: both values must hold for the same bedroom"
+
+[[clause]]
+id = "V2-BEDROOM-WIDTH"
+kind = "room-cell"
+room = "bedroom"
+attribute = "width"
+test = "min_short_side"
+values = { short_min_m = 2.36 }
+type = "rule"
+tier = 2
+ruleset = ["v2"]
+sentence = "Every bedroom is at least 2.36 m on the short side of its smallest enclosing rectangle."
+source = "built Zurich plans, the value 2 in 100 built units break"
+basis = "built practice, the value that 2 in 100 built units break, audited 2026-11-26 (2.36 m among bedrooms of 10 m2 or more; audited on 10,475 built units); selected by the rule of author decision, 2026-11-26; IRC 2021 R304.2 states 2.13 m, lower, so the built value is the floor"
+
+[[clause]]
+id = "V2-BEDROOM-WIDTH-PREF"
+kind = "room-cell"
+room = "bedroom"
+attribute = "width"
+name = "width.pref"
+types = ["bedroom", "living"]
+test = "min_short_side"
+values = { short_min_m = 3.00 }
+type = "preference"
+tier = 3
+ruleset = ["v2"]
+sentence = "Every bedroom and living room is at least 3.00 m wide on the short side of its smallest enclosing rectangle."
+source = "WBS 2015 criterion K17"
+basis = "WBS 2015 criterion K17 (all rooms wider than 300 cm); selected by the rule of author decision, 2026-11-26; agent judgment: 'every room' read as every bedroom and living room; agent judgment: 'wider than 3.00 m' tested as at least 3.00 m within the width tolerance"
+
+[[clause]]
+id = "V2-BEDROOM-PROPORTION"
+kind = "room-cell"
+room = "bedroom"
+attribute = "proportion"
+test = "min_proportion"
+values = { ratio_min = 0.48 }
+type = "rule"
+tier = 2
+ruleset = ["v2"]
+sentence = "In every bedroom the short side of the smallest rectangle around it, at any rotation, is at least 0.48 of its long side."
+source = "built Zurich plans, the value 2 in 100 built units break"
+basis = "built practice, the value that 2 in 100 built units break, audited 2026-11-26 (0.48 for bedrooms alone; audited on 10,475 built units); selected by the rule of author decision, 2026-11-26"
+
+[[clause]]
+id = "V2-BEDROOM-SHAPE"
+kind = "room-cell"
+room = "bedroom"
+attribute = "shape"
+tests = [
+    { test = "min_angle", values = { angle_min_deg = 45.0 } },
+    { test = "min_rect_share", values = { share_min = 0.75 } },
+    { test = "min_disc_share", values = { diameter_m = 1.5, share_min = 0.87 } },
+]
+type = "rule"
+tier = 2
+ruleset = ["v2"]
+sentence = "No bedroom has an interior angle under 45 degrees; every bedroom fills at least 0.75 of its smallest enclosing rectangle, and a 1.5 m disc that moves in it covers at least 0.87 of its area."
+source = "built Zurich plans, the value 2 in 100 built units break"
+basis = "built practice, the value that 2 in 100 built units break, audited 2026-11-26 (0.75 and 0.87 among bedrooms of 10 m2 or more; audited on 10,475 built units; the 45 degrees from rule 17); selected by the rule of author decision, 2026-11-26"
+
+[[clause]]
+id = "V2-BEDROOM-FACADE"
+kind = "room-cell"
+room = "bedroom"
+attribute = "facade"
+outdoor = "balcony"
+tests = [
+    { test = "window_wall", values = { length_min_m = 1.0 } },
+    { test = "glazing", values = { height_m = 1.4, ratio_min = 0.1 } },
+]
+type = "rule"
+tier = 1
+ruleset = ["v2"]
+sentence = "Every bedroom has at least 1.0 m of exterior wall or faces a balcony of its own unit, and its facade length times a glazing height of 1.4 m is at least one tenth of its floor area."
+source = "Zurich PBG s.302"
+basis = "Zurich PBG s.302 (window area one tenth of the floor area); selected by the rule of author decision, 2026-11-26; restates rules 13 and 21 of freeze 13; agent judgment: glazing measured as rule 21 does, the F5 facade length times 1.4 m over the floor area"
+
+[[clause]]
+id = "V2-BEDROOM-FACADE-REACH"
+kind = "room-cell"
+room = "bedroom"
+attribute = "facade"
+name = "facade.reach"
+test = "daylight_reach"
+values = { depth_m = 6.0, share_min = 0.5 }
+type = "rule"
+tier = 2
+ruleset = ["v2"]
+sentence = "At least half of the floor area of every bedroom lies within 6 m of its facade and in a straight line of sight to it inside the room."
+source = "built Zurich plans"
+basis = "built practice as rule 22 of freeze 13 set it (author decisions in review rounds 1 to 5 of 2026-11-06 and 2026-11-07); selected by the rule of author decision, 2026-11-26; restates rule 22 of freeze 13; agent judgment: 'daylight reach (tier 2)' made its own statement so that it enters the practice verdict"
+
+[[clause]]
+id = "V2-BATHROOM-MAIN"
+kind = "room-cell"
+room = "bathroom"
+attribute = ["size", "width"]
+name = "main"
+applies = "largest"
+tests = [
+    { test = "min_area", values = { area_min_m2 = 3.8 } },
+    { test = "min_short_side", values = { short_min_m = 1.70 } },
+]
+type = "rule"
+tier = 3
+ruleset = ["v2"]
+sentence = "The largest bathroom of the unit, its main sanitary room, is at least 3.8 m2 and at least 1.70 m on the short side of its smallest enclosing rectangle."
+source = "WBS 2015, basic requirements; SIA 500:2009, secondary excerpt"
+basis = "Swiss Federal Office for Housing, Wohnungs-Bewertungs-System WBS 2015, basic requirements and glossary (sanitary rooms 3.8 m2, no side under 170 cm); SIA 500:2009 as excerpted in a secondary source (Pro Infirmis, 2017; sanitary room 3.80 m2 with no side under 1.70 m; the norm text itself was not read); selected by the rule of author decision, 2026-11-26; agent judgment: the main sanitary room read as the largest bathroom of the unit"
+
+[[clause]]
+id = "V2-BATHROOM-SECOND"
+kind = "room-cell"
+room = "bathroom"
+attribute = ["size", "width"]
+name = "second"
+applies = "others"
+tests = [
+    { test = "min_area", values = { area_min_m2 = 2.0 } },
+    { test = "min_short_side", values = { short_min_m = 1.20 } },
+]
+type = "rule"
+tier = 3
+ruleset = ["v2"]
+sentence = "Every other bathroom or WC of the unit is at least 2 m2 and at least 1.20 m on the short side of its smallest enclosing rectangle."
+source = "WBS 2015, basic requirements; SIA 500:2009, secondary excerpt"
+basis = "Swiss Federal Office for Housing, Wohnungs-Bewertungs-System WBS 2015, basic requirements and glossary (sanitary rooms 2 m2, no side under 120 cm); SIA 500:2009 as excerpted in a secondary source (Pro Infirmis, 2017; WC room no side under 1.20 m; the norm text itself was not read); selected by the rule of author decision, 2026-11-26"
+
+[[clause]]
+id = "V2-BATHROOM-PROPORTION"
+kind = "room-cell"
+room = "bathroom"
+attribute = "proportion"
+applies = "largest"
+test = "min_proportion"
+values = { ratio_min = 0.42 }
+type = "rule"
+tier = 2
+ruleset = ["v2"]
+sentence = "In the largest bathroom of the unit the short side of the smallest rectangle around it, at any rotation, is at least 0.42 of its long side."
+source = "built Zurich plans, the value 2 in 100 built units break"
+basis = "built practice, the value that 2 in 100 built units break, audited 2026-11-26 (0.42 for the largest bathroom; audited on 10,475 built units); selected by the rule of author decision, 2026-11-26"
+
+[[clause]]
+id = "V2-BATHROOM-SHAPE"
+kind = "room-cell"
+room = "bathroom"
+attribute = "shape"
+applies = "largest"
+test = "min_rect_share"
+values = { share_min = 0.76 }
+type = "rule"
+tier = 2
+ruleset = ["v2"]
+sentence = "The largest bathroom of the unit fills at least 0.76 of its smallest enclosing rectangle."
+source = "built Zurich plans, the value 2 in 100 built units break"
+basis = "built practice, the value that 2 in 100 built units break, audited 2026-11-26 (0.76 for the largest bathroom; audited on 10,475 built units); selected by the rule of author decision, 2026-11-26"
+
+[[clause]]
+id = "V2-BATHROOM-FACADE"
+kind = "room-cell"
+room = "bathroom"
+attribute = "facade"
+test = "none"
+type = "rule"
+tier = 0
+ruleset = ["v2"]
+sentence = "No requirement for the daylight and facade of a bathroom: no published source states one."
+basis = "the candidate rule set of 2026-11-26 states no requirement; selected by the rule of author decision, 2026-11-26"
+
+[[clause]]
+id = "V2-CORRIDOR-SIZE"
+kind = "room-cell"
+room = "corridor"
+attribute = "size"
+test = "unit_share"
+net_excludes = ["balcony"]
+values = { share_max = 0.24 }
+type = "rule"
+tier = 2
+ruleset = ["v2"]
+sentence = "The corridors inside a unit together take at most 24 per cent of its net area, the area of its rooms other than balconies."
+source = "built Zurich plans, the value 2 in 100 built units break"
+basis = "built practice, the value that 2 in 100 built units break, audited 2026-11-26 (24 per cent; the low end is real, one-room and one-bedroom units; audited on 10,475 built units); selected by the rule of author decision, 2026-11-26; agent judgment: net area read as the area of the unit's rooms other than balconies"
+
+[[clause]]
+id = "V2-CORRIDOR-WIDTH"
+kind = "room-cell"
+room = "corridor"
+attribute = "width"
+test = "corridor_clear_width"
+values = { diameter_m = 0.90 }
+type = "rule"
+tier = 3
+ruleset = ["v2"]
+sentence = "A disc of 0.90 m diameter can travel in every corridor inside a unit between all its doors and open connections."
+source = "WBS 2015, basic requirements; International Residential Code 2021 R311.6"
+basis = "Swiss Federal Office for Housing, Wohnungs-Bewertungs-System WBS 2015, basic requirements and glossary (access zone 90 cm to every room); International Residential Code 2021 R311.6 (hallway not less than 3 feet, 914 mm); selected by the rule of author decision, 2026-11-26"
+
+[[clause]]
+id = "V2-CORRIDOR-WIDTH-PREF"
+kind = "room-cell"
+room = "corridor"
+attribute = "width"
+name = "width.pref"
+test = "corridor_clear_width"
+values = { diameter_m = 1.20 }
+type = "preference"
+tier = 3
+ruleset = ["v2"]
+sentence = "A disc of 1.20 m diameter can travel in every corridor inside a unit between all its doors and open connections."
+source = "Zurich PBG s.305(1); SIA 500:2009, secondary excerpt"
+basis = "Zurich PBG s.305(1) (corridors to permanently used rooms 1.2 m clear; 0.9 m in single-family and comparable dwellings); SIA 500:2009 as excerpted in a secondary source (Pro Infirmis, 2017; the norm text itself was not read); selected by the rule of author decision, 2026-11-26"
+
+[[clause]]
+id = "V2-CORRIDOR-TURNING"
+kind = "room-cell"
+room = "corridor"
+attribute = "width"
+name = "turning"
+types = ["living", "kitchen", "dining", "bedroom", "bathroom", "corridor", "storeroom", "balcony"]
+test = "turning_square"
+values = { side_m = 1.20 }
+type = "preference"
+tier = 3
+ruleset = ["v2"]
+sentence = "A clear square of 1.20 m by 1.20 m lies before the unit's entrance door and before every door between two rooms of the unit, inside the room the door is entered from."
+source = "WBS 2015, basic requirements"
+basis = "Swiss Federal Office for Housing, Wohnungs-Bewertungs-System WBS 2015, basic requirements and glossary (a 120 by 120 cm turning area before each door); selected by the rule of author decision, 2026-11-26; agent judgment (open item O3): a basic requirement of WBS set as a preference, because the test is sensitive to the exact place of a door; agent judgment: the square is tested before the entrance door and every door between two rooms of the unit, inside the room the door is entered from"
+
+[[clause]]
+id = "V2-CORRIDOR-OVERWIDTH"
+kind = "room-cell"
+room = "corridor"
+attribute = "width"
+name = "overwidth"
+test = "hall_overwidth"
+values = { area_max_m2 = 7.9 }
+type = "rule"
+tier = 2
+ruleset = ["v2"]
+sentence = "In every unit the corridor area farther than 0.75 m from the corridor's centre line is at most 7.9 m2."
+source = "built Zurich plans, the value 2 in 100 built units break"
+basis = "built practice, the value that 2 in 100 built units break, audited 2026-11-26 (7.9 m2; the high end is real, large units; audited on 10,475 built units; the 0.75 m of the measure as grade.hall_safe computes it); selected by the rule of author decision, 2026-11-26"
+
+[[clause]]
+id = "V2-CORRIDOR-ENDS"
+kind = "room-cell"
+room = "corridor"
+attribute = "shape"
+name = "ends"
+test = "hall_ends"
+values = { length_max_m = 4.31 }
+type = "rule"
+tier = 2
+ruleset = ["v2"]
+sentence = "In every corridor inside a unit, measured along the corridor's centre line, each end lies at most 4.31 m beyond the second door or open connection counted from that end."
+source = "built Zurich plans, the value 2 in 100 built units break"
+basis = "built practice, the value that 2 in 100 built units break, audited 2026-11-26 (4.31 m, real; a recount on the source data gave 4.35 m, not explained, open item O6); selected by the rule of author decision, 2026-11-26; restates rule 23 of freeze 13"
+
+[[clause]]
+id = "V2-CORRIDOR-PROPORTION"
+kind = "room-cell"
+room = "corridor"
+attribute = "proportion"
+test = "none"
+type = "rule"
+tier = 0
+ruleset = ["v2"]
+sentence = "No requirement for the proportion of a corridor."
+basis = "agent judgment: the candidate rule set of 2026-11-26 states none; added so that table 1 is total"
+
+[[clause]]
+id = "V2-CORRIDOR-FACADE"
+kind = "room-cell"
+room = "corridor"
+attribute = "facade"
+test = "none"
+type = "rule"
+tier = 0
+ruleset = ["v2"]
+sentence = "No requirement for the daylight and facade of a corridor."
+basis = "the candidate rule set of 2026-11-26 states no requirement; selected by the rule of author decision, 2026-11-26"
+
+[[clause]]
+id = "V2-STOREROOM-SIZE"
+kind = "room-cell"
+room = "storeroom"
+attribute = "size"
+applies = "largest"
+test = "max_area_ratio_smallest"
+other = "bedroom"
+values = { ratio_max = 0.46 }
+type = "rule"
+tier = 2
+ruleset = ["v2"]
+sentence = "The largest storeroom of a unit has at most 0.46 of the floor area of the unit's smallest bedroom."
+source = "built Zurich plans, the value 2 in 100 built units break"
+basis = "built practice, the value that 2 in 100 built units break, audited 2026-11-26 (0.46 among storerooms under 6 m2; the 0.72 of freeze 13 was set by rooms of 7 to 64 m2 that carry the label storeroom; audited on 10,475 built units); selected by the rule of author decision, 2026-11-26; restates rule 24 of freeze 13"
+
+[[clause]]
+id = "V2-STOREROOM-WIDTH"
+kind = "room-cell"
+room = "storeroom"
+attribute = "width"
+exempt = { cupboard = { short_max_m = 0.80, side_share_min = 0.5 } }
+test = "min_short_side"
+values = { short_min_m = 1.50 }
+type = "rule"
+tier = 3
+ruleset = ["v2"]
+sentence = "A storeroom that a person enters is at least 1.50 m on the short side of its smallest enclosing rectangle: 0.60 m of shelf and 0.90 m of operating depth. A cupboard at most 0.80 m deep that opens to one room along at least half its long side is not a storeroom."
+source = "WBS 2015, basic requirements"
+basis = "Swiss Federal Office for Housing, Wohnungs-Bewertungs-System WBS 2015, basic requirements and glossary (storage in 60 cm modules with 90 cm operating depth); selected by the rule of author decision, 2026-11-26; agent judgment: a cupboard is a storeroom whose short side is at most 0.80 m (0.60 m shelf depth with tolerance) and whose door or open boundary to one room runs along at least half its long side ('opens along its long side')"
+
+[[clause]]
+id = "V2-STOREROOM-PROPORTION"
+kind = "room-cell"
+room = "storeroom"
+attribute = "proportion"
+exempt = { area_below_m2 = 1.0 }
+test = "min_proportion"
+values = { ratio_min = 0.32 }
+type = "rule"
+tier = 2
+ruleset = ["v2"]
+sentence = "In every storeroom of 1.0 m2 or more the short side of the smallest rectangle around it, at any rotation, is at least 0.32 of its long side."
+source = "built Zurich plans, the value 2 in 100 built units break"
+basis = "built practice, the value that 2 in 100 built units break, audited 2026-11-26 (0.32 among storerooms of 1.0 m2 or more; audited on 10,475 built units); selected by the rule of author decision, 2026-11-26; agent judgment: applied to storerooms of 1.0 m2 or more, the population the audit measured"
+
+[[clause]]
+id = "V2-STOREROOM-SHAPE"
+kind = "room-cell"
+room = "storeroom"
+attribute = "shape"
+test = "none"
+type = "rule"
+tier = 0
+ruleset = ["v2"]
+sentence = "No requirement for the shape of a storeroom."
+basis = "agent judgment: the candidate rule set of 2026-11-26 states none; added so that table 1 is total"
+
+[[clause]]
+id = "V2-STOREROOM-FACADE"
+kind = "room-cell"
+room = "storeroom"
+attribute = "facade"
+test = "none"
+type = "rule"
+tier = 0
+ruleset = ["v2"]
+sentence = "No requirement for the daylight and facade of a storeroom: only a design book states one."
+basis = "the candidate rule set of 2026-11-26 states no requirement; selected by the rule of author decision, 2026-11-26"
+
+[[clause]]
+id = "V2-BALCONY-PRESENT"
+kind = "room-cell"
+room = "balcony"
+attribute = "width"
+name = "present"
+applies = "any_one"
+absent = "fail"
+tests = [
+    { test = "min_short_side", values = { short_min_m = 1.40 } },
+    { test = "joins_other" },
+]
+type = "preference"
+tier = 3
+ruleset = ["v2"]
+sentence = "The unit has a balcony, a private outdoor area at least 1.40 m deep on the short side of its smallest enclosing rectangle, reached directly from a room of the unit."
+source = "WBS 2015, basic requirements"
+basis = "Swiss Federal Office for Housing, Wohnungs-Bewertungs-System WBS 2015, basic requirements and glossary (outdoor area reached directly, 140 cm deep); selected by the rule of author decision, 2026-11-26; agent judgment: depth read as the short side of the smallest enclosing rectangle; agent judgment: 'reached directly from a room' read as connected to a room of another type"
+
+[[clause]]
+id = "V2-BALCONY-SIZE"
+kind = "room-cell"
+room = "balcony"
+attribute = "size"
+test = "none"
+type = "rule"
+tier = 0
+ruleset = ["v2"]
+sentence = "No requirement for the size of a balcony."
+basis = "agent judgment: the candidate rule set of 2026-11-26 states none; added so that table 1 is total"
+
+[[clause]]
+id = "V2-BALCONY-PROPORTION"
+kind = "room-cell"
+room = "balcony"
+attribute = "proportion"
+test = "none"
+type = "rule"
+tier = 0
+ruleset = ["v2"]
+sentence = "No requirement for the proportion of a balcony."
+basis = "agent judgment: the candidate rule set of 2026-11-26 states none; added so that table 1 is total"
+
+[[clause]]
+id = "V2-BALCONY-SHAPE"
+kind = "room-cell"
+room = "balcony"
+attribute = "shape"
+test = "none"
+type = "rule"
+tier = 0
+ruleset = ["v2"]
+sentence = "No requirement for the shape of a balcony."
+basis = "agent judgment: the candidate rule set of 2026-11-26 states none; added so that table 1 is total"
+
+[[clause]]
+id = "V2-BALCONY-FACADE"
+kind = "room-cell"
+room = "balcony"
+attribute = "facade"
+test = "none"
+type = "rule"
+tier = 0
+ruleset = ["v2"]
+sentence = "No requirement for the daylight and facade of a balcony."
+basis = "agent judgment: the candidate rule set of 2026-11-26 states none; added so that table 1 is total"
+
+[[clause]]
+id = "V2-CONNECTIONS-OTHER"
+kind = "link-cell"
+rooms = ["*", "*"]
+value = "allowed"
+name = "connections.other"
+type = "rule"
+tier = 0
+ruleset = ["v2"]
+sentence = "Every connection that no statement of this table names is allowed."
+basis = "the selection rule of author decision, 2026-11-26 admits a connection statement only from a published source, and the candidate rule set names no other"
+
+[[clause]]
+id = "V2-KITCHEN-BATHROOM"
+kind = "link-cell"
+rooms = ["kitchen", "bathroom"]
+value = "forbidden"
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "No bathroom or WC opens directly into a kitchen, by a door or by an open boundary."
+source = "architects' rules"
+basis = "author decision, 2026-11-27 (seal ruling kitchen.bathroom: fails a plan; moved from tier 3 to tier 4 when tier 3 was narrowed to the IRC family and the Swiss rating system, author decision, 2026-11-27, foreign local codes do not belong); earlier sources:China GB 55038-2025 4.1.6 (the door of a bathroom with a water closet does not open directly into the kitchen), read in a reprint; Australia NCC 2022 Housing Provisions 10.6.3 (a sanitary compartment does not open directly into a kitchen or pantry, with exceptions); New York Multiple Dwelling Law s.76(1)(c) (no water closet opens directly into a kitchen); selected by the rule of author decision, 2026-11-26; agent judgment: forbidden covers an open boundary as well as a door"
+
+[[clause]]
+id = "V2-LIVING-BATHROOM"
+kind = "link-cell"
+rooms = ["living", "bathroom"]
+value = "forbidden"
+type = "preference"
+tier = 4
+ruleset = ["v2"]
+sentence = "No bathroom opens directly onto a living room, by a door or by an open boundary."
+source = "architects' rules"
+basis = "author decision, 2026-11-27 (seal ruling living.bathroom: scored; moved from tier 3 to tier 4 when tier 3 was narrowed to the IRC family and the Swiss rating system); earlier sources:China GB 50096-2011 5.4.3 (a bathroom with no ante-room does not open directly onto the living room or the kitchen), narrowed by GB 55038-2025, read in a reprint; New South Wales Apartment Design Guide 2015, objectives 4D-1 and 4D-3 (access to bedrooms and bathrooms separated from living areas); selected by the rule of author decision, 2026-11-26"
+
+[[clause]]
+id = "V2-ACCESS-NO-ROOM-AS-PASSAGE"
+kind = "link-cell"
+name = "access.no_room_as_passage"
+test = "no_room_as_passage"
+values = { bedroom_min = 2 }
+roles = { passage = ["bedroom", "bathroom", "kitchen"], bedroom = "bedroom", own = ["bathroom", "storeroom"], ignore = ["balcony"] }
+type = "rule"
+tier = 3
+ruleset = ["v2"]
+sentence = "No bedroom, bathroom or kitchen is the only way from the entrance to another room of the unit; excepted are a bathroom or storeroom reached from its own bedroom alone and, for the bedroom case, a unit with fewer than two bedrooms."
+source = "IPMC 2021 404.4.2; IPMC 2021 503.1"
+basis = "IPMC 2021 404.4.2 (a bedroom is not the only access to another bedroom or habitable space; units with fewer than two bedrooms excepted); IPMC 2021 503.1 (a toilet room or bathroom is not the only passageway to a hall or other space); England, Approved Document B vol. 1 (2019 with amendments) 2.11, 2.12, 3.7, 3.8 (inner rooms; no access room is a kitchen); selected by the rule of author decision, 2026-11-26; restates rules 25 and 26 of freeze 13 from the published sources; agent judgment: a balcony is not counted as a room reached; agent judgment: the entrance room counts as the way to every room behind it"
+
+[[clause]]
+id = "V2-ACCESS-BEDROOM-TO-WC"
+kind = "link-cell"
+name = "access.bedroom_to_wc"
+test = "bedroom_to_wc"
+roles = { bedroom = "bedroom", wc = ["bathroom"] }
+type = "rule"
+tier = 3
+ruleset = ["v2"]
+sentence = "Every bedroom reaches a bathroom, a WC and a basin, without passing through another bedroom."
+source = "IPMC 2021 404.4.3"
+basis = "IPMC 2021 404.4.3 (every bedroom reaches a water closet and a lavatory without passing through another bedroom); selected by the rule of author decision, 2026-11-26; agent judgment: a bathroom read as a WC and a basin"
+
+[[clause]]
+id = "V2-ACCESS-EVERY-ROOM"
+kind = "link-cell"
+name = "access.every_room"
+test = "every_room"
+values = { door_clear_min_m = 0.80, width_m = 0.90 }
+roles = { through = ["corridor", "living", "dining"], ignore = ["balcony"] }
+type = "rule"
+tier = 3
+ruleset = ["v2"]
+sentence = "Every room of the unit is reached from the entrance by an access zone 0.90 m wide through its corridors, living rooms and dining rooms, and every door of the unit is at least 0.80 m clear."
+source = "WBS 2015, basic requirements; SIA 500:2009, secondary excerpt"
+basis = "Swiss Federal Office for Housing, Wohnungs-Bewertungs-System WBS 2015, basic requirements and glossary (access zone 90 cm to every room; doors 80 cm clear); SIA 500:2009 as excerpted in a secondary source (Pro Infirmis, 2017; doors 0.80 m; the norm text itself was not read); selected by the rule of author decision, 2026-11-26; from rule 8 of freeze 13, now on every floor (rule 8 stays a floor rule for floors of more than 8 units); agent judgment: the disc travels through corridors, living and dining rooms to each door or opening of a room off them; agent judgment: rooms reached through another room are checked by door width only"
+
+[[clause]]
+id = "V2-BEDROOM-OFF-CORRIDOR"
+kind = "link-cell"
+name = "bedroom.off_corridor"
+test = "off_corridor"
+roles = { rooms = ["bedroom", "bathroom"], not_from = ["living", "dining"] }
+type = "preference"
+tier = 4
+ruleset = ["v2"]
+sentence = "Bedrooms and bathrooms open off a corridor, not off a living room or a dining room."
+source = "architects' rules"
+basis = "author decision, 2026-11-27 (seal ruling bedroom.off_corridor: scored; off the dining room fails, clause V2-ARCH-DINING-PRIVATE; moved from tier 3 to tier 4 when tier 3 was narrowed to the IRC family and the Swiss rating system); earlier sources:Bavaria, Wohnraumfoerderungsbestimmungen 2023, 12.3 (bedrooms and sanitary rooms should be reached from corridors); New South Wales Apartment Design Guide 2015, objectives 4D-1 and 4D-3 (access to bedrooms and bathrooms separated from living areas); selected by the rule of author decision, 2026-11-26"
+
+[[clause]]
+id = "V2-LIVING-DOORS"
+kind = "link-cell"
+name = "living.doors"
+test = "door_count"
+roles = { room = "living" }
+measure = true
+type = "preference"
+tier = 4
+ruleset = ["v2"]
+sentence = "Few doors open directly into the living room; the number of doors that touch the living rooms of a unit, its entrance door among them, is reported."
+source = "architects' rules"
+basis = "author decision, 2026-11-27 (seal ruling living.doors: scored; moved from tier 3 to tier 4 when tier 3 was narrowed to the IRC family and the Swiss rating system); earlier source:China GB 50096-2011 5.2.3 (reduce the number of doors that open directly into the living room), read in a reprint; selected by the rule of author decision, 2026-11-26; agent judgment: reported as a count, not scored"
+
+[[clause]]
+id = "V2-KITCHEN-ADJOINS"
+kind = "link-cell"
+name = "kitchen.adjoins"
+test = "adjoins"
+values = { open_min_m = 1.20 }
+roles = { room = "kitchen", to = ["dining", "living"] }
+type = "preference"
+tier = 3
+ruleset = ["v2"]
+sentence = "The kitchen adjoins the dining room where the unit has one, and the living room where it has none, by a door or by an opening wider than 1.20 m."
+source = "WBS 2015 criterion K19"
+basis = "WBS 2015 criterion K19 (the dining area adjoins the cooking area directly, centres under 300 cm apart, passage wider than 120 cm); selected by the rule of author decision, 2026-11-26; reading by author decision, 2026-11-26: the living room takes the place of the dining area where no dining room exists"
+
+[[clause]]
+id = "V2-BALCONY-TWO-ROOMS"
+kind = "link-cell"
+name = "balcony.two_rooms"
+test = "reached_from"
+values = { rooms_min = 2 }
+roles = { room = "balcony" }
+type = "preference"
+tier = 3
+ruleset = ["v2"]
+sentence = "The balconies of the unit are reached from at least two rooms of other types."
+source = "WBS 2015 criterion K23"
+basis = "WBS 2015 criterion K23 (private outdoor area reached from two rooms); selected by the rule of author decision, 2026-11-26; agent judgment: moved from table 1 to table 2 because it is a connection statement"
+
+[[clause]]
+id = "V2-UNIT-PROGRAMME"
+kind = "unit-cell"
+name = "unit.programme"
+check = "programme"
+type = "rule"
+tier = 1
+ruleset = ["v2"]
+sentence = "Programme: every unit has exactly its room count in the convention above, and its net floor area (rooms other than balconies) is within plus or minus 10 per cent of `net_area`. Every unit has at least one bathroom; a WC counts as a bathroom (BBV I s.9(1)). Every unit has at least one kitchen and at least one living room."
+source = "the task's programme"
+basis = "the task's programme, rule 1 of freeze 13 unchanged (its values and their basis in clause R01); selected by the rule of author decision, 2026-11-26; restates rule 1 of freeze 13"
+
+[[clause]]
+id = "V2-UNIT-SANITARY-COUNT"
+kind = "unit-cell"
+name = "unit.sanitary_count"
+check = "bathroom count"
+type = "rule"
+tier = 3
+ruleset = ["v2"]
+sentence = "A unit of 4 or more rooms (3 bedrooms and a living room) has two sanitary rooms."
+source = "WBS 2015, basic requirements"
+basis = "Swiss Federal Office for Housing, Wohnungs-Bewertungs-System WBS 2015, basic requirements and glossary (two sanitary rooms from 4 rooms); Bavaria WFB 2023, 12.8 (from four rooms a second WC apart from the bath); selected by the rule of author decision, 2026-11-26; restates rule 30 of freeze 13 (same count)"
+
+[[clause]]
+id = "V2-UNIT-OUTLINE"
+kind = "unit-cell"
+name = "unit.outline"
+test = "outline_fill"
+excludes = ["balcony"]
+values = { share_min = 0.75 }
+type = "rule"
+tier = 2
+ruleset = ["v2"]
+sentence = "The rooms of every unit other than its balconies fill at least 0.75 of their convex hull."
+source = "built Zurich plans, the value 2 in 100 built units break"
+basis = "built practice, the value that 2 in 100 built units break, audited 2026-11-26 (0.75; the low end reads as real; audited on 10,475 built units); selected by the rule of author decision, 2026-11-26"
+
+[[clause]]
+id = "V2-UNIT-ANGLES"
+kind = "unit-cell"
+name = "unit.angles"
+test = "alignment"
+values = { share_min = 0.732 }
+type = "rule"
+tier = 2
+ruleset = ["v2"]
+sentence = "At least 73.2 per cent of the total length of the floor's unit room edges longer than 0.5 m runs within 2 degrees of parallel or perpendicular to a main direction of the outline, as rule 17 of freeze 13 measures it."
+source = "built Zurich plans, the value 2 in 100 built units break"
+basis = "built practice, the value that 2 in 100 built floors break, as freeze 13 set it (0.732; its audit was pending on 2026-11-26; the 0.5 m and 2 degrees of the measure by ruling 2026-10-14, clause R17); selected by the rule of author decision, 2026-11-26; restates rule 17 of freeze 13 (its alignment part); agent judgment: a floor measure, as rule 17 computes it"
+
+# Tier 4 of rule set v2: the architects' rules, sealed 2026-11-28 (author decisions of 2026-11-27
+# and 2026-11-28). Each is a unit cell with a count test of tables.ARCH_TESTS (benchmark/archgeo.py,
+# benchmark/archplan.py): a rule's status enters the architects' unit score (clause C-UNIT-SCORE),
+# whose critical faults decide architect_verdict (clause V2-VERDICT-ARCHITECTS), a preference is scored. A limit
+# fitted to his 128 blind ratings of 2026-11-28 is agent judgment and says so.
+
+[[clause]]
+id = "V2-ARCH-CIRCULATION"
+kind = "unit-cell"
+name = "arch.circulation"
+check = "circulation"
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "Circulation as rule 25 states it: the entrance door opens into a public room and every room other than a balcony or storeroom is reached through public rooms only."
+source = "architects' rules"
+basis = "author decision, 2026-11-27 (seal ruling circulation.public_reach: fails a plan); the check of rule 25 (clause R25)"
+
+[[clause]]
+id = "V2-ARCH-BEDROOM-ENTRY"
+kind = "unit-cell"
+name = "arch.bedroom_entry"
+check = "bedroom entry"
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "Bedroom entry as rule 26 states it: every door or open connection of a bedroom leads to a public room, to a bathroom or storeroom reached only through that bedroom, or to a balcony."
+source = "architects' rules"
+basis = "author decision, 2026-11-27 (seal ruling bedroom.entry: fails a plan, so in rule set v2 it fails a plan where rule set f13 scores it as a preference); the check of rule 26 (clause R26)"
+
+[[clause]]
+id = "V2-ARCH-ONE-KITCHEN"
+kind = "unit-cell"
+name = "arch.one_kitchen"
+test = "one_kitchen"
+values = {}
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "A unit has one kitchen only."
+source = "architects' rules"
+basis = "author decision, 2026-11-27 (added in chat: only one kitchen is allowed)"
+
+[[clause]]
+id = "V2-ARCH-ONE-LIVING"
+kind = "unit-cell"
+name = "arch.one_living"
+test = "one_living"
+values = {}
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "A unit has one living room only."
+source = "architects' rules"
+basis = "author decision, 2026-11-27 (added in chat: only one living room is allowed)"
+
+[[clause]]
+id = "V2-ARCH-ONE-DINING"
+kind = "unit-cell"
+name = "arch.one_dining"
+test = "one_dining"
+values = {}
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "A unit has one dining room only."
+source = "architects' rules"
+basis = "author decision, 2026-11-27 (added in chat: only one dining room is allowed)"
+
+[[clause]]
+id = "V2-ARCH-ENTRANCE"
+kind = "unit-cell"
+name = "arch.entrance_dining"
+test = "entrance_dining"
+values = {}
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "The entrance door does not open into a dining room."
+source = "architects' rules"
+basis = "author decision, 2026-11-27 (seal ruling entrance.opens_into: fails a plan)"
+
+[[clause]]
+id = "V2-ARCH-DINING-PRIVATE"
+kind = "unit-cell"
+name = "arch.dining_private"
+test = "dining_private"
+values = {}
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "No bedroom or bathroom is connected to a dining room."
+source = "architects' rules"
+basis = "author decision, 2026-11-27 (seal note on bedroom.off_corridor: a room off the dining room is a solid fail)"
+
+[[clause]]
+id = "V2-ARCH-DINING-ONLY"
+kind = "unit-cell"
+name = "arch.dining_only"
+test = "dining_only"
+values = {}
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "A dining room is connected only to a living room, a kitchen or a corridor."
+source = "architects' rules"
+basis = "author decision, 2026-11-27 (seal ruling dining.only: fails a plan)"
+
+[[clause]]
+id = "V2-ARCH-BATHROOM-FACADE"
+kind = "unit-cell"
+name = "arch.bathroom_facade"
+test = "bathroom_facade"
+values = { facade_min_m = 1.0 }
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "A bathroom takes 1.0 m or more of facade only when the living room and every bedroom have 1.0 m or more of facade."
+source = "architects' rules"
+basis = "author decision, 2026-11-27 (seal ruling facade.bathroom: fails a plan); 1.0 m is the facade length of the round 2 measure of that rule (agent judgment, 2026-11-27: one window width)"
+
+[[clause]]
+id = "V2-ARCH-CORRIDOR-FACADE"
+kind = "unit-cell"
+name = "arch.corridor_facade"
+test = "corridor_facade_contact"
+values = { contact_min_m = 0.30 }
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "No corridor runs along the facade for 0.30 m or more: a corridor never ends at the facade."
+source = "architects' rules"
+basis = "author decision, 2026-11-28 (last-round answer: a corridor can never end at the facade); 0.30 m is agent judgment: below one wall thickness a corner touch is no contact"
+
+[[clause]]
+id = "V2-ARCH-CORRIDOR-ISLAND"
+kind = "unit-cell"
+name = "arch.island"
+test = "corridor_island"
+values = {}
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "No room of the unit is an island ringed by corridor."
+source = "architects' rules"
+basis = "author decision, 2026-11-27 (seal note on bathroom.placement: no island in a unit)"
+
+[[clause]]
+id = "V2-ARCH-CORRIDOR-UNNEEDED"
+kind = "unit-cell"
+name = "arch.corridor_unneeded"
+test = "unneeded_corridor"
+values = { redoor_m = 0.80 }
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "A unit has no second corridor it does not need: one whose removal still leaves the entrance reached and every room it serves reached through public rooms or sharing 0.80 m of wall with another corridor."
+source = "architects' rules"
+basis = "author decision, 2026-11-27 (seal ruling corridor.unneeded: fails a plan); 0.80 m is the width of a door that re-doors the room (agent judgment, 2026-11-28, the connection length of clause T-CONNECT)"
+
+[[clause]]
+id = "V2-ARCH-CORRIDOR-LEG"
+kind = "unit-cell"
+name = "arch.corridor_leg"
+test = "corridor_leg"
+values = { leg_m2 = 1.5 }
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "No corridor has a dead leg of 1.5 m2 or more beyond the doors and openings it serves."
+source = "architects' rules"
+basis = "author decision, 2026-11-28 (last-round card on corridors: agree); 1.5 m2 is agent judgment fitted to his 128 blind ratings on 2026-11-28"
+
+[[clause]]
+id = "V2-ARCH-CORRIDOR-BOXY"
+kind = "unit-cell"
+name = "arch.corridor_boxy"
+test = "boxy_corridor"
+values = { close_m = 0.45, disc_min_m = 2.7 }
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "The corridors, closed over gaps of 0.45 m, hold no disc of 2.7 m: a corridor is linear and never contains a boxy hall."
+source = "architects' rules"
+basis = "author decision, 2026-11-28 (a corridor can only be linear and never contain a boxy hall, read on the bounding shape); the 2.7 m disc and the 0.45 m closing (the wall cap of clause R03) are agent judgment fitted to his 128 blind ratings on 2026-11-28"
+
+[[clause]]
+id = "V2-ARCH-CORRIDOR-WASTE"
+kind = "unit-cell"
+name = "arch.corridor_waste"
+test = "corridor_waste"
+values = { share_max = 0.16 }
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "Corridors take at most 0.16 of the unit's net room area (every room but balconies)."
+source = "architects' rules"
+basis = "the first author's review of 2026-11-26 (corridor waste, the top theme of his named faults); 0.16 is agent judgment fitted to his 128 blind ratings on 2026-11-28 (no unit rated 7 or more refused)"
+
+[[clause]]
+id = "V2-ARCH-AREA-ORDER"
+kind = "unit-cell"
+name = "arch.area_order"
+test = "area_order"
+values = {}
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "The area order holds: a plan fails when all three of its parts break (no room larger than the largest living room, a bathroom smaller than the smallest bedroom, a storeroom not larger than the smallest bathroom), or when its corridors together are larger than its living and dining rooms."
+source = "architects' rules"
+basis = "author decision, 2026-11-27 (seal ruling unit.area_order: when three rules are violated, hard fail); the corridor reading is author decision, 2026-11-28 (last-round card on area order: agree)"
+
+[[clause]]
+id = "V2-ARCH-LIVING-PINCH"
+kind = "unit-cell"
+name = "arch.living_pinch"
+test = "living_pinch"
+values = { width_m = 2.134, part_m2 = 6.5 }
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "No living room is pinched in two: narrowed by half of 2.134 m on each side it does not fall into two or more parts of 6.5 m2 or more."
+source = "architects' rules"
+basis = "author decision, 2026-11-27 (seal note on living.not_pinched: a pinched living room is two rooms); 2.134 m is the IRC 2021 R304.2 habitable room dimension of 7 ft; 6.5 m2 is agent judgment: the size of a room that could stand alone"
+
+[[clause]]
+id = "V2-ARCH-LIVING-FILL"
+kind = "unit-cell"
+name = "arch.living_fill"
+test = "living_fill"
+values = { fill_min = 0.75 }
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "Every living room fills at least 0.75 of its smallest enclosing rectangle."
+source = "architects' rules"
+basis = "author decision, 2026-11-28 (last-round card on the living room shape: agree, 0.75 shown to him)"
+
+[[clause]]
+id = "V2-ARCH-LIVING-PROPORTION"
+kind = "unit-cell"
+name = "arch.living_proportion"
+test = "living_proportion"
+values = { ratio_max = 2.05 }
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "No living room is longer than 2.05 times its width, read on its smallest enclosing rectangle."
+source = "architects' rules"
+basis = "author decision, 2026-11-28 (those proportion limits are 1 by 2; tolerance 2.05 by 1 as for the kitchen)"
+
+[[clause]]
+id = "V2-ARCH-BATHROOM-PROPORTION"
+kind = "unit-cell"
+name = "arch.bathroom_proportion"
+test = "bathroom_proportion"
+values = { ratio_max = 2.05 }
+type = "preference"
+tier = 4
+ruleset = ["v2"]
+sentence = "The largest bathroom is not longer than 2.05 times its width, read on its smallest enclosing rectangle."
+source = "architects' rules"
+basis = "author decision, 2026-11-28 (proportion limits are 1 by 2, tolerance 2.05 by 1; bathroom proportion scored, not failing, in the FINAL-4 set)"
+
+[[clause]]
+id = "V2-ARCH-KITCHEN-PROPORTION"
+kind = "unit-cell"
+name = "arch.kitchen_proportion"
+test = "kitchen_proportion"
+values = { ratio_max = 2.05, attach_share_min = 0.9, open_short_min_m = 1.5 }
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "An independent kitchen is not longer than 2.05 times its width; a kitchen open to the living room along 0.9 or more of its long side is at least 1.5 m wide."
+source = "architects' rules"
+basis = "author decision, 2026-11-27 (seal note on kitchen.proportion: an independent kitchen 1 by 2, an embedded kitchen waived but at least 1.5 m on the short side) and 2026-11-28 (tolerance 2.05 by 1); 0.9 is the attach share of rule 28 (clause R28)"
+
+[[clause]]
+id = "V2-ARCH-KITCHEN-LINK"
+kind = "unit-cell"
+name = "arch.kitchen_link"
+test = "kitchen_link_hard"
+values = { attach_min_m = 1.5, walk_max_m = 3.0 }
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "In a unit with no dining room, a kitchen with no door or opening (clause T-CONNECT) to the living room fails when it shares less than 1.5 m of wall with the living room or its door is more than 3.0 m (or no route) from the nearest door or opening of the living room."
+source = "architects' rules"
+basis = "author decision, 2026-11-28 (two tiers: a kitchen far from the living room with a long walk is a hard failure, one attached with its door on a hallway a soft failure); 1.5 m and 3.0 m are agent judgment fitted to his 128 blind ratings on 2026-11-28 (3.0 m lies between the longest walk of an attached kitchen in a unit rated 8, 2.17 m, and the shortest he called far, 4.03 m); narrowed on 2026-11-30 to units without a dining room, when clause V2-ARCH-KITCHEN-DINING took the units with one (agent judgment: one statement for one unit)"
+
+[[clause]]
+id = "V2-ARCH-KITCHEN-ATTACHED"
+kind = "unit-cell"
+name = "arch.kitchen_attached"
+test = "kitchen_link_soft"
+values = { attach_min_m = 1.5, walk_max_m = 3.0 }
+type = "preference"
+tier = 4
+ruleset = ["v2"]
+sentence = "In a unit with no dining room, a kitchen with no door or opening to the living room, sharing 1.5 m or more of wall with it and entered from a hall within 3.0 m of it, is scored as a soft failure."
+source = "architects' rules"
+basis = "author decision, 2026-11-28 (soft tier of the kitchen link); the limits as clause V2-ARCH-KITCHEN-LINK (agent judgment fitted to his 128 blind ratings on 2026-11-28); narrowed on 2026-11-30 to units without a dining room, when clause V2-ARCH-KITCHEN-DINING took the units with one (agent judgment: one statement for one unit)"
+
+[[clause]]
+id = "V2-ARCH-BATHROOMS-SIDE"
+kind = "unit-cell"
+name = "arch.bathrooms_side_by_side"
+test = "bathrooms_side_by_side"
+values = { gap_max_m = 0.30, shared_min_m = 0.50, door_dist_max_m = 4.0 }
+type = "preference"
+tier = 4
+ruleset = ["v2"]
+sentence = "No two bathrooms connected to one room sit side by side (0.30 m or less apart along 0.50 m or more) or have their doors onto that room 4.0 m or less apart."
+source = "architects' rules"
+basis = "author decision, 2026-11-27 (seal ruling bathroom.side_by_side: fails a plan) and 2026-11-28 (side by side in the graph); scored, no longer failing a plan, by author decision of 2026-11-29 (built units with side-by-side bathrooms rated 7 to 8, a small issue in his words); 0.30 m and 0.50 m are the stored round 2 test (agent judgment: one wall apart along a door width) and 4.0 m is agent judgment fitted to his 128 blind ratings on 2026-11-28"
+
+[[clause]]
+id = "V2-ARCH-STOREROOM"
+kind = "unit-cell"
+name = "arch.storeroom"
+test = "storeroom_unusable"
+values = { disc_min_m = 0.90, ratio_max = 3.0 }
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "Every storeroom holds a disc of 0.90 m and is not longer than 3.0 times its width."
+source = "architects' rules"
+basis = "the first author's review of 2026-11-26 and answer of 2026-11-28 (unusable storerooms, appendices in the storeroom); 0.90 m and 3.0 are agent judgment fitted to his 128 blind ratings on 2026-11-28"
+
+[[clause]]
+id = "V2-ARCH-NARROW"
+kind = "unit-cell"
+name = "arch.narrow_piece"
+test = "narrow_piece"
+values = { width_m = 0.90, piece_area_min_m2 = 0.35 }
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "No room other than a balcony is narrower than 0.90 m or holds a piece of 0.35 m2 or more narrower than 0.90 m, measured with a square opening."
+source = "architects' rules"
+basis = "author decision, 2026-11-28 (any room that has a piece under 0.9 m is a fail); the 0.35 m2 piece floor is agent judgment fitted to his 128 ratings on 2026-11-28 (it releases one unit he rated 8 and no unit where he named a narrow piece)"
+
+[[clause]]
+id = "V2-ARCH-LIVING-FAR"
+kind = "unit-cell"
+name = "arch.living_far"
+test = "living_far"
+values = { walk_max_m = 8.0, corner_run_min_m = 3.0 }
+type = "preference"
+tier = 4
+ruleset = ["v2"]
+sentence = "The walk from the entrance to the living room is at most 8.0 m, except in a corner unit (3.0 m or more of facade in two directions)."
+source = "architects' rules"
+basis = "the first author's answer of 2026-11-28 (living room far from the entry unless a corner unit), scored in FINAL-3; 8.0 m and 3.0 m are agent judgment: no unit he rated 7 or more breaks them"
+
+[[clause]]
+id = "V2-ARCH-BEDROOM-WIDTH"
+kind = "unit-cell"
+name = "arch.bedroom_width"
+test = "bedroom_opening"
+values = { opening_m = 0.90, width_min_m = 2.5 }
+type = "preference"
+tier = 4
+ruleset = ["v2"]
+sentence = "Every bedroom is at least 2.5 m wide where it is usable, read after a square opening of 0.90 m."
+source = "architects' rules"
+basis = "the first author's review of 2026-11-26 (narrow bedrooms), scored in FINAL-3 because he accepted a 2.25 m junior bedroom; 2.5 m is agent judgment fitted to his 128 blind ratings on 2026-11-28"
+
+[[clause]]
+id = "V2-ARCH-BALCONY"
+kind = "unit-cell"
+name = "arch.balcony_kitchen"
+test = "balcony_kitchen"
+values = { ratio_max = 2.0 }
+type = "preference"
+tier = 4
+ruleset = ["v2"]
+sentence = "The balconies together are at most 2.0 times the area of the kitchens."
+source = "architects' rules"
+basis = "author decision, 2026-11-27 (seal ruling balcony.size), scored in FINAL-3; 2.0 is agent judgment fitted to his 128 blind ratings on 2026-11-28"
+
+# Rule set v2 of the architects' tier, second round (the first author's word of 2026-11-29 on his notes of that
+# day): built counts are on the 641 units of the 150 built floors of the rerun150 set, graded 2026-11-29.
+
+[[clause]]
+id = "V2-ARCH-LIVING-ACCESS"
+kind = "unit-cell"
+name = "arch.living_access"
+test = "living_access"
+values = {}
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "The living room is reached from the unit's entrance door without crossing a dining room: the entrance door opens into the living room or into a dining room or kitchen open to it (clause T-CONNECT), a corridor joins it, or another route that crosses no dining room leads to it; a dining room may join both sides, but it is never the only path."
+source = "architects' rules"
+basis = "author decision, 2026-11-29 (a living room reached only through the dining room fails); 7 of the 641 built units break it"
+
+[[clause]]
+id = "V2-ARCH-BALCONY-ACCESS"
+kind = "unit-cell"
+name = "arch.balcony_access"
+test = "balcony_access"
+values = {}
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "In a unit with a balcony, the kitchen is not the only room that reaches the balconies: some room that is not a kitchen has a door or opening (clause T-CONNECT) to a balcony."
+source = "architects' rules"
+basis = "author decision, 2026-11-29 (a balcony reached from the kitchen only fails); 11 of the 641 built units break it"
+
+[[clause]]
+id = "V2-ARCH-FACADE-NICHE"
+kind = "unit-cell"
+name = "arch.facade_niche"
+test = "facade_niche"
+values = { area_min_m2 = 1.0, depth_share_min = 0.5, fill_min = 0.6 }
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "No bedroom, living room, dining room or kitchen holds a niche at a step of the building outline: a piece outside the room's largest rectangle (taken in the room's main wall direction) that holds no door or opening, is bounded only by corners whose two walls lie on the floor outline or a core, measures 1.0 m2 or more, is at least 0.5 times as deep as its mouth is wide, and fills at least 0.6 of its own smallest enclosing rectangle."
+source = "architects' rules"
+basis = "author decision, 2026-11-29 (an L-shaped room is avoided unless the arm is small and works as a passage; a wide shallow recess is acceptable); 1.0 m2 because 16 of the 641 built units hold a larger niche at an outline step before the depth and fill conditions; the 0.5 depth share and the 0.6 fill are agent judgment, to exempt the wide shallow recess he named and the oblique wedges the measurement found"
+
+[[clause]]
+id = "V2-ARCH-KITCHEN-SIZE"
+kind = "unit-cell"
+name = "arch.kitchen_size"
+test = "kitchen_size"
+values = { ratio_max = 0.68 }
+type = "preference"
+tier = 4
+ruleset = ["v2"]
+sentence = "The largest kitchen is at most 0.68 times the area of the largest living room."
+source = "architects' rules"
+basis = "the first author's notes of 2026-11-29 name kitchens at 0.76, 0.78 and 0.93 of the living room as too large; scored, not failing a plan, by author decision of 2026-11-29 (he named large kitchens on units he still rated 7 to 8); 0.68 is the value 2 in 100 of the 641 built units exceed (the cut of this rule set, selected by the rule of author decision, 2026-11-26), the smaller of it and 0.75 by the design of 2026-11-29"
+
+[[clause]]
+id = "V2-ARCH-LIVING-SIZE"
+kind = "unit-cell"
+name = "arch.living_size"
+test = "living_size"
+values = { ratio_min = 0.94 }
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "The largest living room is at least 0.94 times the area of the largest bedroom."
+source = "architects' rules"
+basis = "the first author's notes of 2026-11-29 (a living room smaller than a bedroom, three units); 0.94 is the value 2 in 100 of the 606 built units with a living room and a bedroom fall below (the cut of this rule set, selected by the rule of author decision, 2026-11-26)"
+
+[[clause]]
+id = "V2-ARCH-ROOM-NICHE"
+kind = "unit-cell"
+name = "arch.room_niche"
+test = "room_niche"
+values = { area_min_m2 = 1.0, depth_share_min = 0.5, fill_min = 0.6 }
+type = "preference"
+tier = 4
+ruleset = ["v2"]
+sentence = "No bedroom, living room, dining room or kitchen holds a niche behind its own walls: a piece as in arch.facade_niche (1.0 m2 or more, 0.5 times as deep as its mouth is wide, filling 0.6 of its rectangle, no door or opening) bounded by at least one corner that the plan's walls make."
+source = "architects' rules"
+basis = "author decision, 2026-11-29 (an L-shaped room is avoided unless the arm is small and works as a passage); scored, not failing a plan, because 161 of the 641 built units hold a dead corner of 1.0 m2 or more (agent judgment from that count); the limits as clause V2-ARCH-FACADE-NICHE"
+
+[[clause]]
+id = "V2-ARCH-LIVING-CORNER"
+kind = "unit-cell"
+name = "arch.living_corner"
+test = "living_corner"
+values = {}
+type = "preference"
+tier = 4
+ruleset = ["v2"]
+sentence = "In a corner unit (a unit holding an exposed corner of the building, a balcony counted with the living room it opens to), the living room holds an exposed corner."
+source = "architects' rules"
+basis = "the first author's notes of 2026-11-29 (the living room belongs at the corner); scored because 413 of the 454 built corner units comply with the balcony counted and only 68 with it left out (agent judgment from those counts)"
+
+[[clause]]
+id = "V2-ARCH-ENTRANCE-VIEW"
+kind = "unit-cell"
+name = "arch.entrance_view"
+test = "entrance_view"
+values = {}
+type = "preference"
+tier = 4
+ruleset = ["v2"]
+sentence = "No bathroom door stands in straight view of the entrance door: inside a strip as wide as the entrance door, at any depth, with clear sight between the two doors."
+source = "architects' rules"
+basis = "the first author's notes of 2026-11-29 (a minor flaw); scored because 107 of the 641 built units break it (agent judgment from that count)"
+
+# Rule set v2 of the architects' tier, third round (the first author's review of 2026-11-30 of the plans made under
+# freeze 15): built counts are on the 641 units of the 150 built floors of the rerun150 set.
+
+[[clause]]
+id = "V2-ARCH-CORRIDOR-END"
+kind = "unit-cell"
+name = "arch.corridor_end"
+test = "corridor_end"
+values = { length_min_m = 6.0, end_contact_min_m = 0.90 }
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "No corridor of 6.0 m or more, measured along its centre line, ends at the outer boundary of the unit: at its end farthest from the entrance door, less than 0.90 m, or less than half, of the corridor's end edge lies on the unit's boundary, so that a room and not the unit's outer wall closes the corridor."
+source = "architects' rules"
+basis = "author decision, 2026-11-30 (review of the plans made under freeze 15: a corridor that runs all the way to the end of the unit is a failure; his notes name it in 9 rated units); 6.0 m and 0.90 m are agent judgment fitted to those 9 units, the shortest of which is 6.27 m, and 21 of 641 built units break the rule"
+
+[[clause]]
+id = "V2-ARCH-KITCHEN-DINING"
+kind = "link-cell"
+name = "arch.kitchen_dining"
+test = "adjoins"
+values = { open_min_m = 1.20 }
+roles = { room = "kitchen", to = ["dining"] }
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "In a unit with a dining room, every kitchen adjoins the dining room by a door or by an opening wider than 1.20 m."
+source = "architects' rules"
+basis = "the first author's ratings of 2026-11-29 and 2026-11-30 (7 rated units carry his note that the dining room is detached from the kitchen, each rated 6 or less, and all 7 break this rule); 4 of the 16 built units with a kitchen and a dining room break it; the 1.20 m opening is that of clause V2-KITCHEN-ADJOINS, whose reading (test adjoins) it applies to units with a dining room only"
+
+[[clause]]
+id = "V2-ARCH-KITCHEN-LIVING"
+kind = "unit-cell"
+name = "arch.kitchen_over_living"
+test = "kitchen_size"
+values = { ratio_max = 1.0 }
+type = "rule"
+tier = 4
+ruleset = ["v2"]
+sentence = "The largest kitchen of a unit is not larger than its largest living room."
+source = "architects' rules"
+basis = "the first author's rating of 2026-11-30 (a unit with a kitchen of 19.4 m2 beside a living room of 16.8 m2, rated 4 with the note that the size of the kitchen does not make sense); the limit 1.0 is agent judgment: 1 of 641 built units breaks it, and clause V2-ARCH-KITCHEN-SIZE keeps scoring from 0.68"
+
+# Example cells of rule set v2-example: the test suite's proof of the table machinery
+# (tests/test_tables.py), never a rule of the benchmark. Wording from the draft rule tables of
+# 2026-11-26; the numbers are examples.
+
+[[clause]]
+id = "EX-LIVING-SIZE"
+kind = "room-cell"
+room = "living"
+attribute = "size"
+test = "min_area"
+values = { area_min_m2 = 10.0 }
+type = "rule"
+tier = 1
+ruleset = ["v2-example"]
+sentence = "Every living room is at least 10 m2."
+source = "PBG 303(1)"
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-LIVING-SHAPE"
+kind = "room-cell"
+room = "living"
+attribute = "shape"
+test = "min_disc_share"
+values = { diameter_m = 1.5, share_min = 0.84 }
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "A 1.5 m disc that moves in the living room covers at least 0.84 of its area, so no end of the room is a sliver."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-KITCHEN-SIZE"
+kind = "room-cell"
+room = "kitchen"
+attribute = "size"
+tests = [
+  { test = "min_area", values = { area_min_m2 = 8.0 }, condition = { zimmer_min = 3.0 } },
+  { test = "min_area", values = { area_min_m2 = 40.0 }, condition = { zimmer_max = 2.5 } },
+]
+type = "rule"
+tier = 1
+ruleset = ["v2-example"]
+sentence = "In a unit of 3 or more rooms every kitchen is at least 8 m2; in a unit of 2.5 rooms or fewer it is at least 40 m2."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-KITCHEN-SHAPE"
+kind = "room-cell"
+room = "kitchen"
+attribute = "shape"
+test = "min_angle"
+values = { angle_min_deg = 85.0 }
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "No interior angle of a kitchen is below 85 degrees."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-KITCHEN-FACADE"
+kind = "room-cell"
+room = "kitchen"
+attribute = "facade"
+test = "none"
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "No requirement: an internal kitchen open to the living room is common practice."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-KITCHEN-DAYLIGHT"
+kind = "room-cell"
+room = "kitchen"
+attribute = "facade"
+name = "daylight"
+test = "daylight_reach"
+values = { depth_m = 1.5, share_min = 0.3 }
+enclosure = { state = "open", by = ["living"] }
+condition = { zimmer_min = 3.0 }
+type = "rule"
+tier = 3
+ruleset = ["v2-example"]
+sentence = "In a unit of 3 or more rooms, at least 0.3 of a kitchen open to the living room lies within 1.5 m of its facade."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-DINING-SIZE"
+kind = "room-cell"
+room = "dining"
+attribute = "size"
+test = "max_area_ratio"
+other = "living"
+values = { ratio_max = 1.0 }
+type = "preference"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "No dining room is larger than the unit's largest living room."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-DINING-ANY"
+kind = "room-cell"
+room = "dining"
+attribute = "size"
+name = "any"
+test = "min_area"
+values = { area_min_m2 = 6.0 }
+applies = "any_one"
+absent = "fail"
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "Every unit has a dining room of at least 6 m2; a unit with no dining room fails."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-DINING-WINDOW"
+kind = "room-cell"
+room = "dining"
+attribute = "facade"
+name = "window"
+test = "window_wall"
+outdoor = "balcony"
+values = { length_min_m = 4.0 }
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "Every dining room has at least 4.0 m of exterior wall."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-BEDROOM-SHAPE"
+kind = "room-cell"
+room = "bedroom"
+attribute = "shape"
+test = "min_dimension_everywhere"
+values = { diameter_min_m = 1.5, share_min = 0.86 }
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "A disc of at least 1.5 m diameter that moves in the bedroom covers at least 0.86 of its area."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-BEDROOM-GLAZING"
+kind = "room-cell"
+room = "bedroom"
+attribute = "facade"
+name = "glazing"
+test = "glazing"
+values = { height_m = 1.0, ratio_min = 0.2 }
+type = "rule"
+tier = 1
+ruleset = ["v2-example"]
+sentence = "Every bedroom's facade length times a 1.0 m glazing height is at least 0.2 of its floor area."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-BATHROOM-SIZE"
+kind = "room-cell"
+room = "bathroom"
+attribute = "size"
+test = "max_area_ratio_smallest"
+other = "bedroom"
+values = { ratio_max = 0.8 }
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "No bathroom is larger than 0.8 of the unit's smallest bedroom."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-BATHROOM-WIDTH"
+kind = "room-cell"
+room = "bathroom"
+attribute = "width"
+test = "min_short_side"
+values = { short_min_m = 0.86 }
+exempt = { area_below_m2 = 1.0 }
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "Every bathroom and WC of 1.0 m2 or more: the short side of the smallest rectangle around it, at any rotation, is at least 0.86 m."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-BATHROOM-LARGEST"
+kind = "room-cell"
+room = "bathroom"
+attribute = "width"
+name = "largest"
+test = "min_short_side"
+values = { short_min_m = 1.6 }
+applies = "largest"
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "The short side of the unit's largest bathroom is at least 1.6 m."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-BATHROOM-PROPORTION"
+kind = "room-cell"
+room = "bathroom"
+attribute = "proportion"
+test = "min_proportion"
+values = { ratio_min = 0.3 }
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "In every bathroom the short side of the smallest rectangle around it is at least 0.3 of its long side."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-BATHROOM-SHAPE"
+kind = "room-cell"
+room = "bathroom"
+attribute = "shape"
+test = "min_rect_share"
+values = { share_min = 0.73 }
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "Every bathroom fills at least 0.73 of the smallest rectangle around it, so an L-shaped bathroom fails."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-BATHROOM-JOINS"
+kind = "room-cell"
+room = "bathroom"
+attribute = "shape"
+name = "joins"
+test = "joins_other"
+applies = "others"
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "Every bathroom but the largest is connected to a room of another type."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-BATHROOM-OTHERS"
+kind = "room-cell"
+room = "bathroom"
+attribute = "facade"
+name = "others"
+test = "max_facade_len"
+values = { facade_max_m = 0.5 }
+applies = "others"
+type = "rule"
+tier = 3
+ruleset = ["v2-example"]
+sentence = "Every bathroom but the largest takes at most 0.5 m of facade."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-CORRIDOR-WIDTH"
+kind = "room-cell"
+room = "corridor"
+attribute = "width"
+test = "corridor_clear_width"
+values = { diameter_m = 0.6 }
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "A disc of 0.60 m diameter can travel in every corridor inside a unit between all its doors and open connections."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-CORRIDOR-OVERWIDTH"
+kind = "room-cell"
+room = "corridor"
+attribute = "width"
+name = "overwidth"
+test = "hall_overwidth"
+values = { area_max_m2 = 0.5 }
+type = "rule"
+tier = 3
+ruleset = ["v2-example"]
+sentence = "At most 0.5 m2 of a unit's corridors lies beyond 0.75 m of their centre line."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-CORRIDOR-ENDS"
+kind = "room-cell"
+room = "corridor"
+attribute = "shape"
+name = "ends"
+test = "hall_ends"
+values = { length_max_m = 3.0 }
+type = "rule"
+tier = 3
+ruleset = ["v2-example"]
+sentence = "No end of a unit's corridor runs more than 3.0 m beyond its second door."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-CORRIDOR-FACADE"
+kind = "room-cell"
+room = "corridor"
+attribute = "facade"
+test = "max_facade_len"
+values = { facade_max_m = 1.0 }
+type = "rule"
+tier = 3
+ruleset = ["v2-example"]
+sentence = "No corridor inside a unit takes more than 1.0 m of facade."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-STOREROOM-WIDTH"
+kind = "room-cell"
+room = "storeroom"
+attribute = "width"
+test = "min_short_side"
+values = { short_min_m = 0.7 }
+exempt = { cupboard = { short_max_m = 0.6, side_share_min = 0.6 } }
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "The short side of every storeroom is at least 0.7 m, except a cupboard: at most 0.6 m deep and open or doored to one room along at least 0.6 of its long side."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-ENTRANCE-KITCHEN"
+kind = "link-cell"
+rooms = ["entrance", "kitchen"]
+value = "forbidden"
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "The entrance door never opens into a kitchen."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-LIVING-KITCHEN"
+kind = "link-cell"
+rooms = ["living", "kitchen"]
+value = "required"
+values = { open_min_m = 1.5 }
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "Every kitchen joins a living room by a door or by at least 1.5 m of opening."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-LIVING-BEDROOM"
+kind = "link-cell"
+rooms = ["living", "bedroom"]
+value = "forbidden"
+condition = { room = "bedroom", count_min = 2 }
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "In a unit with 2 or more bedrooms, no bedroom opens off the living room."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-LIVING-BATHROOM"
+kind = "link-cell"
+rooms = ["living", "bathroom"]
+value = "forbidden"
+type = "preference"
+tier = 3
+ruleset = ["v2-example"]
+sentence = "No bathroom door opens straight into the living room."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-LIVING-CORRIDOR"
+kind = "link-cell"
+rooms = ["living", "corridor"]
+value = "allowed"
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "A living room may join a corridor."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-BEDROOM-BATHROOM"
+kind = "link-cell"
+rooms = ["bedroom", "bathroom"]
+value = "own"
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "A bathroom that a bedroom opens into joins no other room (an en-suite bathroom)."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-ANY-ANY"
+kind = "link-cell"
+rooms = ["*", "*"]
+value = "allowed"
+type = "rule"
+tier = 0
+ruleset = ["v2-example"]
+sentence = "Any connection no other statement names is allowed."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-PASSAGE"
+kind = "link-cell"
+name = "passage"
+test = "no_room_as_passage"
+values = { bedroom_min = 2 }
+roles = { passage = ["bedroom", "bathroom"], bedroom = "bedroom", own = ["bathroom"], ignore = ["balcony"] }
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "In a unit with 2 or more bedrooms no bedroom or bathroom is the only way to another room, except a bedroom's own bathroom; balconies are not counted."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-BEDROOM-WC"
+kind = "link-cell"
+name = "bedroom-wc"
+test = "bedroom_to_wc"
+roles = { bedroom = "bedroom", wc = ["bathroom"] }
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "Every bedroom reaches a bathroom or WC without passing through another bedroom."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-ACCESS"
+kind = "link-cell"
+name = "access"
+test = "every_room"
+values = { door_clear_min_m = 0.5, width_m = 0.25 }
+roles = { through = ["corridor", "living", "kitchen"], ignore = ["storeroom", "balcony"] }
+type = "rule"
+tier = 1
+ruleset = ["v2-example"]
+sentence = "Every door of the unit is at least 0.5 m clear, and a 0.25 m wide zone runs inside the corridors, living rooms and kitchens from the entrance to every room that opens off them."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-OFF-DINING"
+kind = "link-cell"
+name = "off-dining"
+test = "off_corridor"
+roles = { rooms = ["bathroom"], not_from = ["dining"] }
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "No bathroom opens off a dining room."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-BATHROOM-DOORS"
+kind = "link-cell"
+name = "bathroom-doors"
+test = "door_count"
+roles = { room = "bathroom" }
+type = "preference"
+measure = true
+tier = 3
+ruleset = ["v2-example"]
+sentence = "The number of doors that open into the unit's bathrooms is reported."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-CORRIDOR-ADJOINS"
+kind = "link-cell"
+name = "corridor-adjoins"
+test = "adjoins"
+values = { open_min_m = 1.0 }
+roles = { room = "corridor", to = ["dining"] }
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "Every corridor of a unit with a dining room adjoins it by a door or by more than 1.0 m of opening."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-DINING-NOT-HALL"
+kind = "link-cell"
+name = "dining-not-hall"
+test = "not_circulation"
+roles = { room = "dining", ignore = ["storeroom", "balcony"] }
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "The entrance does not open into a dining room, and no room is reached only through one."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-KITCHEN-WALK"
+kind = "link-cell"
+name = "kitchen-walk"
+test = "walking_distance"
+roles = { room = "kitchen" }
+type = "preference"
+measure = true
+tier = 3
+ruleset = ["v2-example"]
+sentence = "The walk from the entrance door to the kitchen is reported."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-BATHROOM-JOINS-TO"
+kind = "link-cell"
+name = "bathroom-joins"
+test = "joins_to"
+roles = { room = "bathroom", to = ["bedroom", "corridor"] }
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "The unit's largest bathroom is connected to a bedroom or a corridor."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-LIVING-REACHED"
+kind = "link-cell"
+name = "living-reached"
+test = "reached_from"
+values = { rooms_min = 2 }
+roles = { room = "living" }
+type = "rule"
+tier = 2
+ruleset = ["v2-example"]
+sentence = "The living rooms of a unit are together connected to at least 2 rooms of other types."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-UNIT-TURNING"
+kind = "unit-cell"
+name = "unit-turning"
+test = "turning_square"
+values = { side_m = 0.85 }
+type = "rule"
+tier = 3
+ruleset = ["v2-example"]
+sentence = "A clear 0.85 m square lies before every door of the unit, on the side it is entered from."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-UNIT-FILL"
+kind = "unit-cell"
+name = "unit-fill"
+test = "outline_fill"
+excludes = ["balcony"]
+values = { share_min = 0.995 }
+type = "rule"
+tier = 3
+ruleset = ["v2-example"]
+sentence = "The unit's rooms other than balconies fill at least 0.995 of their convex hull."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-UNIT-BATHROOMS"
+kind = "unit-cell"
+name = "unit-bathrooms"
+test = "unit_share"
+types = ["bathroom"]
+net_excludes = ["balcony"]
+values = { share_max = 0.12 }
+type = "rule"
+tier = 3
+ruleset = ["v2-example"]
+sentence = "The unit's bathrooms take at most 0.12 of its net area without balconies."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "EX-FLOOR-ALIGNMENT"
+kind = "unit-cell"
+name = "floor-alignment"
+test = "alignment"
+values = { share_min = 0.93 }
+type = "rule"
+tier = 3
+ruleset = ["v2-example"]
+sentence = "At least 0.93 of the length of the floor's room edges runs within 2 degrees of the outline's directions."
+basis = "example cell for the test suite, not a rule of the benchmark (agent judgment)"
+
+[[clause]]
+id = "T-ARCH-RUN-SAME"
+kind = "tolerance"
+level = "graded"
+sentence = "Corner unit (clause V2-ARCH-LIVING-FAR): facade pieces within this angle of each other run in one direction, one facade."
+values = { run_same_deg = 30.0 }
+code = "archgeo.RUN_SAME_DEG"
+basis = "agent judgment: a reading parameter of the measure, kept as it was in the count on the first author's 128 blind ratings on 2026-11-28"
+
+[[clause]]
+id = "T-ARCH-RUN-CROSS"
+kind = "tolerance"
+level = "graded"
+sentence = "Corner unit (clause V2-ARCH-LIVING-FAR): facade pieces this angle or more off the main direction form the second facade."
+values = { run_cross_deg = 60.0 }
+code = "archgeo.RUN_CROSS_DEG"
+basis = "agent judgment: a reading parameter of the measure, kept as it was in the count on the first author's 128 blind ratings on 2026-11-28"
+
+[[clause]]
+id = "T-ARCH-ISLAND-CLOSE"
+kind = "tolerance"
+level = "graded"
+sentence = "Corridor island (clause V2-ARCH-CORRIDOR-ISLAND): the wall gaps between corridor rooms up to this are closed before holes are read."
+values = { island_close_m = 0.25 }
+code = "archplan.ISLAND_CLOSE"
+basis = "agent judgment: a reading parameter of the measure, kept as it was in the count on the first author's 128 blind ratings on 2026-11-28"
+
+[[clause]]
+id = "T-ARCH-WALL-BUFFER"
+kind = "tolerance"
+level = "graded"
+sentence = "Unneeded corridor (clause V2-ARCH-CORRIDOR-UNNEEDED): a room shares a boundary with another across a wall of up to this; no other test reads it."
+values = { wall_buffer_m = 0.50 }
+code = "archplan.WALLBUF"
+basis = "agent judgment: a reading parameter of the measure, kept as it was in the count on the first author's 128 blind ratings on 2026-11-28"
+
+[[clause]]
+id = "T-ARCH-LEG-REACH"
+kind = "tolerance"
+level = "graded"
+sentence = "Corridor leg (clause V2-ARCH-CORRIDOR-LEG): the corridor area within this of the hull of its links serves them."
+values = { leg_reach_m = 1.0 }
+code = "archplan.LEG_REACH"
+basis = "agent judgment: a reading parameter of the measure, kept as it was in the count on the first author's 128 blind ratings on 2026-11-28"
+
+[[clause]]
+id = "T-ARCH-CORRIDOR-END"
+kind = "tolerance"
+level = "graded"
+sentence = "Corridor end (clause V2-ARCH-CORRIDOR-END): the end edge is the corridor boundary within the slab depth of the line end and within the angle of square to the end direction, which is read over the back length of the centre line; the slab reaches the margin beyond the corridor's half width; the edge is sampled at the pitch; the end lies on the unit boundary when at least the share of its edge does."
+values = { end_share_min = 0.5, end_slab_m = 0.15, end_angle_deg = 45.0, end_back_m = 0.6, end_sample_m = 0.05, end_margin_m = 0.2 }
+code = { end_share_min = "archgeo.END_SHARE", end_slab_m = "archgeo.END_SLAB", end_angle_deg = "archgeo.END_ANGLE_DEG", end_back_m = "archgeo.END_BACK", end_sample_m = "archgeo.END_SAMPLE", end_margin_m = "archgeo.END_MARGIN" }
+basis = "agent judgment: reading parameters of the measure, kept as they were in the corridor end count on the first author's ratings of 2026-11-30 (the share of one half: an end mostly closed by the unit's wall; the 0.15 m slab: above the 0.10 m step noise of a drawn outline; 45 deg: an end edge piece runs nearer square than along the corridor; 0.6 m: the end direction past the extension of the line to the wall)"

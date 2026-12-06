@@ -1,0 +1,5 @@
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "FAIL at corridor.width", "architect_verdict": "FAIL at arch.narrow_piece", "chars": 6648}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "FAIL at corridor.width", "architect_verdict": "PASS", "chars": 6744}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 6637}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "FAIL at arch.corridor_waste", "chars": 7529}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 7610}

@@ -1,0 +1,6 @@
+{"verdict": "FAIL at parse", "first_failure": "parse", "practice_verdict": null, "preference_verdict": null, "chars": 11457}
+{"verdict": "FAIL at programme", "first_failure": "programme", "practice_verdict": "FAIL at glazing area", "preference_verdict": "FAIL at circulation", "chars": 13091}
+{"verdict": "FAIL at programme", "first_failure": "programme", "practice_verdict": "FAIL at glazing area", "preference_verdict": "FAIL at circulation", "chars": 13224}
+{"verdict": "FAIL at programme", "first_failure": "programme", "practice_verdict": "FAIL at bath width", "preference_verdict": "FAIL at circulation", "chars": 12402}
+{"verdict": "FAIL at programme", "first_failure": "programme", "practice_verdict": "FAIL at bath width", "preference_verdict": "FAIL at circulation", "chars": 12402}
+{"verdict": "FAIL at programme", "first_failure": "programme", "practice_verdict": "FAIL at room proportion", "preference_verdict": "FAIL at circulation", "chars": 12036}

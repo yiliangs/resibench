@@ -1,0 +1,6 @@
+{"verdict": "FAIL at parse", "first_failure": "parse", "practice_verdict": null, "preference_verdict": null, "chars": 8777}
+{"verdict": "FAIL at programme", "first_failure": "programme", "practice_verdict": "FAIL at angle regularity", "preference_verdict": "FAIL at circulation", "chars": 8674}
+{"verdict": "FAIL at programme", "first_failure": "programme", "practice_verdict": "FAIL at angle regularity", "preference_verdict": "FAIL at circulation", "chars": 9009}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at angle regularity", "preference_verdict": "PASS", "chars": 10552}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at angle regularity", "preference_verdict": "PASS", "chars": 10552}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at angle regularity", "preference_verdict": "PASS", "chars": 10552}

@@ -1,0 +1,6 @@
+{"verdict": "FAIL at tiling", "first_failure": "tiling", "practice_verdict": "FAIL at living.width.built", "preference_verdict": "FAIL at living.width", "architect_verdict": "FAIL at arch.circulation", "chars": 14259}
+{"verdict": "FAIL at tiling", "first_failure": "tiling", "practice_verdict": "FAIL at kitchen.shape", "preference_verdict": "FAIL at bedroom.first", "architect_verdict": "FAIL at arch.circulation", "chars": 13463}
+{"verdict": "FAIL at tiling", "first_failure": "tiling", "practice_verdict": "FAIL at kitchen.shape", "preference_verdict": "FAIL at access.bedroom_to_wc", "architect_verdict": "FAIL at arch.circulation", "chars": 15236}
+{"verdict": "FAIL at tiling", "first_failure": "tiling", "practice_verdict": "FAIL at bedroom.shape", "preference_verdict": "FAIL at access.bedroom_to_wc", "architect_verdict": "FAIL at arch.circulation", "chars": 13653}
+{"verdict": "FAIL at tiling", "first_failure": "tiling", "practice_verdict": "FAIL at living.width.built", "preference_verdict": "FAIL at kitchen.width", "architect_verdict": "FAIL at kitchen.bathroom", "chars": 13633}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at living.width.built", "preference_verdict": "FAIL at kitchen.width", "architect_verdict": "FAIL at kitchen.bathroom", "chars": 10325}

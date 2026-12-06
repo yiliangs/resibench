@@ -1,0 +1,653 @@
+{
+ "floor_id": 2801,
+ "condition": "given",
+ "label": "codex_implicit-tools",
+ "verdict": "PASS",
+ "first_failure": null,
+ "feasibility": "feasible",
+ "repairable_failures": [],
+ "practice_verdict": "FAIL at room proportion",
+ "practice_first_failure": "room proportion",
+ "preference_verdict": "PASS",
+ "preference_first_failure": null,
+ "checks": [
+  {
+   "check": "parse",
+   "status": "pass",
+   "detail": "4 units, 44 rooms, 2 corridors, 42 doors, 90 wall bands"
+  },
+  {
+   "check": "programme",
+   "status": "pass",
+   "detail": "rooms/target, net/target: u0 4.5/4.5 113.0/113 m2 (-0.0%), u1 4.5/4.5 112.9/113 m2 (-0.1%), u2 4.5/4.5 112.9/113 m2 (-0.1%), u3 4.5/4.5 113.0/113 m2 (-0.0%)"
+  },
+  {
+   "check": "geometry admission",
+   "status": "pass",
+   "detail": "46 polygons valid, disjoint, inside the outline, clear of the cores"
+  },
+  {
+   "check": "wall thickness",
+   "status": "pass",
+   "detail": "90 wall bands, thickest 0.26 m (cap 0.45 m)"
+  },
+  {
+   "check": "tiling",
+   "status": "pass",
+   "detail": "coverage 0.9984 (hard 0.95; sensitivity 0.98: pass)"
+  },
+  {
+   "check": "demising",
+   "status": "pass",
+   "detail": "4 units, each one region through its doors, separated by walls"
+  },
+  {
+   "check": "unit access",
+   "status": "pass",
+   "detail": "one entrance door per unit, on a corridor or stair"
+  },
+  {
+   "check": "entrance door width",
+   "status": "pass",
+   "detail": "4 unit entrances, min clear 0.91 m"
+  },
+  {
+   "check": "room door width",
+   "status": "n/a",
+   "detail": "4 units <= 8: SIA 500 not triggered (min room door clear 0.82 m, reported only)"
+  },
+  {
+   "check": "corridor width",
+   "status": "pass",
+   "detail": "route width per unit (m, 0.05 m steps): u0 1.40, u1 1.40, u2 1.40, u3 1.40"
+  },
+  {
+   "check": "escape length",
+   "status": "pass",
+   "detail": "longest indoor route per unit (m/limit): u0 14.78/35 (11 pts unreached), u1 14.58/35 (19 pts unreached), u2 14.66/35 (26 pts unreached), u3 14.59/35 (8 pts unreached)"
+  },
+  {
+   "check": "exit count",
+   "status": "pass",
+   "detail": "plate 617 m2 needs 1; stairs reached per unit u0 1, u1 1, u2 1, u3 1"
+  },
+  {
+   "check": "room minimum",
+   "status": "pass",
+   "detail": "smallest bedroom or living room 11.60 m2"
+  },
+  {
+   "check": "window wall",
+   "status": "pass",
+   "detail": "every bedroom and living room has 1 m of exterior wall or own balcony"
+  }
+ ],
+ "practice": [
+  {
+   "check": "room proportion",
+   "status": "fail",
+   "detail": "2 of 4 units below 0.37: unit 0 0.37; unit 1 0.36 (min 0.36)"
+  },
+  {
+   "check": "kitchen area",
+   "status": "pass",
+   "detail": "4 units, min 11.42 m2 (threshold 3.20 m2)"
+  },
+  {
+   "check": "bath area",
+   "status": "pass",
+   "detail": "4 units, min 3.99 m2 (threshold 1.20 m2)"
+  },
+  {
+   "check": "angle regularity",
+   "status": "pass",
+   "detail": "edge share 1.0, min interior angle 86.6 deg (thresholds 0.732, 45 deg)"
+  },
+  {
+   "check": "corridor share",
+   "status": "pass",
+   "detail": "corridor share 0.0115 (upper bound 0.087; no lower bound)"
+  },
+  {
+   "check": "bath width",
+   "status": "pass",
+   "detail": "4 units, min 2.07 m (threshold 1.26 m)"
+  },
+  {
+   "check": "kitchen shape",
+   "status": "fail",
+   "detail": "4 of 4 units below 0.759: unit 0 0.642; unit 1 0.643; unit 2 0.643; unit 3 0.643 (min 0.642)"
+  },
+  {
+   "check": "glazing area",
+   "status": "pass",
+   "detail": "4 units, none with a room whose facade at 1.4 m glazing is below 0.1 of its area at the graded level"
+  },
+  {
+   "check": "daylight reach",
+   "status": "pass",
+   "detail": "4 units, none with a room less than 0.5 lit within 6 m of its facade at the graded level"
+  },
+  {
+   "check": "hallway end",
+   "status": "pass",
+   "detail": "4 units, none with a hallway end over 4.31 m beyond its second link at the graded level"
+  },
+  {
+   "check": "storeroom ratio",
+   "status": "pass",
+   "detail": "4 units, none with a storeroom over 0.72 of the smallest bedroom's area at the graded level"
+  },
+  {
+   "check": "area order",
+   "status": "pass",
+   "detail": "4 units, none out of area order at the graded level"
+  }
+ ],
+ "preference": [
+  {
+   "check": "circulation",
+   "status": "pass",
+   "detail": "4 units, no circulation break"
+  },
+  {
+   "check": "bedroom entry",
+   "status": "pass",
+   "detail": "4 units, none with a bedroom linked to a room other than a public room, its own bathroom or storeroom, or a balcony"
+  },
+  {
+   "check": "kitchen size",
+   "status": "pass",
+   "detail": "4 units, none with a kitchen larger than the largest living room"
+  },
+  {
+   "check": "kitchen proportion",
+   "status": "pass",
+   "detail": "4 units, none with an integrated kitchen narrower than 1.5 m or another kitchen longer than 2 times its width"
+  },
+  {
+   "check": "living split",
+   "status": "pass",
+   "detail": "4 units, none with a living room pinched into two parts of 4 m2 or more by a 1.5 m disc"
+  },
+  {
+   "check": "bathroom count",
+   "status": "pass",
+   "detail": "4 units, none with 3 or more bedrooms and fewer than 2 bathrooms"
+  },
+  {
+   "check": "bathroom facing",
+   "status": "pass",
+   "detail": "4 units, none with a bathroom door facing the entrance door less than 2 m away"
+  }
+ ],
+ "practice_rate": 0.02,
+ "practice_by_rate": {
+  "0.02": {
+   "verdict": "FAIL at room proportion",
+   "first_failure": "room proportion",
+   "detail": "2 of 4 units below 0.37: unit 0 0.37; unit 1 0.36 (min 0.36)"
+  },
+  "0.05": {
+   "verdict": "FAIL at room proportion",
+   "first_failure": "room proportion",
+   "detail": "4 of 4 units below 0.42: unit 0 0.37; unit 1 0.36; unit 2 0.38; unit 3 0.39 (min 0.36)"
+  }
+ },
+ "practice_values": {
+  "units": {
+   "0": {
+    "proportion": 0.369,
+    "kitchen": 11.42,
+    "bath": 4.03,
+    "angle": 89.2,
+    "corr_width": 2.41,
+    "corr_share": 0.1371,
+    "bath_short": 2.08,
+    "kitchen_rect": 0.642,
+    "zimmer": 4.5,
+    "glazing": 0.1949,
+    "reach": 1.0,
+    "bed_entry": [],
+    "store_ratio": 0.186,
+    "area_order": {
+     "living_largest": true,
+     "bath_under_bed": true
+    },
+    "corner": true,
+    "living_r1": 0.7889,
+    "kitchen_attached": true,
+    "circulation": [],
+    "circulation_doors": null,
+    "zoning": {
+     "z_bed_public": 0,
+     "z_bed_on_route": 1,
+     "k_door_bed": null,
+     "balcony_owner": [
+      [
+       "living"
+      ]
+     ],
+     "bal_unlinked": 0,
+     "bal_bed_only": false,
+     "liv_no_balcony": false,
+     "corner_owner": {
+      "bedroom": 2,
+      "living": 2
+     },
+     "corner_service": false,
+     "cross_pub": null,
+     "cross_priv": 0.533,
+     "cross_mean": 0.533,
+     "ent_pub": 2.02,
+     "ent_priv": 0.4,
+     "ent_diff": -1.63,
+     "ent_diff_n": -0.081,
+     "walk_pub": 2.11,
+     "walk_priv": 0.85,
+     "walk_diff": -1.27,
+     "walk_diff_n": -0.063
+    },
+    "hall": {
+     "hall_ends": 4,
+     "hall_length": 8.75,
+     "hall_end_max": 2.34,
+     "hall_end_sum": 3.53,
+     "hall_living_depth": 4.99,
+     "hall_waste_depth": 7.06,
+     "hall_waste_area": 14.24,
+     "hall_beds": 3,
+     "hall_area": 15.49,
+     "hall_overwidth_area": 3.03,
+     "hall_overwidth_070": 3.49,
+     "hall_overwidth_080": 2.58,
+     "hall_overwidth_share": 0.196
+    },
+    "kitchen_size": {
+     "kitchen_max": 11.42,
+     "living_max": 36.36
+    },
+    "kitchen_proportion": [
+     {
+      "attach": 0.843,
+      "long": 5.06,
+      "short": 3.51
+     }
+    ],
+    "living_split": [
+     [
+      35.16
+     ]
+    ],
+    "bath_count": {
+     "bedrooms": 3,
+     "bathrooms": 2
+    },
+    "bath_facing": [],
+    "storage_present": true,
+    "bed_bath_walk_max": 4.24
+   },
+   "1": {
+    "proportion": 0.363,
+    "kitchen": 11.47,
+    "bath": 4.03,
+    "angle": 89.6,
+    "corr_width": 2.42,
+    "corr_share": 0.1371,
+    "bath_short": 2.07,
+    "kitchen_rect": 0.643,
+    "zimmer": 4.5,
+    "glazing": 0.1903,
+    "reach": 0.98,
+    "bed_entry": [],
+    "store_ratio": 0.18,
+    "area_order": {
+     "living_largest": true,
+     "bath_under_bed": true
+    },
+    "corner": true,
+    "living_r1": 0.793,
+    "kitchen_attached": true,
+    "circulation": [],
+    "circulation_doors": null,
+    "zoning": {
+     "z_bed_public": 0,
+     "z_bed_on_route": 1,
+     "k_door_bed": null,
+     "balcony_owner": [
+      [
+       "living"
+      ]
+     ],
+     "bal_unlinked": 0,
+     "bal_bed_only": false,
+     "liv_no_balcony": false,
+     "corner_owner": {
+      "living": 2
+     },
+     "corner_service": false,
+     "cross_pub": null,
+     "cross_priv": 0.6,
+     "cross_mean": 0.6,
+     "ent_pub": 2.02,
+     "ent_priv": 0.39,
+     "ent_diff": -1.63,
+     "ent_diff_n": -0.087,
+     "walk_pub": 2.11,
+     "walk_priv": 0.82,
+     "walk_diff": -1.29,
+     "walk_diff_n": -0.069
+    },
+    "hall": {
+     "hall_ends": 4,
+     "hall_length": 9.12,
+     "hall_end_max": 2.34,
+     "hall_end_sum": 3.7,
+     "hall_living_depth": 4.05,
+     "hall_waste_depth": 6.4,
+     "hall_waste_area": 13.08,
+     "hall_beds": 3,
+     "hall_area": 15.49,
+     "hall_overwidth_area": 3.04,
+     "hall_overwidth_070": 3.46,
+     "hall_overwidth_080": 2.63,
+     "hall_overwidth_share": 0.197
+    },
+    "kitchen_size": {
+     "kitchen_max": 11.47,
+     "living_max": 37.12
+    },
+    "kitchen_proportion": [
+     {
+      "attach": 0.843,
+      "long": 5.06,
+      "short": 3.52
+     }
+    ],
+    "living_split": [
+     [
+      35.93
+     ]
+    ],
+    "bath_count": {
+     "bedrooms": 3,
+     "bathrooms": 2
+    },
+    "bath_facing": [],
+    "storage_present": true,
+    "bed_bath_walk_max": 4.22
+   },
+   "2": {
+    "proportion": 0.382,
+    "kitchen": 11.44,
+    "bath": 3.99,
+    "angle": 89.7,
+    "corr_width": 2.41,
+    "corr_share": 0.1372,
+    "bath_short": 2.07,
+    "kitchen_rect": 0.643,
+    "zimmer": 4.5,
+    "glazing": 0.1796,
+    "reach": 0.9799,
+    "bed_entry": [],
+    "store_ratio": 0.182,
+    "area_order": {
+     "living_largest": true,
+     "bath_under_bed": true
+    },
+    "corner": true,
+    "living_r1": 0.8339,
+    "kitchen_attached": true,
+    "circulation": [],
+    "circulation_doors": null,
+    "zoning": {
+     "z_bed_public": 0,
+     "z_bed_on_route": 1,
+     "k_door_bed": null,
+     "balcony_owner": [
+      [
+       "living"
+      ]
+     ],
+     "bal_unlinked": 0,
+     "bal_bed_only": false,
+     "liv_no_balcony": false,
+     "corner_owner": {
+      "living": 2
+     },
+     "corner_service": false,
+     "cross_pub": null,
+     "cross_priv": 0.6,
+     "cross_mean": 0.6,
+     "ent_pub": 2.02,
+     "ent_priv": 0.41,
+     "ent_diff": -1.62,
+     "ent_diff_n": -0.081,
+     "walk_pub": 2.1,
+     "walk_priv": 0.87,
+     "walk_diff": -1.23,
+     "walk_diff_n": -0.062
+    },
+    "hall": {
+     "hall_ends": 4,
+     "hall_length": 8.76,
+     "hall_end_max": 2.34,
+     "hall_end_sum": 3.58,
+     "hall_living_depth": 4.99,
+     "hall_waste_depth": 7.06,
+     "hall_waste_area": 14.23,
+     "hall_beds": 3,
+     "hall_area": 15.49,
+     "hall_overwidth_area": 3.05,
+     "hall_overwidth_070": 3.5,
+     "hall_overwidth_080": 2.59,
+     "hall_overwidth_share": 0.197
+    },
+    "kitchen_size": {
+     "kitchen_max": 11.44,
+     "living_max": 37.1
+    },
+    "kitchen_proportion": [
+     {
+      "attach": 0.841,
+      "long": 5.06,
+      "short": 3.51
+     }
+    ],
+    "living_split": [
+     [
+      36.43
+     ]
+    ],
+    "bath_count": {
+     "bedrooms": 3,
+     "bathrooms": 2
+    },
+    "bath_facing": [],
+    "storage_present": true,
+    "bed_bath_walk_max": 4.24
+   },
+   "3": {
+    "proportion": 0.389,
+    "kitchen": 11.47,
+    "bath": 4.02,
+    "angle": 86.6,
+    "corr_width": 2.41,
+    "corr_share": 0.1371,
+    "bath_short": 2.07,
+    "kitchen_rect": 0.643,
+    "zimmer": 4.5,
+    "glazing": 0.1832,
+    "reach": 0.9797,
+    "bed_entry": [],
+    "store_ratio": 0.185,
+    "area_order": {
+     "living_largest": true,
+     "bath_under_bed": true
+    },
+    "corner": true,
+    "living_r1": 0.8303,
+    "kitchen_attached": true,
+    "circulation": [],
+    "circulation_doors": null,
+    "zoning": {
+     "z_bed_public": 0,
+     "z_bed_on_route": 1,
+     "k_door_bed": null,
+     "balcony_owner": [
+      [
+       "living"
+      ]
+     ],
+     "bal_unlinked": 0,
+     "bal_bed_only": false,
+     "liv_no_balcony": false,
+     "corner_owner": {
+      "bedroom": 2,
+      "living": 2
+     },
+     "corner_service": false,
+     "cross_pub": null,
+     "cross_priv": 0.6,
+     "cross_mean": 0.6,
+     "ent_pub": 2.02,
+     "ent_priv": 0.41,
+     "ent_diff": -1.62,
+     "ent_diff_n": -0.086,
+     "walk_pub": 2.11,
+     "walk_priv": 0.85,
+     "walk_diff": -1.26,
+     "walk_diff_n": -0.067
+    },
+    "hall": {
+     "hall_ends": 4,
+     "hall_length": 8.76,
+     "hall_end_max": 2.34,
+     "hall_end_sum": 3.58,
+     "hall_living_depth": 4.91,
+     "hall_waste_depth": 6.99,
+     "hall_waste_area": 14.16,
+     "hall_beds": 3,
+     "hall_area": 15.49,
+     "hall_overwidth_area": 3.04,
+     "hall_overwidth_070": 3.5,
+     "hall_overwidth_080": 2.59,
+     "hall_overwidth_share": 0.196
+    },
+    "kitchen_size": {
+     "kitchen_max": 11.47,
+     "living_max": 36.32
+    },
+    "kitchen_proportion": [
+     {
+      "attach": 0.842,
+      "long": 5.06,
+      "short": 3.52
+     }
+    ],
+    "living_split": [
+     [
+      35.65
+     ]
+    ],
+    "bath_count": {
+     "bedrooms": 3,
+     "bathrooms": 2
+    },
+    "bath_facing": [],
+    "storage_present": true,
+    "bed_bath_walk_max": 4.22
+   }
+  },
+  "align_share": 1.0,
+  "corridor_share": 0.0115
+ },
+ "held_out": {
+  "coverage": 0.9984,
+  "net_to_gross": 0.7323,
+  "corridor_share": 0.0115,
+  "proportion_min": 0.363,
+  "proportion_share_below_0.5": 0.25,
+  "edge_alignment": {
+   "dominant_dirs": [
+    [
+     80.86,
+     0.998
+    ]
+   ],
+   "rooms": {
+    "mean_deg": 0.06,
+    "share_within_2": 1.0,
+    "edge_length": 602.8
+   },
+   "corridors": {
+    "mean_deg": 0.06,
+    "share_within_2": 1.0,
+    "edge_length": 15.7
+   }
+  }
+ },
+ "escape": {
+  "0": {
+   "length": 14.78,
+   "stairs": 1,
+   "limit": 35.0,
+   "samples": 1809,
+   "unreached": 11,
+   "worst": [
+    1.37,
+    2.41
+   ]
+  },
+  "1": {
+   "length": 14.58,
+   "stairs": 1,
+   "limit": 35.0,
+   "samples": 1805,
+   "unreached": 19,
+   "worst": [
+    17.11,
+    21.64
+   ]
+  },
+  "2": {
+   "length": 14.66,
+   "stairs": 1,
+   "limit": 35.0,
+   "samples": 1814,
+   "unreached": 26,
+   "worst": [
+    4.85,
+    24.06
+   ]
+  },
+  "3": {
+   "length": 14.59,
+   "stairs": 1,
+   "limit": 35.0,
+   "samples": 1810,
+   "unreached": 8,
+   "worst": [
+    8.33,
+    45.22
+   ]
+  }
+ },
+ "corridor_width": {
+  "0": 1.4,
+  "1": 1.4,
+  "2": 1.4,
+  "3": 1.4
+ },
+ "format": {
+  "parse_error": null,
+  "converter_error": null,
+  "dangling_ends": 0,
+  "labels_in_no_space": 0,
+  "second_labels": 0,
+  "unlabelled_faces": 8,
+  "unlabelled_area": 1.0142,
+  "refused_doors": 0
+ },
+ "cell": 0.05
+}

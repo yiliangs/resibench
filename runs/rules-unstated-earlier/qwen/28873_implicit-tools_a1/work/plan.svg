@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="680" viewBox="0 0 640 680">
+<polygon points="50.4,117.6 50.0,146.8 50.0,150.4 50.8,150.4 49.2,286.4 46.8,485.6 46.8,486.4 45.2,486.4 44.8,518.8 44.8,520.0 43.6,520.4 24.4,530.8 1.2,543.6 0.0,637.2 20.0,637.6 20.0,644.0 53.2,644.4 53.2,638.0 75.6,638.0 75.6,644.0 607.2,650.0 607.6,642.0 612.4,235.6 614.8,6.0 602.0,5.6 602.0,6.0 83.6,0.0 83.6,2.0 3.6,1.2 3.6,6.4 8.0,6.4 7.6,22.0 6.8,93.2 48.0,116.4 50.4,117.6" fill="#cccccc"/>
+<polygon points="19.8,13.4 19.6,22.2 18.9,86.2 53.6,105.8 62.5,110.2 62.1,138.4 62.9,138.4 61.2,286.5 58.8,485.7 58.8,498.4 57.1,498.4 56.8,518.9 56.8,528.6 48.4,531.5 30.2,541.3 13.1,550.7 12.2,625.4 32.0,625.8 32.0,632.1 41.2,632.3 41.2,626.0 87.6,626.0 87.6,632.1 595.6,637.9 600.4,235.5 602.7,18.0 95.6,12.1 95.6,14.1 19.8,13.4" fill="#ffffff"/>
+<polygon points="296.0,407.2 378.4,408.0 379.6,300.8 326.4,300.0 319.6,300.0 319.6,299.6 297.6,299.2 296.0,407.2" fill="#888888"/>
+<polygon points="326.0,293.2 379.6,294.0 380.4,236.8 326.8,236.0 326.0,293.2" fill="#888888"/>
+<polygon points="186.0,142.0 186.0,286.0 55.2,286.0 55.2,290.0 186.0,290.0 186.0,374.0 54.0,374.0 54.0,378.0 186.0,378.0 186.0,500.0 51.2,500.0 51.2,504.0 240.0,504.0 240.0,506.0 376.0,506.0 376.0,641.6 384.0,641.6 384.0,542.0 602.8,542.0 602.8,538.0 430.0,538.0 430.0,484.0 603.6,484.0 603.6,480.0 430.0,480.0 430.0,344.0 605.2,344.0 605.2,340.0 430.0,340.0 430.0,206.0 606.8,206.0 606.8,202.0 384.0,202.0 384.0,172.0 380.0,172.0 380.0,168.0 244.0,168.0 244.0,8.0 236.0,8.0 236.0,138.0 56.0,138.0 56.0,142.0 186.0,142.0" fill="#000000"/>
+<polyline points="240.0,502.0 240.0,640.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="4,3"/>
+<polyline points="380.0,9.6 380.0,172.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="4,3"/>
+<polyline points="292.0,8.4 292.0,172.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="4,3"/>
+<circle cx="120.0" cy="76.0" r="3" fill="red"/>
+<text x="120.0" y="70.0" font-size="11" text-anchor="middle" font-family="sans-serif">bedroom u0</text>
+<circle cx="120.0" cy="216.0" r="3" fill="red"/>
+<text x="120.0" y="210.0" font-size="11" text-anchor="middle" font-family="sans-serif">bedroom u0</text>
+<circle cx="120.0" cy="332.0" r="3" fill="red"/>
+<text x="120.0" y="326.0" font-size="11" text-anchor="middle" font-family="sans-serif">bathroom u0</text>
+<circle cx="120.0" cy="432.0" r="3" fill="red"/>
+<text x="120.0" y="426.0" font-size="11" text-anchor="middle" font-family="sans-serif">storeroom u0</text>
+<circle cx="212.0" cy="320.0" r="3" fill="red"/>
+<text x="212.0" y="314.0" font-size="11" text-anchor="middle" font-family="sans-serif">corridor u0</text>
+<circle cx="120.0" cy="560.0" r="3" fill="red"/>
+<text x="120.0" y="554.0" font-size="11" text-anchor="middle" font-family="sans-serif">living u0</text>
+<circle cx="308.0" cy="560.0" r="3" fill="red"/>
+<text x="308.0" y="554.0" font-size="11" text-anchor="middle" font-family="sans-serif">kitchen u0</text>
+<circle cx="266.0" cy="100.0" r="3" fill="red"/>
+<text x="266.0" y="94.0" font-size="11" text-anchor="middle" font-family="sans-serif">corridor u1</text>
+<circle cx="336.0" cy="100.0" r="3" fill="red"/>
+<text x="336.0" y="94.0" font-size="11" text-anchor="middle" font-family="sans-serif">kitchen u1</text>
+<circle cx="492.0" cy="108.0" r="3" fill="red"/>
+<text x="492.0" y="102.0" font-size="11" text-anchor="middle" font-family="sans-serif">living u1</text>
+<circle cx="404.0" cy="360.0" r="3" fill="red"/>
+<text x="404.0" y="354.0" font-size="11" text-anchor="middle" font-family="sans-serif">corridor u1</text>
+<circle cx="512.0" cy="272.0" r="3" fill="red"/>
+<text x="512.0" y="266.0" font-size="11" text-anchor="middle" font-family="sans-serif">bedroom u1</text>
+<circle cx="512.0" cy="412.0" r="3" fill="red"/>
+<text x="512.0" y="406.0" font-size="11" text-anchor="middle" font-family="sans-serif">bedroom u1</text>
+<circle cx="512.0" cy="512.0" r="3" fill="red"/>
+<text x="512.0" y="506.0" font-size="11" text-anchor="middle" font-family="sans-serif">bathroom u1</text>
+<circle cx="492.0" cy="588.0" r="3" fill="red"/>
+<text x="492.0" y="582.0" font-size="11" text-anchor="middle" font-family="sans-serif">bedroom u1</text>
+<circle cx="268.0" cy="360.0" r="3" fill="red"/>
+<text x="268.0" y="354.0" font-size="11" text-anchor="middle" font-family="sans-serif">corridor</text>
+<rect x="236.0" y="428.0" width="8" height="8" fill="green"/>
+<rect x="262.0" y="168.0" width="8" height="8" fill="green"/>
+<rect x="292.8" y="348.0" width="8" height="8" fill="green"/>
+<rect x="208.0" y="136.0" width="8" height="8" fill="green"/>
+<rect x="184.0" y="256.0" width="8" height="8" fill="green"/>
+<rect x="184.0" y="328.0" width="8" height="8" fill="green"/>
+<rect x="184.0" y="416.0" width="8" height="8" fill="green"/>
+<rect x="208.0" y="498.0" width="8" height="8" fill="green"/>
+<rect x="400.0" y="200.0" width="8" height="8" fill="green"/>
+<rect x="424.0" y="268.0" width="8" height="8" fill="green"/>
+<rect x="424.0" y="408.0" width="8" height="8" fill="green"/>
+<rect x="424.0" y="508.0" width="8" height="8" fill="green"/>
+<rect x="400.0" y="536.0" width="8" height="8" fill="green"/>
+</svg>

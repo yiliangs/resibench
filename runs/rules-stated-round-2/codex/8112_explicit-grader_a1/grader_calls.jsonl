@@ -1,0 +1,3 @@
+{"verdict": "FAIL at corridor width", "first_failure": "corridor width", "practice_verdict": "FAIL at unit.outline", "preference_verdict": "PASS", "architect_verdict": "FAIL at arch.narrow_piece", "chars": 5560}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "FAIL at arch.corridor_end", "chars": 5853}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 5909}

@@ -1,0 +1,6 @@
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at bedroom.proportion", "preference_verdict": "FAIL at corridor.width", "architect_verdict": "FAIL at arch.narrow_piece", "chars": 6506}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "FAIL at arch.living_proportion", "chars": 6587}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 6847}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 7168}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "FAIL at corridor.width", "architect_verdict": "FAIL at arch.narrow_piece", "chars": 7179}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 7176}

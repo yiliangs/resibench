@@ -1,0 +1,4 @@
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at living.shape", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 5941}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 6000}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at living.shape", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 6058}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 6000}

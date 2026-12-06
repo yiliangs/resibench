@@ -1,0 +1,6 @@
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "FAIL at arch.bedroom_entry", "chars": 3614}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "FAIL at arch.bedroom_entry", "chars": 3614}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "FAIL at access.every_room", "architect_verdict": "PASS", "chars": 3670}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "FAIL at access.every_room", "architect_verdict": "PASS", "chars": 3670}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 3669}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 3669}

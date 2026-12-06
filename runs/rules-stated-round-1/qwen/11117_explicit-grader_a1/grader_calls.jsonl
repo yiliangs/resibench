@@ -1,0 +1,6 @@
+{"verdict": "FAIL at corridor width", "first_failure": "corridor width", "practice_verdict": "FAIL at glazing area", "preference_verdict": "FAIL at bedroom entry", "chars": 10141}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "PASS", "preference_verdict": "FAIL at bedroom entry", "chars": 9337}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "PASS", "preference_verdict": "FAIL at bedroom entry", "chars": 9337}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "FAIL at bedroom entry", "chars": 10154}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "FAIL at bedroom entry", "chars": 9810}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at angle regularity", "preference_verdict": "FAIL at bathroom facing", "chars": 9811}

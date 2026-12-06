@@ -1,0 +1,2 @@
+{"verdict": "FAIL at room minimum", "first_failure": "room minimum", "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 10850}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 10848}

@@ -1,0 +1,4 @@
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "FAIL at access.every_room", "architect_verdict": "FAIL at arch.corridor_end", "chars": 6259}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at bedroom.shape", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 6326}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at bedroom.shape", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 6326}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 6327}

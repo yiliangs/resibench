@@ -1,0 +1,3 @@
+{"verdict": "FAIL at unit access", "first_failure": "unit access", "practice_verdict": "FAIL at hallway end", "preference_verdict": "PASS", "chars": 4139}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at hallway end", "preference_verdict": "PASS", "chars": 4133}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 4186}

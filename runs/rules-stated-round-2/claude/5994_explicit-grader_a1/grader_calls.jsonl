@@ -1,0 +1,3 @@
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at bedroom.shape", "preference_verdict": "PASS", "architect_verdict": "FAIL at arch.corridor_leg", "chars": 8736}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 9152}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 9149}

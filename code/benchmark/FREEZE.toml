@@ -1,0 +1,76 @@
+# The instrument freeze (benchmark/harness/freeze.py); written by `freeze.py write`.
+# The shared part: every file all vendors run on.
+freeze = 18
+date = "2026-12-03"
+basis = "author decisions, 2026-12-03: each verdict of a table rule set is defined by its own clause over the statement statuses, the two door-width rules are reported and fail no law verdict (clause V2-VERDICT-LAW), the practice verdict fails at 3 or more distinct broken practice rules (clause V2-VERDICT-PRACTICE), and the architects' judgment fails on a critical fault of the architects' unit score, which joins the instrument as benchmark/unitscore.py with its parameters in benchmark/unit_score.json (clauses V2-VERDICT-ARCHITECTS and C-UNIT-SCORE); statement statuses, rule set f13, the prompts, the instance set and the model pins are unchanged."
+
+[files]
+"benchmark/archgeo.py" = "0490ad88cbf5ac888bf77a1f95bf08cb7b1fddd544a99a25c209952fca74394f"
+"benchmark/archplan.py" = "8231ba2a38beceaa7b97b4e464073960d2261c0a07b3e2e023bb6834a5c38982"
+"benchmark/archshape.py" = "bb188b02c6b29d9fec4765bc51dbac38a324a153344a6d1c5cb09fc350545057"
+"benchmark/build_instances.py" = "2aec90ba1bb3e863ca5411f1ea3cb6bc96a2ac6872d2ab5bc510220d666850d7"
+"benchmark/build_instances_v0.py" = "fbcf7b72854d8cde16e8d1f85d941e99bb1c770e6ae7fe2ab7c809b84266bb96"
+"benchmark/clauses.toml" = "f416cd929da688b74324fc1a58964c00abf03f937e5faa25602e2c3876acb1ea"
+"benchmark/corpus/run_corpus.py" = "f61c1d078e71b032d865ba3249f60ed9b93acd4c5536ce1c8201252aa07ee9aa"
+"benchmark/egress/egress_probe.py" = "e6c21d3491d13342766de8d38e082e5079389d44239442940a6e89db0538ddf1"
+"benchmark/grade.py" = "758dfb0024793b40b29d9a0676c40921481c6c9afcb439959b80d0832d844b7c"
+"benchmark/harness/bench.py" = "b52fb76614aa2f24bbf3b25dd73714a5451333a84228eeb54caab052df8fd60d"
+"benchmark/harness/cells.py" = "4304d0960784461eaa64bcba0c7aa0e34d345c014d300fabe99dbd089d0cb5e2"
+"benchmark/harness/contract.py" = "c34b3f23e2d85be3f4bcc2264db6cdefc8de9565ee957d29745104048946bad1"
+"benchmark/harness/env/images/base/Dockerfile" = "0919d2e8b4504762622f95392eecbdc37bbcf5c8cea6914fd515d8e20121bd60"
+"benchmark/harness/env/images/base/bench-exec" = "e117eb408b5e686022449e8796c48881db1de08a3f572a175d0c9bfd74a1a466"
+"benchmark/harness/env/images/proxy/Dockerfile" = "e134a737bab4b5eaf2051319f47d824a477c860e70141851020c681ec554090e"
+"benchmark/harness/env/images/proxy/tinyproxy.conf" = "69a0e5a43671db89ad04b40900f277f625b9fb50998d3e243045bc313a43de05"
+"benchmark/harness/env/setup-wsl.sh" = "9de5437146e6bdc05f8607055abce2f489bb797d835bf0c43dcbc1e9eeed69fe"
+"benchmark/harness/grader_tool.py" = "ffb6ccc841f9439c5c68c3e3cf96ac10f20cd893a00262126c0e7d6959b02caa"
+"benchmark/harness/regrade.py" = "0ddd9966648e9bfb9178ca74f66c8f9854d324f539207d9d814c8d8d1751a865"
+"benchmark/harness/run.py" = "a5760aa80e3c221e9b2f46942669a0b8183a0e6dc4b7f090d344fbf946089b3a"
+"benchmark/harness/sandbox.py" = "e675dae233a8e1b8cd0f4d7102c23a7940abc1d5ebbd7c662919f9322f687f6b"
+"benchmark/instances/rerun150/manifest.json" = "e117fb7e804348c7c8f8715fb103405fded7e26ad55f7cebdd0fa476c9b49525"
+"benchmark/prompt_blind.md" = "4ccd6ce8367f0670e30f9a0ecb27c8a584161f7a510bcb1e23d60ce1a9d068c9"
+"benchmark/prompt_output.md" = "e838c90ee984f9bbbbaa76a8eaf24e66e3f0d89483558c258abf80e914a1037d"
+"benchmark/prompt_rules.md" = "a268730f8bf87f6fe63b8708b39a032564be87528107adbd329430287fe5041e"
+"benchmark/prompt_rules_v2.md" = "8f4959074b5a9d686c609976977dfb3c65663f3efcfd9ddd7ecca242cff5f329"
+"benchmark/room_labels.py" = "322d23a1a501ee25e8e899d5a8052c66fd2bf0f95f659d8f6f51c7014b61fcc2"
+"benchmark/tables.py" = "ecc7dce5e4df67908d4fe5ca9c4232c6765aa56156d8aa399b62fdb6d4c4940c"
+"benchmark/unit_score.json" = "191c33c39d2a97bf728e939a73e6b1c2fdbf19b8b1553bff7ff73e8a4e221f69"
+"benchmark/unitscore.py" = "169fc52def0055898e994aa2b2b3636bf279b557be71b6c6707d51825cab8f60"
+"benchmark/walls/reverse.py" = "b77311cb50c603ce79570e3ff823ea13121cedaec2bd3708a9dcab1204b9d2b8"
+"benchmark/walls/walls.py" = "ec8ea80897afb76dde1a7d5a100d09426936f200b2ac67e21f7b05c6ee3f19d8"
+
+# The claude part: its adapter, its image and its clauses.
+[vendors.claude]
+part = 4
+date = "2026-11-22"
+basis = "The vendor's own allow list joins its part: its containers reach only its own API through its own proxy (author decision, 2026-11-22)"
+
+[vendors.claude.files]
+"benchmark/clauses.toml" = "331b6f6ebba57a08d5d45e662b1143cba58144242cab0abd743f6339171605e5"
+"benchmark/harness/env/images/claude/Dockerfile" = "e8f2cd100cc8b2e10cf0bc16b64e670a82ad085e58cfee1c92c4ee47e959d769"
+"benchmark/harness/env/images/claude/allowlist.txt" = "13134e885045a49bb82fd9663d8c6e72965876510266b6e1c58b806b0d20697c"
+"benchmark/harness/vendors/claude.py" = "20abd475c8af2b58b5af3b489a8f68dad2db2b864b3dabed6c24a4ff7e9960a3"
+
+# The codex part: its adapter, its image and its clauses.
+[vendors.codex]
+part = 3
+date = "2026-11-23"
+basis = "The once cells give Codex apply_patch, a file write, as the one tool (the bundled gpt-6.2-sol entry of codex 0.171.0 changed only in four tool fields: no shell, no code tool, no sub-agents); the tools cells' launch argv is byte-identical to part 2 (the first author's approval, 2026-11-23)"
+
+[vendors.codex.files]
+"benchmark/clauses.toml" = "880e21f38f35167ca324879561050eb9563292ca9af85e50de632e2a51f88104"
+"benchmark/harness/env/images/codex/Dockerfile" = "9e24ce1b0f6f9fbbe158fd82b389281452961a022007cd2b41455799be089f16"
+"benchmark/harness/env/images/codex/allowlist.txt" = "672eddd613d262893a753969c27e0c48757c814d77101f9fce892348cd37c7f9"
+"benchmark/harness/env/images/codex/catalog-once.json" = "8b84c61d6c84a915bbf367582297876ae38c18acdce0d1c1352125492e48d578"
+"benchmark/harness/vendors/codex.py" = "6793c3b066b52fc5a0fc0a3d4340e85e567f198e26c5a2b1fd6dca2bc31e9cb0"
+
+# The qwen part: its adapter, its image and its clauses.
+[vendors.qwen]
+part = 3
+date = "2026-11-22"
+basis = "The vendor's own allow list joins its part: its containers reach only its own API through its own proxy (author decision, 2026-11-22)"
+
+[vendors.qwen.files]
+"benchmark/clauses.toml" = "90aff695a297b93e1b5a398401bf300172657d77bd40565dccaa6b79dcfb9138"
+"benchmark/harness/env/images/qwen/Dockerfile" = "43237728419d0c140ade3ed66ecd859225b08557e205054490be802faf16f0c2"
+"benchmark/harness/env/images/qwen/allowlist.txt" = "be17866916668a38db266d04bc195e3570393d2bbf25d0bd8b2cb3b5636250b2"
+"benchmark/harness/vendors/qwen.py" = "0886aad91aefca7eab93d100ebc1e71fbe1be2116c79b68f83b36563293364ae"

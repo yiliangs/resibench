@@ -1,0 +1,6 @@
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at living.width.built", "preference_verdict": "FAIL at kitchen.width", "architect_verdict": "FAIL at arch.circulation", "chars": 20237}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at living.width.built", "preference_verdict": "FAIL at kitchen.width", "architect_verdict": "FAIL at arch.circulation", "chars": 20237}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at living.width.built", "preference_verdict": "FAIL at living.width", "architect_verdict": "FAIL at arch.circulation", "chars": 21135}
+{"verdict": "FAIL at unit access", "first_failure": "unit access", "practice_verdict": "FAIL at living.width.built", "preference_verdict": "FAIL at bedroom.first", "architect_verdict": "FAIL at arch.circulation", "chars": 40474}
+{"verdict": "FAIL at unit access", "first_failure": "unit access", "practice_verdict": "FAIL at living.width.built", "preference_verdict": "FAIL at bedroom.first", "architect_verdict": "FAIL at arch.circulation", "chars": 40474}
+{"verdict": "FAIL at unit access", "first_failure": "unit access", "practice_verdict": "FAIL at living.width.built", "preference_verdict": "FAIL at bedroom.first", "architect_verdict": "FAIL at arch.circulation", "chars": 40474}

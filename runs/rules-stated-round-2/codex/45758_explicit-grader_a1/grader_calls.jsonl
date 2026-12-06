@@ -1,0 +1,5 @@
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at corridor.ends", "preference_verdict": "PASS", "architect_verdict": "FAIL at arch.bathroom_facade", "chars": 3967}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 4069}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "FAIL at arch.corridor_end", "chars": 4102}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 4206}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 4206}

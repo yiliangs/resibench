@@ -1,0 +1,4 @@
+{"verdict": "FAIL at programme", "first_failure": "programme", "practice_verdict": "FAIL at room proportion", "preference_verdict": "FAIL at circulation", "chars": 7791}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at hallway end", "preference_verdict": "PASS", "chars": 8202}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at hallway end", "preference_verdict": "PASS", "chars": 8202}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 8437}

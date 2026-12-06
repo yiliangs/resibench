@@ -1,0 +1,50 @@
+facade 0.39
+label problems: []
+--- units ---
+unit 0: net=32.65 target=33 dev=-0.35 rooms=1.5 target=1.5 spaces=['bathroom', 'corridor', 'kitchen', 'living', 'storeroom']
+unit 1: net=69.77 target=70 dev=-0.23 rooms=3.5 target=3.5 spaces=['bathroom', 'bedroom', 'bedroom', 'corridor', 'kitchen', 'living', 'storeroom']
+unit 2: net=77.81 target=78 dev=-0.19 rooms=4.5 target=4.5 spaces=['bathroom', 'bedroom', 'bedroom', 'bedroom', 'corridor', 'kitchen', 'living', 'storeroom']
+unit 3: net=78.23 target=78 dev=+0.23 rooms=4.5 target=4.5 spaces=['bathroom', 'bedroom', 'bedroom', 'bedroom', 'corridor', 'kitchen', 'living', 'storeroom']
+--- rooms (area / facade contact / min width) ---
+('bathroom', 0)              area=  4.85 win= 0.00 minw=2.02
+('bathroom', 1)              area=  3.94 win= 2.70 minw=1.88
+('bathroom', 2)              area=  4.31 win= 0.00 minw=1.77
+('bathroom', 3)              area=  4.40 win= 0.00 minw=1.80
+('bedroom', 1)               area= 10.95 win= 6.59 minw=2.91
+('bedroom', 1)               area= 12.18 win= 7.49 minw=2.88
+('bedroom', 2)               area= 10.29 win= 6.58 minw=2.64
+('bedroom', 2)               area= 15.65 win= 4.68 minw=3.78
+('bedroom', 2)               area= 14.50 win= 3.63 minw=3.59
+('bedroom', 3)               area= 14.09 win= 3.52 minw=3.49
+('bedroom', 3)               area= 14.95 win= 7.94 minw=3.01
+('bedroom', 3)               area= 11.81 win= 6.98 minw=3.01
+('corridor', 0)              area=  4.39 win= 0.00 minw=1.89
+('corridor', 1)              area=  4.89 win= 0.00 minw=1.59
+('corridor', 2)              area=  6.92 win= 0.00 minw=1.18
+('corridor', 3)              area=  6.94 win= 0.00 minw=1.18
+('corridor', None)           area=  5.52 win= 0.00 minw=1.33
+('kitchen', 0)               area=  3.99 win= 1.93 minw=1.89
+('kitchen', 1)               area=  7.01 win= 3.06 minw=2.46
+('kitchen', 2)               area=  4.67 win= 1.58 minw=1.80
+('kitchen', 3)               area=  5.49 win= 2.13 minw=2.09
+('living', 0)                area= 15.24 win= 4.12 minw=3.48
+('living', 1)                area= 26.77 win= 5.95 minw=3.80
+('living', 2)                area= 18.81 win= 9.23 minw=3.01
+('living', 3)                area= 16.47 win= 4.87 minw=3.98
+('storeroom', 0)             area=  4.19 win= 2.79 minw=1.96
+('storeroom', 1)             area=  4.03 win= 2.12 minw=1.94
+('storeroom', 2)             area=  2.66 win= 0.00 minw=1.09
+('storeroom', 3)             area=  4.10 win= 0.12 minw=1.68
+--- core contact ---
+core contact check done
+--- entrances ---
+(10.9, -1.455) ('face', 30) ('face', 26)
+(11.0, -2.935) ('face', 26) ('face', 15)
+(21.4, -0.04999999999999999) ('face', 21) ('core', 1)
+(21.4, -3.54) ('core', 1) ('face', 34)
+public corridor faces [26] adj [{('face', 30), ('face', 15), ('core', 1)}]
+public corridor area 5.52 min width 1.33
+--- door issues ---
+door check done; total doors 27
+unlabelled faces [(23, 0.014), (24, 0.006), (25, 0.002), (27, 0.002), (28, 0.001), (32, 0.039), (35, 1.425)]
+total labelled net 258.46 corridor 5.52

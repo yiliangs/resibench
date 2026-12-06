@@ -1,0 +1,908 @@
+{
+  "set": "rerun150",
+  "draw_seed": 20261115,
+  "order_seed": 20261116,
+  "block_size": 30,
+  "floors": [
+    {
+      "floor_id": 45758,
+      "group": "2-3",
+      "position": 1,
+      "block": 1
+    },
+    {
+      "floor_id": 1708,
+      "group": "2-3",
+      "position": 2,
+      "block": 1
+    },
+    {
+      "floor_id": 45339,
+      "group": "2-3",
+      "position": 3,
+      "block": 1
+    },
+    {
+      "floor_id": 14140,
+      "group": "4-5",
+      "position": 4,
+      "block": 1
+    },
+    {
+      "floor_id": 2994,
+      "group": "2-3",
+      "position": 5,
+      "block": 1
+    },
+    {
+      "floor_id": 24921,
+      "group": "2-3",
+      "position": 6,
+      "block": 1
+    },
+    {
+      "floor_id": 49399,
+      "group": "4-5",
+      "position": 7,
+      "block": 1
+    },
+    {
+      "floor_id": 119,
+      "group": "6+",
+      "position": 8,
+      "block": 1
+    },
+    {
+      "floor_id": 4397,
+      "group": "6+",
+      "position": 9,
+      "block": 1
+    },
+    {
+      "floor_id": 8633,
+      "group": "6+",
+      "position": 10,
+      "block": 1
+    },
+    {
+      "floor_id": 5150,
+      "group": "2-3",
+      "position": 11,
+      "block": 1
+    },
+    {
+      "floor_id": 6326,
+      "group": "4-5",
+      "position": 12,
+      "block": 1
+    },
+    {
+      "floor_id": 1872,
+      "group": "6+",
+      "position": 13,
+      "block": 1
+    },
+    {
+      "floor_id": 49307,
+      "group": "4-5",
+      "position": 14,
+      "block": 1
+    },
+    {
+      "floor_id": 44375,
+      "group": "4-5",
+      "position": 15,
+      "block": 1
+    },
+    {
+      "floor_id": 4561,
+      "group": "6+",
+      "position": 16,
+      "block": 1
+    },
+    {
+      "floor_id": 26846,
+      "group": "2-3",
+      "position": 17,
+      "block": 1
+    },
+    {
+      "floor_id": 5994,
+      "group": "6+",
+      "position": 18,
+      "block": 1
+    },
+    {
+      "floor_id": 48434,
+      "group": "4-5",
+      "position": 19,
+      "block": 1
+    },
+    {
+      "floor_id": 1464,
+      "group": "6+",
+      "position": 20,
+      "block": 1
+    },
+    {
+      "floor_id": 13076,
+      "group": "2-3",
+      "position": 21,
+      "block": 1
+    },
+    {
+      "floor_id": 2801,
+      "group": "4-5",
+      "position": 22,
+      "block": 1
+    },
+    {
+      "floor_id": 2747,
+      "group": "6+",
+      "position": 23,
+      "block": 1
+    },
+    {
+      "floor_id": 28804,
+      "group": "2-3",
+      "position": 24,
+      "block": 1
+    },
+    {
+      "floor_id": 6611,
+      "group": "4-5",
+      "position": 25,
+      "block": 1
+    },
+    {
+      "floor_id": 2148,
+      "group": "4-5",
+      "position": 26,
+      "block": 1
+    },
+    {
+      "floor_id": 8112,
+      "group": "6+",
+      "position": 27,
+      "block": 1
+    },
+    {
+      "floor_id": 1005,
+      "group": "2-3",
+      "position": 28,
+      "block": 1
+    },
+    {
+      "floor_id": 1725,
+      "group": "4-5",
+      "position": 29,
+      "block": 1
+    },
+    {
+      "floor_id": 49923,
+      "group": "6+",
+      "position": 30,
+      "block": 1
+    },
+    {
+      "floor_id": 5987,
+      "group": "4-5",
+      "position": 31,
+      "block": 2
+    },
+    {
+      "floor_id": 627,
+      "group": "4-5",
+      "position": 32,
+      "block": 2
+    },
+    {
+      "floor_id": 15417,
+      "group": "6+",
+      "position": 33,
+      "block": 2
+    },
+    {
+      "floor_id": 48946,
+      "group": "4-5",
+      "position": 34,
+      "block": 2
+    },
+    {
+      "floor_id": 3974,
+      "group": "2-3",
+      "position": 35,
+      "block": 2
+    },
+    {
+      "floor_id": 8587,
+      "group": "6+",
+      "position": 36,
+      "block": 2
+    },
+    {
+      "floor_id": 13618,
+      "group": "4-5",
+      "position": 37,
+      "block": 2
+    },
+    {
+      "floor_id": 2457,
+      "group": "4-5",
+      "position": 38,
+      "block": 2
+    },
+    {
+      "floor_id": 26024,
+      "group": "4-5",
+      "position": 39,
+      "block": 2
+    },
+    {
+      "floor_id": 6233,
+      "group": "6+",
+      "position": 40,
+      "block": 2
+    },
+    {
+      "floor_id": 45839,
+      "group": "2-3",
+      "position": 41,
+      "block": 2
+    },
+    {
+      "floor_id": 47659,
+      "group": "2-3",
+      "position": 42,
+      "block": 2
+    },
+    {
+      "floor_id": 2992,
+      "group": "2-3",
+      "position": 43,
+      "block": 2
+    },
+    {
+      "floor_id": 1331,
+      "group": "2-3",
+      "position": 44,
+      "block": 2
+    },
+    {
+      "floor_id": 14572,
+      "group": "4-5",
+      "position": 45,
+      "block": 2
+    },
+    {
+      "floor_id": 3084,
+      "group": "6+",
+      "position": 46,
+      "block": 2
+    },
+    {
+      "floor_id": 5443,
+      "group": "6+",
+      "position": 47,
+      "block": 2
+    },
+    {
+      "floor_id": 8785,
+      "group": "4-5",
+      "position": 48,
+      "block": 2
+    },
+    {
+      "floor_id": 24062,
+      "group": "4-5",
+      "position": 49,
+      "block": 2
+    },
+    {
+      "floor_id": 8672,
+      "group": "6+",
+      "position": 50,
+      "block": 2
+    },
+    {
+      "floor_id": 28937,
+      "group": "2-3",
+      "position": 51,
+      "block": 2
+    },
+    {
+      "floor_id": 1979,
+      "group": "2-3",
+      "position": 52,
+      "block": 2
+    },
+    {
+      "floor_id": 14549,
+      "group": "4-5",
+      "position": 53,
+      "block": 2
+    },
+    {
+      "floor_id": 5993,
+      "group": "6+",
+      "position": 54,
+      "block": 2
+    },
+    {
+      "floor_id": 8653,
+      "group": "6+",
+      "position": 55,
+      "block": 2
+    },
+    {
+      "floor_id": 6653,
+      "group": "2-3",
+      "position": 56,
+      "block": 2
+    },
+    {
+      "floor_id": 1315,
+      "group": "6+",
+      "position": 57,
+      "block": 2
+    },
+    {
+      "floor_id": 4067,
+      "group": "6+",
+      "position": 58,
+      "block": 2
+    },
+    {
+      "floor_id": 25508,
+      "group": "2-3",
+      "position": 59,
+      "block": 2
+    },
+    {
+      "floor_id": 2001,
+      "group": "2-3",
+      "position": 60,
+      "block": 2
+    },
+    {
+      "floor_id": 49366,
+      "group": "2-3",
+      "position": 61,
+      "block": 3
+    },
+    {
+      "floor_id": 14764,
+      "group": "2-3",
+      "position": 62,
+      "block": 3
+    },
+    {
+      "floor_id": 47409,
+      "group": "6+",
+      "position": 63,
+      "block": 3
+    },
+    {
+      "floor_id": 2998,
+      "group": "2-3",
+      "position": 64,
+      "block": 3
+    },
+    {
+      "floor_id": 7644,
+      "group": "6+",
+      "position": 65,
+      "block": 3
+    },
+    {
+      "floor_id": 2844,
+      "group": "2-3",
+      "position": 66,
+      "block": 3
+    },
+    {
+      "floor_id": 9046,
+      "group": "6+",
+      "position": 67,
+      "block": 3
+    },
+    {
+      "floor_id": 2464,
+      "group": "2-3",
+      "position": 68,
+      "block": 3
+    },
+    {
+      "floor_id": 5989,
+      "group": "6+",
+      "position": 69,
+      "block": 3
+    },
+    {
+      "floor_id": 5991,
+      "group": "4-5",
+      "position": 70,
+      "block": 3
+    },
+    {
+      "floor_id": 6337,
+      "group": "4-5",
+      "position": 71,
+      "block": 3
+    },
+    {
+      "floor_id": 4565,
+      "group": "6+",
+      "position": 72,
+      "block": 3
+    },
+    {
+      "floor_id": 46642,
+      "group": "4-5",
+      "position": 73,
+      "block": 3
+    },
+    {
+      "floor_id": 2802,
+      "group": "4-5",
+      "position": 74,
+      "block": 3
+    },
+    {
+      "floor_id": 29342,
+      "group": "2-3",
+      "position": 75,
+      "block": 3
+    },
+    {
+      "floor_id": 346,
+      "group": "2-3",
+      "position": 76,
+      "block": 3
+    },
+    {
+      "floor_id": 14550,
+      "group": "4-5",
+      "position": 77,
+      "block": 3
+    },
+    {
+      "floor_id": 9270,
+      "group": "4-5",
+      "position": 78,
+      "block": 3
+    },
+    {
+      "floor_id": 30405,
+      "group": "4-5",
+      "position": 79,
+      "block": 3
+    },
+    {
+      "floor_id": 5880,
+      "group": "2-3",
+      "position": 80,
+      "block": 3
+    },
+    {
+      "floor_id": 8075,
+      "group": "2-3",
+      "position": 81,
+      "block": 3
+    },
+    {
+      "floor_id": 47115,
+      "group": "6+",
+      "position": 82,
+      "block": 3
+    },
+    {
+      "floor_id": 6156,
+      "group": "4-5",
+      "position": 83,
+      "block": 3
+    },
+    {
+      "floor_id": 2143,
+      "group": "4-5",
+      "position": 84,
+      "block": 3
+    },
+    {
+      "floor_id": 3516,
+      "group": "4-5",
+      "position": 85,
+      "block": 3
+    },
+    {
+      "floor_id": 4404,
+      "group": "6+",
+      "position": 86,
+      "block": 3
+    },
+    {
+      "floor_id": 5970,
+      "group": "6+",
+      "position": 87,
+      "block": 3
+    },
+    {
+      "floor_id": 5972,
+      "group": "6+",
+      "position": 88,
+      "block": 3
+    },
+    {
+      "floor_id": 26838,
+      "group": "2-3",
+      "position": 89,
+      "block": 3
+    },
+    {
+      "floor_id": 11117,
+      "group": "6+",
+      "position": 90,
+      "block": 3
+    },
+    {
+      "floor_id": 48775,
+      "group": "2-3",
+      "position": 91,
+      "block": 4
+    },
+    {
+      "floor_id": 45827,
+      "group": "2-3",
+      "position": 92,
+      "block": 4
+    },
+    {
+      "floor_id": 13617,
+      "group": "6+",
+      "position": 93,
+      "block": 4
+    },
+    {
+      "floor_id": 24890,
+      "group": "2-3",
+      "position": 94,
+      "block": 4
+    },
+    {
+      "floor_id": 4750,
+      "group": "2-3",
+      "position": 95,
+      "block": 4
+    },
+    {
+      "floor_id": 10455,
+      "group": "6+",
+      "position": 96,
+      "block": 4
+    },
+    {
+      "floor_id": 28873,
+      "group": "2-3",
+      "position": 97,
+      "block": 4
+    },
+    {
+      "floor_id": 519,
+      "group": "4-5",
+      "position": 98,
+      "block": 4
+    },
+    {
+      "floor_id": 49343,
+      "group": "4-5",
+      "position": 99,
+      "block": 4
+    },
+    {
+      "floor_id": 9044,
+      "group": "6+",
+      "position": 100,
+      "block": 4
+    },
+    {
+      "floor_id": 6054,
+      "group": "4-5",
+      "position": 101,
+      "block": 4
+    },
+    {
+      "floor_id": 114,
+      "group": "6+",
+      "position": 102,
+      "block": 4
+    },
+    {
+      "floor_id": 28624,
+      "group": "2-3",
+      "position": 103,
+      "block": 4
+    },
+    {
+      "floor_id": 6159,
+      "group": "4-5",
+      "position": 104,
+      "block": 4
+    },
+    {
+      "floor_id": 49369,
+      "group": "6+",
+      "position": 105,
+      "block": 4
+    },
+    {
+      "floor_id": 448,
+      "group": "6+",
+      "position": 106,
+      "block": 4
+    },
+    {
+      "floor_id": 49377,
+      "group": "6+",
+      "position": 107,
+      "block": 4
+    },
+    {
+      "floor_id": 6577,
+      "group": "6+",
+      "position": 108,
+      "block": 4
+    },
+    {
+      "floor_id": 8376,
+      "group": "4-5",
+      "position": 109,
+      "block": 4
+    },
+    {
+      "floor_id": 3511,
+      "group": "2-3",
+      "position": 110,
+      "block": 4
+    },
+    {
+      "floor_id": 3061,
+      "group": "4-5",
+      "position": 111,
+      "block": 4
+    },
+    {
+      "floor_id": 29471,
+      "group": "2-3",
+      "position": 112,
+      "block": 4
+    },
+    {
+      "floor_id": 1823,
+      "group": "6+",
+      "position": 113,
+      "block": 4
+    },
+    {
+      "floor_id": 832,
+      "group": "6+",
+      "position": 114,
+      "block": 4
+    },
+    {
+      "floor_id": 4882,
+      "group": "4-5",
+      "position": 115,
+      "block": 4
+    },
+    {
+      "floor_id": 9218,
+      "group": "2-3",
+      "position": 116,
+      "block": 4
+    },
+    {
+      "floor_id": 8520,
+      "group": "4-5",
+      "position": 117,
+      "block": 4
+    },
+    {
+      "floor_id": 3352,
+      "group": "4-5",
+      "position": 118,
+      "block": 4
+    },
+    {
+      "floor_id": 5865,
+      "group": "2-3",
+      "position": 119,
+      "block": 4
+    },
+    {
+      "floor_id": 8243,
+      "group": "4-5",
+      "position": 120,
+      "block": 4
+    },
+    {
+      "floor_id": 9808,
+      "group": "6+",
+      "position": 121,
+      "block": 5
+    },
+    {
+      "floor_id": 8669,
+      "group": "4-5",
+      "position": 122,
+      "block": 5
+    },
+    {
+      "floor_id": 11240,
+      "group": "4-5",
+      "position": 123,
+      "block": 5
+    },
+    {
+      "floor_id": 5988,
+      "group": "6+",
+      "position": 124,
+      "block": 5
+    },
+    {
+      "floor_id": 3512,
+      "group": "2-3",
+      "position": 125,
+      "block": 5
+    },
+    {
+      "floor_id": 50908,
+      "group": "2-3",
+      "position": 126,
+      "block": 5
+    },
+    {
+      "floor_id": 47840,
+      "group": "4-5",
+      "position": 127,
+      "block": 5
+    },
+    {
+      "floor_id": 3361,
+      "group": "4-5",
+      "position": 128,
+      "block": 5
+    },
+    {
+      "floor_id": 6218,
+      "group": "6+",
+      "position": 129,
+      "block": 5
+    },
+    {
+      "floor_id": 41333,
+      "group": "2-3",
+      "position": 130,
+      "block": 5
+    },
+    {
+      "floor_id": 449,
+      "group": "6+",
+      "position": 131,
+      "block": 5
+    },
+    {
+      "floor_id": 28910,
+      "group": "2-3",
+      "position": 132,
+      "block": 5
+    },
+    {
+      "floor_id": 6227,
+      "group": "6+",
+      "position": 133,
+      "block": 5
+    },
+    {
+      "floor_id": 15370,
+      "group": "6+",
+      "position": 134,
+      "block": 5
+    },
+    {
+      "floor_id": 6228,
+      "group": "6+",
+      "position": 135,
+      "block": 5
+    },
+    {
+      "floor_id": 2792,
+      "group": "4-5",
+      "position": 136,
+      "block": 5
+    },
+    {
+      "floor_id": 15411,
+      "group": "4-5",
+      "position": 137,
+      "block": 5
+    },
+    {
+      "floor_id": 11227,
+      "group": "6+",
+      "position": 138,
+      "block": 5
+    },
+    {
+      "floor_id": 7699,
+      "group": "2-3",
+      "position": 139,
+      "block": 5
+    },
+    {
+      "floor_id": 8253,
+      "group": "4-5",
+      "position": 140,
+      "block": 5
+    },
+    {
+      "floor_id": 24216,
+      "group": "6+",
+      "position": 141,
+      "block": 5
+    },
+    {
+      "floor_id": 79,
+      "group": "2-3",
+      "position": 142,
+      "block": 5
+    },
+    {
+      "floor_id": 9050,
+      "group": "6+",
+      "position": 143,
+      "block": 5
+    },
+    {
+      "floor_id": 13688,
+      "group": "2-3",
+      "position": 144,
+      "block": 5
+    },
+    {
+      "floor_id": 28109,
+      "group": "2-3",
+      "position": 145,
+      "block": 5
+    },
+    {
+      "floor_id": 29648,
+      "group": "2-3",
+      "position": 146,
+      "block": 5
+    },
+    {
+      "floor_id": 50901,
+      "group": "4-5",
+      "position": 147,
+      "block": 5
+    },
+    {
+      "floor_id": 2151,
+      "group": "4-5",
+      "position": 148,
+      "block": 5
+    },
+    {
+      "floor_id": 6681,
+      "group": "2-3",
+      "position": 149,
+      "block": 5
+    },
+    {
+      "floor_id": 2803,
+      "group": "4-5",
+      "position": 150,
+      "block": 5
+    }
+  ]
+}

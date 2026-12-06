@@ -1,0 +1,6 @@
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at kitchen.shape", "preference_verdict": "FAIL at bedroom.first", "architect_verdict": "FAIL at arch.bedroom_entry", "chars": 6902}
+{"verdict": "FAIL at corridor width", "first_failure": "corridor width", "practice_verdict": "FAIL at kitchen.shape", "preference_verdict": "FAIL at bedroom.first", "architect_verdict": "FAIL at arch.living_pinch", "chars": 6956}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at kitchen.shape", "preference_verdict": "FAIL at bedroom.first", "architect_verdict": "FAIL at arch.corridor_facade", "chars": 7251}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at kitchen.shape", "preference_verdict": "FAIL at corridor.width", "architect_verdict": "FAIL at arch.circulation", "chars": 7176}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at kitchen.shape", "preference_verdict": "FAIL at bedroom.first", "architect_verdict": "FAIL at arch.circulation", "chars": 6771}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "PASS", "preference_verdict": "FAIL at access.no_room_as_passage", "architect_verdict": "FAIL at arch.circulation", "chars": 6833}

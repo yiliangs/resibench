@@ -1,0 +1,5 @@
+{"verdict": "FAIL at unit.programme", "first_failure": "unit.programme", "practice_verdict": "FAIL at kitchen.shape", "preference_verdict": "FAIL at bedroom.first", "architect_verdict": "FAIL at arch.circulation", "chars": 13242}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at kitchen.shape", "preference_verdict": "FAIL at bedroom.first", "architect_verdict": "FAIL at arch.circulation", "chars": 13156}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at kitchen.shape", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 13242}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at kitchen.shape", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 13242}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 13243}

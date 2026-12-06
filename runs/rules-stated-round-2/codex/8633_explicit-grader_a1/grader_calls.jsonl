@@ -1,0 +1,4 @@
+{"verdict": "FAIL at unit.programme", "first_failure": "unit.programme", "practice_verdict": "FAIL at corridor.ends", "preference_verdict": "PASS", "architect_verdict": "FAIL at arch.corridor_waste", "chars": 17168}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 17380}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 18309}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 18138}

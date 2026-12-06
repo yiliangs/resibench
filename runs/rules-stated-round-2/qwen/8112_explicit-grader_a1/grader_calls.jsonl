@@ -1,0 +1,4 @@
+{"verdict": "FAIL at unit access", "first_failure": "unit access", "practice_verdict": "FAIL at corridor.ends", "preference_verdict": "PASS", "architect_verdict": "FAIL at arch.circulation", "chars": 5730}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at corridor.ends", "preference_verdict": "PASS", "architect_verdict": "FAIL at arch.bedroom_entry", "chars": 5947}
+{"verdict": "FAIL at unit access", "first_failure": "unit access", "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "FAIL at arch.narrow_piece", "chars": 5901}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 5901}

@@ -1,0 +1,6 @@
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at bedroom.shape", "preference_verdict": "FAIL at corridor.width", "architect_verdict": "FAIL at arch.circulation", "chars": 13601}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at corridor.ends", "preference_verdict": "FAIL at access.no_room_as_passage", "architect_verdict": "FAIL at arch.circulation", "chars": 12879}
+{"verdict": "FAIL at corridor width", "first_failure": "corridor width", "practice_verdict": "PASS", "preference_verdict": "FAIL at access.no_room_as_passage", "architect_verdict": "FAIL at arch.kitchen_link", "chars": 12274}
+{"verdict": "FAIL at parse", "first_failure": "parse", "practice_verdict": null, "preference_verdict": null, "architect_verdict": null, "chars": 12763}
+{"verdict": "FAIL at corridor width", "first_failure": "corridor width", "practice_verdict": "PASS", "preference_verdict": "FAIL at access.no_room_as_passage", "architect_verdict": "PASS", "chars": 12283}
+{"verdict": "FAIL at corridor width", "first_failure": "corridor width", "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "FAIL at arch.bedroom_entry", "chars": 12725}

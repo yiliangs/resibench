@@ -1,0 +1,2 @@
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at living.shape", "preference_verdict": "PASS", "architect_verdict": "FAIL at arch.kitchen_proportion", "chars": 9227}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 9289}

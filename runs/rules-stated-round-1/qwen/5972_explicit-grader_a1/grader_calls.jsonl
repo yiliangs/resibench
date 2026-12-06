@@ -1,0 +1,6 @@
+{"verdict": "FAIL at parse", "first_failure": "parse", "practice_verdict": null, "preference_verdict": null, "chars": 9574}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at bath width", "preference_verdict": "FAIL at circulation", "chars": 9452}
+{"verdict": "FAIL at corridor width", "first_failure": "corridor width", "practice_verdict": "FAIL at bath width", "preference_verdict": "PASS", "chars": 10934}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at bath width", "preference_verdict": "FAIL at bedroom entry", "chars": 10751}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "FAIL at bedroom entry", "chars": 10751}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 10750}

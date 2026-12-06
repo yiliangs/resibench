@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="644" style="background:#fff">
+<polygon points="10.0,278.1 182.5,206.7 180.5,202.0 154.2,137.8 363.9,51.3 468.9,306.1 470.0,308.4 539.5,476.4 507.0,489.5 508.1,492.0 497.2,496.2 200.4,618.6 200.7,619.2 190.3,623.4 189.2,620.8 157.0,634.0 72.4,429.3 71.6,427.1" fill="#f4f4f4" stroke="#333" stroke-width="1"/>
+<polygon points="21.0,282.7 193.4,211.3 188.3,198.8 165.2,142.4 359.4,62.3 461.3,309.6 462.4,311.8 528.5,471.8 495.8,485.0 496.9,487.4 494.1,488.4 194.4,612.0 193.6,610.0 161.6,623.1 80.3,426.2 79.4,424.0 21.0,282.7" fill="#fff" stroke="none"/>
+<polygon points="279.4,324.6 320.2,423.7 221.4,464.3 180.5,365.2" fill="#bbb" stroke="#666"/>
+<polygon points="257.2,371.9 271.0,405.0 241.3,417.3 227.6,384.2" fill="#bbb" stroke="#666"/>
+<polygon points="218.2,472.5 172.7,362.0 282.6,316.5 328.4,427.2 218.2,472.5" fill="#222"/>
+<polygon points="431.7,226.8 433.9,232.0 272.3,298.6 270.2,293.5 431.7,226.8" fill="#222"/>
+<polygon points="268.6,297.1 273.8,295.0 283.6,319.1 278.4,321.2 268.6,297.1" fill="#222"/>
+<polygon points="121.1,236.9 126.3,234.8 178.9,362.5 173.7,364.6 121.1,236.9" fill="#222"/>
+<polygon points="210.4,446.5 211.7,449.6 103.9,494.2 102.6,491.0 210.4,446.5" fill="#222"/>
+<polygon points="165.3,410.7 166.6,413.8 84.6,447.7 83.3,444.6 165.3,410.7" fill="#222"/>
+<polygon points="133.4,333.1 134.7,336.2 52.6,369.8 51.4,366.7 133.4,333.1" fill="#222"/>
+<polygon points="96.1,247.1 99.2,245.8 186.8,458.1 183.7,459.4 96.1,247.1" fill="#222"/>
+<polyline points="266.5,582.8 219.7,468.8" fill="none" stroke="#e67e22" stroke-width="1.5" stroke-dasharray="4,3"/>
+<polygon points="301.2,435.2 305.1,433.6 352.1,547.5 348.3,549.1 301.2,435.2" fill="#222"/>
+<polygon points="397.2,142.4 398.4,145.6 313.6,180.6 312.3,177.4 397.2,142.4" fill="#222"/>
+<polygon points="311.4,179.6 314.5,178.4 349.8,263.8 346.7,265.0 311.4,179.6" fill="#222"/>
+<polygon points="264.9,198.7 268.0,197.4 303.3,283.1 300.2,284.4 264.9,198.7" fill="#222"/>
+<polyline points="273.2,295.2 237.9,209.8" fill="none" stroke="#e67e22" stroke-width="1.5" stroke-dasharray="4,3"/>
+<polyline points="244.6,335.2 192.6,209.0 187.0,211.2" fill="none" stroke="#e67e22" stroke-width="1.5" stroke-dasharray="4,3"/>
+<polyline points="237.9,209.8 266.5,198.0" fill="none" stroke="#e67e22" stroke-width="1.5" stroke-dasharray="4,3"/>
+<polygon points="312.3,177.4 313.6,180.6 267.1,199.6 265.8,196.5 312.3,177.4" fill="#222"/>
+<circle cx="182.76" cy="538.52" r="4" fill="#d5e8d4" stroke="#333"/>
+<text x="188.76" y="542.52" font-size="11" font-family="sans-serif">livi u0</text>
+<circle cx="272.92" cy="507.44" r="4" fill="#fff2cc" stroke="#333"/>
+<text x="278.92" y="511.44" font-size="11" font-family="sans-serif">kitc u0</text>
+<circle cx="132.36" cy="453.4" r="4" fill="#e1d5e7" stroke="#333"/>
+<text x="138.36" y="457.4" font-size="11" font-family="sans-serif">bath u0</text>
+<circle cx="155.04" cy="347.0" r="4" fill="#f8cecc" stroke="#333"/>
+<text x="161.04" y="351.0" font-size="11" font-family="sans-serif">corr u0</text>
+<circle cx="106.88" cy="391.24" r="4" fill="#dae8fc" stroke="#333"/>
+<text x="112.88" y="395.24" font-size="11" font-family="sans-serif">bedr u0</text>
+<circle cx="73.56" cy="310.88" r="4" fill="#dae8fc" stroke="#333"/>
+<text x="79.56" y="314.88" font-size="11" font-family="sans-serif">bedr u0</text>
+<circle cx="305.96000000000004" cy="139.51999999999998" r="4" fill="#d5e8d4" stroke="#333"/>
+<text x="311.96000000000004" y="143.51999999999998" font-size="11" font-family="sans-serif">livi u1</text>
+<circle cx="185.84" cy="289.03999999999996" r="4" fill="#fff2cc" stroke="#333"/>
+<text x="191.84" y="293.03999999999996" font-size="11" font-family="sans-serif">kitc u1</text>
+<circle cx="271.24" cy="253.76" r="4" fill="#f8cecc" stroke="#333"/>
+<text x="277.24" y="257.76" font-size="11" font-family="sans-serif">corr u1</text>
+<circle cx="309.88" cy="237.8" r="4" fill="#e1d5e7" stroke="#333"/>
+<text x="315.88" y="241.8" font-size="11" font-family="sans-serif">bath u1</text>
+<circle cx="374.84" cy="210.92000000000002" r="4" fill="#dae8fc" stroke="#333"/>
+<text x="380.84" y="214.92000000000002" font-size="11" font-family="sans-serif">bedr u1</text>
+<circle cx="405.08" cy="380.32" r="4" fill="#f8cecc" stroke="#333"/>
+<text x="411.08" y="384.32" font-size="11" font-family="sans-serif">corr u-</text>
+<circle cx="324.72" cy="486.15999999999997" r="14.0" fill="none" stroke="#c00" stroke-width="2"/>
+<circle cx="286.08" cy="289.88" r="12.6" fill="none" stroke="#c00" stroke-width="2"/>
+<circle cx="303.16" cy="373.88" r="14.0" fill="none" stroke="#c00" stroke-width="2"/>
+<circle cx="199.0" cy="453.12" r="11.2" fill="none" stroke="#c00" stroke-width="2"/>
+<circle cx="150.0" cy="373.32" r="11.2" fill="none" stroke="#c00" stroke-width="2"/>
+<circle cx="116.96" cy="293.24" r="11.2" fill="none" stroke="#c00" stroke-width="2"/>
+<circle cx="175.48000000000002" cy="435.48" r="11.2" fill="none" stroke="#c00" stroke-width="2"/>
+<circle cx="354.40000000000003" cy="161.92000000000002" r="11.2" fill="none" stroke="#c00" stroke-width="2"/>
+<circle cx="286.64000000000004" cy="247.32" r="11.2" fill="none" stroke="#c00" stroke-width="2"/>
+</svg>

@@ -1,0 +1,3 @@
+{"verdict": "FAIL at parse", "first_failure": "parse", "practice_verdict": null, "preference_verdict": null, "chars": 14338}
+{"verdict": "FAIL at corridor width", "first_failure": "corridor width", "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 14306}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 14211}

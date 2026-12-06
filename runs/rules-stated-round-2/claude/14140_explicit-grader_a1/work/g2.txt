@@ -1,0 +1,314 @@
+converter report (facts of geometry only)
+
+spaces:
+  unit 0 bedroom: bedroom, 19.40 m2
+  unit 0 bathroom: bathroom, 7.15 m2
+  unit 0 corridor: corridor, 5.26 m2
+  unit 0 living: living, 24.80 m2
+  unit 0 kitchen: kitchen, 12.96 m2
+  corridor 1: corridor, 5.68 m2
+  unit 1 bedroom 1: bedroom, 16.34 m2
+  unit 1 bedroom 2: bedroom, 20.00 m2
+  unit 1 bathroom: bathroom, 8.41 m2
+  unit 1 storeroom: storeroom, 2.74 m2
+  unit 1 corridor: corridor, 10.12 m2
+  unit 1 living: living, 25.77 m2
+  unit 1 kitchen: kitchen, 10.83 m2
+  unit 2 living: living, 19.47 m2
+  unit 2 kitchen: kitchen, 6.15 m2
+  unit 2 bedroom 1: bedroom, 14.67 m2
+  unit 2 bedroom 2: bedroom, 13.50 m2
+  unit 2 bedroom 3: bedroom, 13.04 m2
+  unit 2 corridor: corridor, 10.73 m2
+  unit 2 bedroom 4: bedroom, 13.64 m2
+  unit 2 bathroom 1: bathroom, 7.39 m2
+  unit 2 bathroom 2: bathroom, 6.13 m2
+  unit 2 balcony: balcony, 10.49 m2
+  corridor 2: corridor, 1.77 m2
+  corridor 3: corridor, 3.87 m2
+  unit 3 kitchen: kitchen, 8.68 m2
+  unit 3 bedroom 1: bedroom, 17.27 m2
+  unit 3 bedroom 2: bedroom, 15.60 m2
+  unit 3 living: living, 18.85 m2
+  unit 3 bedroom 3: bedroom, 18.27 m2
+  unit 3 bathroom 1: bathroom, 8.29 m2
+  unit 3 bathroom 2: bathroom, 6.39 m2
+  unit 3 corridor: corridor, 14.41 m2
+units (net area, balconies excluded, beside the programme target):
+  unit 0: 69.57 m2, target 70 m2 (-0.6 per cent)
+  unit 1: 94.23 m2, target 88 m2 (+7.1 per cent)
+  unit 2: 104.72 m2, target 110 m2 (-4.8 per cent)
+  unit 3: 107.77 m2, target 107 m2 (+0.7 per cent)
+doors:
+  doors[0] entrance 1 m: corridor 1 | unit 0 corridor
+  doors[1] room 0.9 m: unit 0 bedroom | unit 0 corridor
+  doors[2] room 0.9 m: unit 0 corridor | unit 0 bathroom
+  doors[3] room 0.9 m: unit 0 corridor | unit 0 living
+  doors[4] entrance 1 m: unit 1 corridor | corridor 1
+  doors[5] room 0.9 m: unit 1 bedroom 1 | unit 1 corridor
+  doors[6] room 0.9 m: unit 1 storeroom | unit 1 corridor
+  doors[7] room 0.9 m: unit 1 bedroom 2 | unit 1 corridor
+  doors[8] room 0.9 m: unit 1 bathroom | unit 1 corridor
+  doors[9] room 0.9 m: unit 1 corridor | unit 1 living
+  doors[10] entrance 0.95 m: corridor 2 | unit 2 corridor
+  doors[11] room 0.9 m: unit 2 corridor | unit 2 living
+  doors[12] room 0.9 m: unit 2 bedroom 2 | unit 2 corridor
+  doors[13] room 0.9 m: unit 2 bedroom 3 | unit 2 corridor
+  doors[14] room 0.9 m: unit 2 corridor | unit 2 bedroom 1
+  doors[15] room 0.9 m: unit 2 corridor | unit 2 bedroom 4
+  doors[16] room 0.9 m: unit 2 bathroom 1 | unit 2 corridor
+  doors[17] room 0.9 m: unit 2 corridor | unit 2 bathroom 2
+  doors[18] room 0.9 m: unit 2 balcony | unit 2 bedroom 4
+  doors[19] entrance 1 m: unit 3 corridor | corridor 3
+  doors[20] room 0.9 m: unit 3 bedroom 1 | unit 3 corridor
+  doors[21] room 0.9 m: unit 3 corridor | unit 3 living
+  doors[22] room 0.9 m: unit 3 corridor | unit 3 bathroom 1
+  doors[23] room 0.9 m: unit 3 bedroom 2 | unit 3 corridor
+  doors[24] room 0.9 m: unit 3 corridor | unit 3 bedroom 3
+  doors[25] room 0.9 m: unit 3 bathroom 2 | unit 3 corridor
+  doors[26] room 0.9 m: unit 3 living | unit 3 kitchen
+unlabelled faces: 0
+labels not placed: 0
+dangling wall ends: 0
+contacts with no wall between (a unit's space closer than 0.02 m to a space of another unit, a public corridor or a core): 0
+thin strips (corners under 15 degrees): 0
+  edges under 0.1 m at no listed corner: 2 (not listed)
+wall ends extended to the wall ahead (gap under 0.02 m): 1
+  walls[17] end at (20.1, 27.39) extended by 0.005 m
+doors not placed: 0
+spaces no door and no zero-thickness boundary joins to the rest of their unit (the unit's largest group of joined spaces): 0
+
+{
+ "verdict": "PASS",
+ "first_failure": null,
+ "feasibility": "feasible",
+ "repairable_failures": [],
+ "checks": [
+  {
+   "check": "parse",
+   "status": "pass",
+   "detail": "4 units, 30 rooms, 3 corridors, 27 doors, 39 wall bands"
+  },
+  {
+   "check": "programme",
+   "status": "pass",
+   "detail": "rooms/target, net/target: u0 2.5/2.5 69.6/70 m2 (-0.6%), u1 3.5/3.5 94.2/88 m2 (+7.1%), u2 5.5/5.5 104.7/110 m2 (-4.8%), u3 4.5/4.5 107.8/107 m2 (+0.7%)"
+  },
+  {
+   "check": "geometry admission",
+   "status": "pass",
+   "detail": "33 polygons valid, disjoint, inside the outline, clear of the cores"
+  },
+  {
+   "check": "wall thickness",
+   "status": "pass",
+   "detail": "39 wall bands, thickest 0.45 m (cap 0.45 m)"
+  },
+  {
+   "check": "tiling",
+   "status": "pass",
+   "detail": "coverage 1.0000 (hard 0.95; sensitivity 0.98: pass)"
+  },
+  {
+   "check": "demising",
+   "status": "pass",
+   "detail": "4 units, each one region through its doors, separated by walls"
+  },
+  {
+   "check": "unit access",
+   "status": "pass",
+   "detail": "one entrance door per unit, on a corridor or stair"
+  },
+  {
+   "check": "entrance door width",
+   "status": "pass",
+   "detail": "4 unit entrances, min clear 0.90 m"
+  },
+  {
+   "check": "room door width",
+   "status": "n/a",
+   "detail": "4 units <= 8: SIA 500 not triggered (min room door clear 0.85 m, reported only)"
+  },
+  {
+   "check": "corridor width",
+   "status": "pass",
+   "detail": "route width per unit (m, 0.05 m steps): u0 2.30, u1 2.30, u2 1.20, u3 1.80"
+  },
+  {
+   "check": "escape length",
+   "status": "pass",
+   "detail": "longest indoor route per unit (m/limit): u0 8.69/35 (11 pts unreached), u1 12.7/35 (4 pts unreached), u2 13.74/35 (4 pts unreached), u3 14.1/35 (10 pts unreached)"
+  },
+  {
+   "check": "exit count",
+   "status": "pass",
+   "detail": "plate 496 m2 needs 1; stairs reached per unit u0 1, u1 1, u2 1, u3 1"
+  },
+  {
+   "check": "room minimum",
+   "status": "pass",
+   "detail": "smallest bedroom or living room 13.04 m2"
+  },
+  {
+   "check": "window wall",
+   "status": "pass",
+   "detail": "every bedroom and living room has 1 m of exterior wall or own balcony"
+  }
+ ],
+ "practice_verdict": "PASS",
+ "preference_verdict": "PASS",
+ "architect_verdict": "PASS",
+ "format": {
+  "parse_error": null,
+  "converter_error": null,
+  "dangling_ends": 0,
+  "labels_in_no_space": 0,
+  "second_labels": 0,
+  "unlabelled_faces": 0,
+  "unlabelled_area": 0.0,
+  "refused_doors": 0
+ },
+ "practice_first_failure": null,
+ "practice": [
+  {
+   "check": "room proportion",
+   "status": "pass",
+   "detail": "4 units, min 0.64 (threshold 0.37); reported only, living room holds no exposed corner: units 3"
+  },
+  {
+   "check": "kitchen area",
+   "status": "pass",
+   "detail": "4 units, min 6.15 m2 (threshold 3.20 m2)"
+  },
+  {
+   "check": "bath area",
+   "status": "pass",
+   "detail": "4 units, min 6.13 m2 (threshold 1.20 m2)"
+  },
+  {
+   "check": "angle regularity",
+   "status": "pass",
+   "detail": "edge share 1.0, min interior angle 79.5 deg (thresholds 0.732, 45 deg)"
+  },
+  {
+   "check": "corridor share",
+   "status": "pass",
+   "detail": "corridor share 0.0228 (upper bound 0.087; no lower bound)"
+  },
+  {
+   "check": "bath width",
+   "status": "pass",
+   "detail": "4 units, min 1.75 m (threshold 1.26 m)"
+  },
+  {
+   "check": "kitchen shape",
+   "status": "pass",
+   "detail": "4 units, min 0.999 (threshold 0.759)"
+  },
+  {
+   "check": "glazing area",
+   "status": "pass",
+   "detail": "4 units, none with a room whose facade at 1.4 m glazing is below 0.1 of its area at the graded level"
+  },
+  {
+   "check": "daylight reach",
+   "status": "pass",
+   "detail": "4 units, none with a room less than 0.5 lit within 6 m of its facade at the graded level"
+  },
+  {
+   "check": "hallway end",
+   "status": "pass",
+   "detail": "4 units, none with a hallway end over 4.31 m beyond its second link at the graded level"
+  },
+  {
+   "check": "storeroom ratio",
+   "status": "pass",
+   "detail": "1 units, none with a storeroom over 0.72 of the smallest bedroom's area at the graded level"
+  },
+  {
+   "check": "area order",
+   "status": "pass",
+   "detail": "4 units, none out of area order at the graded level"
+  }
+ ],
+ "preference_first_failure": null,
+ "preference": [
+  {
+   "check": "circulation",
+   "status": "pass",
+   "detail": "4 units, no circulation break"
+  },
+  {
+   "check": "bedroom entry",
+   "status": "pass",
+   "detail": "4 units, none with a bedroom linked to a room other than a public room, its own bathroom or storeroom, or a balcony"
+  },
+  {
+   "check": "kitchen size",
+   "status": "pass",
+   "detail": "4 units, none with a kitchen larger than the largest living room"
+  },
+  {
+   "check": "kitchen proportion",
+   "status": "pass",
+   "detail": "4 units, none with an integrated kitchen narrower than 1.5 m or another kitchen longer than 2 times its width"
+  },
+  {
+   "check": "living split",
+   "status": "pass",
+   "detail": "4 units, none with a living room pinched into two parts of 4 m2 or more by a 1.5 m disc"
+  },
+  {
+   "check": "bathroom count",
+   "status": "pass",
+   "detail": "2 units, none with 3 or more bedrooms and fewer than 2 bathrooms"
+  },
+  {
+   "check": "bathroom facing",
+   "status": "pass",
+   "detail": "4 units, none with a bathroom door facing the entrance door less than 2 m away"
+  }
+ ],
+ "ruleset": "v2",
+ "rules_broken": [],
+ "preferences_met": [
+  "living.width.pref",
+  "bedroom.width.pref",
+  "corridor.width.pref",
+  "corridor.turning",
+  "living.bathroom",
+  "bedroom.off_corridor",
+  "kitchen.adjoins",
+  "arch.kitchen_attached",
+  "arch.living_far",
+  "arch.bedroom_width",
+  "arch.balcony_kitchen",
+  "arch.kitchen_size",
+  "arch.room_niche",
+  "arch.entrance_view"
+ ],
+ "preferences_missed": [
+  {
+   "id": "balcony.present",
+   "detail": "balcony.present: unit 0: no balcony; unit 1: no balcony; unit 3: no balcony"
+  },
+  {
+   "id": "balcony.two_rooms",
+   "detail": "balcony.two_rooms: unit 2: the balcony is reached from 1 room"
+  },
+  {
+   "id": "arch.bathroom_proportion",
+   "detail": "arch.bathroom_proportion: unit 0: largest bathroom longer than 2.05 by 1: 1"
+  },
+  {
+   "id": "arch.bathrooms_side_by_side",
+   "detail": "arch.bathrooms_side_by_side: unit 2: bathroom pairs side by side: 1"
+  },
+  {
+   "id": "arch.living_corner",
+   "detail": "arch.living_corner: unit 3: corner units whose living room holds no exposed corner: 1"
+  }
+ ],
+ "preferences_met_count": 14,
+ "preferences_applicable": 19
+}

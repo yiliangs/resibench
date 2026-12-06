@@ -1,0 +1,102 @@
+spaces: 52
+  label 0 {'at': [8.15, 11.35], 'type': 'corridor'} -> space 10 area 130.28
+  label 1 {'at': [13.43, 3.38], 'type': 'living', 'unit': 0} -> space 46 area 19.62
+  label 2 {'at': [16.55, 6.01], 'type': 'bedroom', 'unit': 0} -> space 47 area 20.09
+  label 3 {'at': [9.64, 7.12], 'type': 'kitchen', 'unit': 0} -> space 48 area 13.71
+  label 4 {'at': [11.85, 8.97], 'type': 'corridor', 'unit': 0} -> space 51 area 12.01
+  label 5 {'at': [14.53, 9.66], 'type': 'bathroom', 'unit': 0} -> space 49 area 5.55
+  label 6 {'at': [12.93, 11.57], 'type': 'storeroom', 'unit': 0} -> space 50 area 5.01
+  label 7 {'at': [19.8, 8.74], 'type': 'living', 'unit': 1} -> space 38 area 22.79
+  label 8 {'at': [22.94, 11.38], 'type': 'bedroom', 'unit': 1} -> space 40 area 18.63
+  label 9 {'at': [25.16, 13.25], 'type': 'bedroom', 'unit': 1} -> space 39 area 11.58
+  label 10 {'at': [15.83, 12.31], 'type': 'kitchen', 'unit': 1} -> space 41 area 13.93
+  label 11 {'at': [18.54, 16.15], 'type': 'corridor', 'unit': 1} -> space 42 area 16.20
+  label 12 {'at': [18.96, 13.24], 'type': 'corridor', 'unit': 1} -> space 45 area 6.58
+  label 13 {'at': [20.96, 14.92], 'type': 'bathroom', 'unit': 1} -> space 44 area 4.74
+  label 14 {'at': [22.6, 16.3], 'type': 'storeroom', 'unit': 1} -> space 43 area 4.31
+  label 15 {'at': [2.15, 18.01], 'type': 'living', 'unit': 2} -> space 36 area 5.28
+  label 16 {'at': [5.39, 20.53], 'type': 'bedroom', 'unit': 2} -> space 37 area 31.68
+  label 17 {'at': [4.4, 13.35], 'type': 'kitchen', 'unit': 2} -> space 35 area 10.19
+  label 18 {'at': [6.61, 15.21], 'type': 'corridor', 'unit': 2} -> space 34 area 10.75
+  label 19 {'at': [8.55, 18.47], 'type': 'bathroom', 'unit': 2} -> space 33 area 8.24
+  label 20 {'at': [9.49, 16.91], 'type': 'storeroom', 'unit': 2} -> space 32 area 7.51
+  label 21 {'at': [12.75, 24.25], 'type': 'bedroom', 'unit': 3} -> space 7 area 13.89
+  label 22 {'at': [15.8, 25.1], 'type': 'living', 'unit': 3} -> space 8 area 14.90
+  label 23 {'at': [19.72, 29.26], 'type': 'bedroom', 'unit': 3} -> space 9 area 13.46
+  label 24 {'at': [16.79, 24.08], 'type': 'kitchen', 'unit': 3} -> space 3 area 2.15
+  label 25 {'at': [15.99, 21.78], 'type': 'corridor', 'unit': 3} -> space 0 area 10.05
+  label 26 {'at': [18.52, 23.58], 'type': 'corridor', 'unit': 3} -> space 5 area 8.06
+  label 27 {'at': [14.51, 22.17], 'type': 'corridor', 'unit': 3} -> space 1 area 3.01
+  label 28 {'at': [20.35, 27.07], 'type': 'bathroom', 'unit': 3} -> space 2 area 5.90
+  label 29 {'at': [22.12, 26.6], 'type': 'storeroom', 'unit': 3} -> space 6 area 9.06
+  label 30 {'at': [21.56, 23.84], 'type': 'storeroom', 'unit': 3} -> space 4 area 17.78
+  label 31 {'at': [31.39, 16.07], 'type': 'living', 'unit': 4} -> space 25 area 21.27
+  label 32 {'at': [33.47, 18.72], 'type': 'bedroom', 'unit': 4} -> space 21 area 13.31
+  label 33 {'at': [35.31, 20.56], 'type': 'bedroom', 'unit': 4} -> space 24 area 13.26
+  label 34 {'at': [37.14, 22.41], 'type': 'bedroom', 'unit': 4} -> space 23 area 13.25
+  label 35 {'at': [38.8, 24.07], 'type': 'bedroom', 'unit': 4} -> space 22 area 10.32
+  label 36 {'at': [26.89, 19.79], 'type': 'kitchen', 'unit': 4} -> space 31 area 14.44
+  label 37 {'at': [32.72, 23.86], 'type': 'corridor', 'unit': 4} -> space 26 area 26.87
+  label 38 {'at': [30.18, 24.99], 'type': 'corridor', 'unit': 4} -> space 30 area 7.00
+  label 39 {'at': [32.2, 27.0], 'type': 'bathroom', 'unit': 4} -> space 29 area 6.29
+  label 40 {'at': [33.96, 28.77], 'type': 'bathroom', 'unit': 4} -> space 28 area 5.20
+  label 41 {'at': [28.06, 22.87], 'type': 'storeroom', 'unit': 4} -> space 27 area 7.03
+  label 42 {'at': [25.75, 35.22], 'type': 'living', 'unit': 5} -> space 14 area 14.47
+  label 43 {'at': [26.95, 36.42], 'type': 'bedroom', 'unit': 5} -> space 13 area 9.96
+  label 44 {'at': [28.07, 38.06], 'type': 'bedroom', 'unit': 5} -> space 12 area 20.70
+  label 45 {'at': [40.14, 26.2], 'type': 'bedroom', 'unit': 5} -> space 18 area 14.07
+  label 46 {'at': [42.47, 27.73], 'type': 'bedroom', 'unit': 5} -> space 19 area 12.32
+  label 47 {'at': [29.78, 31.11], 'type': 'kitchen', 'unit': 5} -> space 20 area 5.68
+  label 48 {'at': [32.64, 33.98], 'type': 'corridor', 'unit': 5} -> space 15 area 25.51
+  label 49 {'at': [38.48, 29.61], 'type': 'corridor', 'unit': 5} -> space 17 area 10.84
+  label 50 {'at': [35.2, 31.14], 'type': 'bathroom', 'unit': 5} -> space 16 area 9.68
+unit areas: {0: 75.98, 1: 98.78, 2: 73.66, 3: 98.25, 4: 138.25, 5: 123.23}
+door [12.68, 17.63] room -> None 10
+door [27.63, 29.38] room -> None 10
+door [10.24, 10.88] entrance -> 10 51
+door [12.84, 6.54] room -> 51 46
+door [13.84, 7.38] room -> 51 47
+door [13.61, 8.89] room -> 51 49
+door [11.94, 10.88] room -> 51 50
+door [16.52, 16.15] entrance -> 10 42
+door [19.2, 11.87] room -> 45 38
+door [20.27, 12.77] room -> 45 40
+door [23.34, 15.35] room -> 43 39
+door [20.11, 15.77] room -> 42 44
+door [21.79, 17.18] room -> 42 43
+door [18.19, 14.16] room -> 42 45
+door [8.05, 13.49] entrance -> 10 34
+door [4.32, 16.23] room -> 36 34
+door [5.55, 17.26] room -> 37 34
+door [6.8, 17.01] room -> 34 33
+door [8.41, 15.09] room -> 34 32
+door [15.82, 18.7] entrance -> 10 0
+door [14.17, 22.54] room -> 7 1
+door [14.58, 21.58] room -> 1 0
+door [16.83, 22.16] room -> 0 5
+door [16.88, 23.51] room -> 3 5
+door [18.8, 25.11] room -> 2 5
+door [20.45, 27.81] room -> 9 2
+door [20.21, 24.99] room -> 5 6
+door [18.55, 22.29] room -> 5 4
+door [29.26, 25.91] entrance -> 10 30
+door [30.11, 19.4] room -> 26 25
+door [31.45, 20.74] room -> 26 21
+door [33.15, 22.44] room -> 26 24
+door [35.13, 24.42] room -> 26 23
+door [36.83, 26.12] room -> 26 22
+door [33.08, 26.05] room -> 29 26
+door [34.92, 27.89] room -> 28 26
+door [28.98, 21.95] room -> 27 26
+door [31.1, 24.07] room -> 30 26
+door [32.35, 31.3] entrance -> 10 15
+door [29.61, 32.62] room -> 20 15
+door [29.83, 33.54] room -> 13 15
+door [32.72, 36.44] room -> 12 15
+door [38.52, 27.81] room -> 17 18
+door [40.5, 29.79] room -> 17 19
+door [36.68, 29.65] room -> 16 17
+door [38.66, 31.63] room -> 15 17
+door [26.08, 14.24] room -> 10 39
+unlabelled spaces: [(11, 1.44)]
+targets {0: 73, 1: 101, 2: 73, 3: 98, 4: 136, 5: 136}

@@ -1,0 +1,3 @@
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 18750}
+{"verdict": "FAIL at programme", "first_failure": "programme", "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 18796}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 18797}

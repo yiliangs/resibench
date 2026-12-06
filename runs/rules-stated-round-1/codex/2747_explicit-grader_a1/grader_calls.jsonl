@@ -1,0 +1,6 @@
+{"verdict": "FAIL at corridor width", "first_failure": "corridor width", "practice_verdict": "PASS", "preference_verdict": "FAIL at bedroom entry", "chars": 9668}
+{"verdict": "FAIL at corridor width", "first_failure": "corridor width", "practice_verdict": "PASS", "preference_verdict": "FAIL at bedroom entry", "chars": 9663}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 9667}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 9699}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "FAIL at living split", "chars": 9736}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 9763}

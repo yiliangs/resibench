@@ -1,0 +1,3 @@
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "PASS", "preference_verdict": "FAIL at access.every_room", "architect_verdict": "PASS", "chars": 3960}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "PASS", "preference_verdict": "FAIL at access.bedroom_to_wc", "architect_verdict": "FAIL at arch.circulation", "chars": 3966}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 4026}

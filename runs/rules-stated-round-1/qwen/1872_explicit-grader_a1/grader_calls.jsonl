@@ -1,0 +1,5 @@
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "PASS", "preference_verdict": "FAIL at bedroom entry", "chars": 13505}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "FAIL at bedroom entry", "chars": 13534}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at room proportion", "preference_verdict": "FAIL at bedroom entry", "chars": 13595}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at room proportion", "preference_verdict": "FAIL at bedroom entry", "chars": 13595}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 13594}

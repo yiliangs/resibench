@@ -1,0 +1,6 @@
+{"verdict": "FAIL at parse", "first_failure": "parse", "practice_verdict": null, "preference_verdict": null, "chars": 13226}
+{"verdict": "FAIL at programme", "first_failure": "programme", "practice_verdict": "FAIL at glazing area", "preference_verdict": "FAIL at circulation", "chars": 19164}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at storeroom ratio", "preference_verdict": "FAIL at circulation", "chars": 18570}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at storeroom ratio", "preference_verdict": "FAIL at circulation", "chars": 18746}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at storeroom ratio", "preference_verdict": "FAIL at circulation", "chars": 18746}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "PASS", "preference_verdict": "FAIL at circulation", "chars": 18881}

@@ -1,0 +1,3 @@
+{"verdict": "FAIL at corridor width", "first_failure": "corridor width", "practice_verdict": "FAIL at bedroom.shape", "preference_verdict": "FAIL at corridor.width", "architect_verdict": "FAIL at arch.corridor_waste", "chars": 25326}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "FAIL at arch.kitchen_proportion", "chars": 26190}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 26077}

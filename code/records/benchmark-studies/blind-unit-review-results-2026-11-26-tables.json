@@ -1,0 +1,2053 @@
+{
+ "reviewer": "the first author",
+ "date": "2026-11-26",
+ "protocol": "blind-plan-review-v4",
+ "page": "https://claude.ai/artifact/K2uGmHeUsr3FsYRfoh9LXs",
+ "record": "records/benchmark-studies/blind-unit-review-results-2026-11-26.md",
+ "about": "The tables the record prints. Bands, means, spread, pairs and suggestion counts are computed from the units file. The comment classes, themes and reach classes are one coder's coding (agent judgment, 2026-11-26) and are carried as coded.",
+ "tables": {
+  "coverage": {
+   "floors": 8,
+   "page_floors": [
+    "01",
+    "02",
+    "03",
+    "08",
+    "11",
+    "12",
+    "19",
+    "20"
+   ],
+   "plans": 32,
+   "units": 128,
+   "units_per_source": {
+    "built": 32,
+    "claude": 32,
+    "codex": 32,
+    "qwen": 32
+   },
+   "units_filled_from_twin": 0,
+   "seconds_total": 11623
+  },
+  "result1_bands": {
+   "agent_plans_all_three_pass": {
+    "clear accept (7 to 10)": 29,
+    "borderline (6)": 17,
+    "major problems (1 to 5)": 50,
+    "units": 96
+   },
+   "agent_plans_all": {
+    "clear accept (7 to 10)": 29,
+    "borderline (6)": 17,
+    "major problems (1 to 5)": 50,
+    "units": 96
+   },
+   "built_plans": {
+    "clear accept (7 to 10)": 14,
+    "borderline (6)": 5,
+    "major problems (1 to 5)": 13,
+    "units": 32
+   },
+   "built_plans_all_three_pass": {
+    "clear accept (7 to 10)": 0,
+    "borderline (6)": 1,
+    "major problems (1 to 5)": 5,
+    "units": 6
+   },
+   "built_plans_failing_a_verdict": {
+    "clear accept (7 to 10)": 14,
+    "borderline (6)": 4,
+    "major problems (1 to 5)": 8,
+    "units": 26
+   },
+   "by_source": {
+    "built": {
+     "clear accept (7 to 10)": 14,
+     "borderline (6)": 5,
+     "major problems (1 to 5)": 13,
+     "units": 32
+    },
+    "claude": {
+     "clear accept (7 to 10)": 14,
+     "borderline (6)": 3,
+     "major problems (1 to 5)": 15,
+     "units": 32
+    },
+    "codex": {
+     "clear accept (7 to 10)": 5,
+     "borderline (6)": 9,
+     "major problems (1 to 5)": 18,
+     "units": 32
+    },
+    "qwen": {
+     "clear accept (7 to 10)": 10,
+     "borderline (6)": 5,
+     "major problems (1 to 5)": 17,
+     "units": 32
+    }
+   }
+  },
+  "result1_not_a_dwelling": {
+   "units": 8,
+   "plans": 5,
+   "mean_rating": 2,
+   "mean_rating_other_units": 5.72,
+   "all_in_plans_passing_all_three": true,
+   "units_per_source": {
+    "built": 2,
+    "claude": 1,
+    "codex": 0,
+    "qwen": 5
+   },
+   "list": [
+    {
+     "unit": "F01A/u2",
+     "source": "qwen",
+     "rating": 2,
+     "verdicts": {
+      "code": "PASS",
+      "practice": "PASS",
+      "preference": "PASS"
+     }
+    },
+    {
+     "unit": "F02C/u2",
+     "source": "built",
+     "rating": 4,
+     "verdicts": {
+      "code": "PASS",
+      "practice": "PASS",
+      "preference": "PASS"
+     }
+    },
+    {
+     "unit": "F02C/u6",
+     "source": "built",
+     "rating": 4,
+     "verdicts": {
+      "code": "PASS",
+      "practice": "PASS",
+      "preference": "PASS"
+     }
+    },
+    {
+     "unit": "F03A/u1",
+     "source": "qwen",
+     "rating": 1,
+     "verdicts": {
+      "code": "PASS",
+      "practice": "PASS",
+      "preference": "PASS"
+     }
+    },
+    {
+     "unit": "F03A/u3",
+     "source": "qwen",
+     "rating": 1,
+     "verdicts": {
+      "code": "PASS",
+      "practice": "PASS",
+      "preference": "PASS"
+     }
+    },
+    {
+     "unit": "F03A/u4",
+     "source": "qwen",
+     "rating": 1,
+     "verdicts": {
+      "code": "PASS",
+      "practice": "PASS",
+      "preference": "PASS"
+     }
+    },
+    {
+     "unit": "F12D/u2",
+     "source": "claude",
+     "rating": 2,
+     "verdicts": {
+      "code": "PASS",
+      "practice": "PASS",
+      "preference": "PASS"
+     }
+    },
+    {
+     "unit": "F19B/u2",
+     "source": "qwen",
+     "rating": 1,
+     "verdicts": {
+      "code": "PASS",
+      "practice": "PASS",
+      "preference": "PASS"
+     }
+    }
+   ],
+   "plan_comment_also_coded": [
+    "F03A/plan"
+   ],
+   "as_in_analysis": {
+    "units": 8,
+    "plans": 5,
+    "units_per_source": {
+     "built": 2,
+     "claude": 1,
+     "codex": 0,
+     "qwen": 5
+    },
+    "plans_per_source": {
+     "built": 1,
+     "claude": 1,
+     "codex": 0,
+     "qwen": 3
+    },
+    "mean_rating_these": 2,
+    "n_these": 8,
+    "mean_rating_others": 5.72,
+    "n_others": 120
+   }
+  },
+  "result3_by_source": {
+   "built": {
+    "plans": 8,
+    "units": 32,
+    "mean_of_plan_means": 5.96,
+    "sd_of_plan_means": 1.28,
+    "unit_mean": 5.97,
+    "unit_mean_area_weighted": 5.98,
+    "units_rated_3_or_lower": 0,
+    "plan_means_by_page_floor": {
+     "01": 5.5,
+     "02": 4.67,
+     "03": 7.25,
+     "08": 7,
+     "11": 7.67,
+     "12": 6,
+     "19": 4,
+     "20": 5.6
+    },
+    "clear accept (7 to 10)": 14,
+    "borderline (6)": 5,
+    "major problems (1 to 5)": 13
+   },
+   "claude": {
+    "plans": 8,
+    "units": 32,
+    "mean_of_plan_means": 5.86,
+    "sd_of_plan_means": 1.75,
+    "unit_mean": 6,
+    "unit_mean_area_weighted": 5.96,
+    "units_rated_3_or_lower": 4,
+    "plan_means_by_page_floor": {
+     "01": 7,
+     "02": 4,
+     "03": 5.75,
+     "08": 6.67,
+     "11": 8.67,
+     "12": 3,
+     "19": 6,
+     "20": 5.8
+    },
+    "clear accept (7 to 10)": 14,
+    "borderline (6)": 3,
+    "major problems (1 to 5)": 15
+   },
+   "codex": {
+    "plans": 8,
+    "units": 32,
+    "mean_of_plan_means": 5.26,
+    "sd_of_plan_means": 0.87,
+    "unit_mean": 5.22,
+    "unit_mean_area_weighted": 5.15,
+    "units_rated_3_or_lower": 3,
+    "plan_means_by_page_floor": {
+     "01": 6,
+     "02": 5.33,
+     "03": 4.25,
+     "08": 4.67,
+     "11": 5,
+     "12": 5,
+     "19": 7,
+     "20": 4.8
+    },
+    "clear accept (7 to 10)": 5,
+    "borderline (6)": 9,
+    "major problems (1 to 5)": 18
+   },
+   "qwen": {
+    "plans": 8,
+    "units": 32,
+    "mean_of_plan_means": 4.28,
+    "sd_of_plan_means": 2.09,
+    "unit_mean": 4.75,
+    "unit_mean_area_weighted": 4.66,
+    "units_rated_3_or_lower": 9,
+    "plan_means_by_page_floor": {
+     "01": 2.5,
+     "02": 6.67,
+     "03": 1.25,
+     "08": 5.33,
+     "11": 5.67,
+     "12": 3,
+     "19": 3,
+     "20": 6.8
+    },
+    "clear accept (7 to 10)": 10,
+    "borderline (6)": 5,
+    "major problems (1 to 5)": 17
+   }
+  },
+  "result3_pairs": {
+   "method": "paired difference of plan means over the 8 floors; 95 per cent percentile interval from 10000 resamples of the 8 floors with replacement (seed 20261126); boot95_analysis is the interval of the analysis script, boot95_recomputed this build's own resampling",
+   "pairs": {
+    "built minus claude": {
+     "mean_diff": 0.1,
+     "floors_first_higher": 4,
+     "ties": 0,
+     "boot95_recomputed": [
+      -0.9,
+      1.2
+     ],
+     "boot95_analysis": [
+      -0.9,
+      1.2
+     ]
+    },
+    "built minus codex": {
+     "mean_diff": 0.7,
+     "floors_first_higher": 5,
+     "ties": 0,
+     "boot95_recomputed": [
+      -0.69,
+      1.96
+     ],
+     "boot95_analysis": [
+      -0.65,
+      1.96
+     ]
+    },
+    "built minus qwen": {
+     "mean_diff": 1.68,
+     "floors_first_higher": 6,
+     "ties": 0,
+     "boot95_recomputed": [
+      0.07,
+      3.33
+     ],
+     "boot95_analysis": [
+      0.07,
+      3.33
+     ]
+    },
+    "claude minus codex": {
+     "mean_diff": 0.6,
+     "floors_first_higher": 5,
+     "ties": 0,
+     "boot95_recomputed": [
+      -0.62,
+      1.83
+     ],
+     "boot95_analysis": [
+      -0.62,
+      1.83
+     ]
+    },
+    "claude minus qwen": {
+     "mean_diff": 1.58,
+     "floors_first_higher": 5,
+     "ties": 1,
+     "boot95_recomputed": [
+      -0.17,
+      3.17
+     ],
+     "boot95_analysis": [
+      -0.17,
+      3.19
+     ]
+    },
+    "codex minus qwen": {
+     "mean_diff": 0.98,
+     "floors_first_higher": 4,
+     "ties": 0,
+     "boot95_recomputed": [
+      -0.5,
+      2.52
+     ],
+     "boot95_analysis": [
+      -0.56,
+      2.54
+     ]
+    }
+   }
+  },
+  "suggestions": {
+   "built": {
+    "shown": 34,
+    "answered": 23,
+    "agree": 19,
+    "disagree": 4
+   },
+   "claude": {
+    "shown": 32,
+    "answered": 21,
+    "agree": 16,
+    "disagree": 5
+   },
+   "codex": {
+    "shown": 41,
+    "answered": 32,
+    "agree": 28,
+    "disagree": 4
+   },
+   "qwen": {
+    "shown": 45,
+    "answered": 35,
+    "agree": 31,
+    "disagree": 4
+   },
+   "all": {
+    "shown": 152,
+    "answered": 111,
+    "agree": 94,
+    "disagree": 17
+   }
+  },
+  "result2_comment_classes": {
+   "comments": 102,
+   "comments_per_source": {
+    "qwen": 25,
+    "claude": 26,
+    "codex": 25,
+    "built": 26
+   },
+   "classes": {
+    "graded rule, same property": {
+     "themes": 11,
+     "assignments": 75,
+     "unique_comments": 45,
+     "unique_per_source": {
+      "built": 4,
+      "claude": 9,
+      "codex": 17,
+      "qwen": 15
+     }
+    },
+    "reported measure only": {
+     "themes": 3,
+     "assignments": 52,
+     "unique_comments": 45,
+     "unique_per_source": {
+      "built": 10,
+      "claude": 8,
+      "codex": 17,
+      "qwen": 10
+     }
+    },
+    "architect's point with no rule": {
+     "themes": 7,
+     "assignments": 56,
+     "unique_comments": 45,
+     "unique_per_source": {
+      "built": 9,
+      "claude": 13,
+      "codex": 6,
+      "qwen": 17
+     }
+    },
+    "his own earlier ruling": {
+     "themes": 0,
+     "assignments": 0,
+     "unique_comments": 0,
+     "unique_per_source": {
+      "built": 0,
+      "claude": 0,
+      "codex": 0,
+      "qwen": 0
+     }
+    },
+    "new": {
+     "themes": 4,
+     "assignments": 19,
+     "unique_comments": 18,
+     "unique_per_source": {
+      "built": 2,
+      "claude": 5,
+      "codex": 6,
+      "qwen": 5
+     }
+    }
+   }
+  },
+  "result2_themes": [
+   {
+    "theme": "T01",
+    "label": "in-unit corridor too large or wasteful (size, efficiency)",
+    "class": 2,
+    "class_name": "reported measure only",
+    "unsure": false,
+    "clauses": [
+     "M-HALL-OVERWIDTH"
+    ],
+    "beyond_the_rule": "M-HALL-OVERWIDTH reports only the hallway area farther than 0.75 m from the centreline and never grades; no rule bounds in-unit corridor area or share. R23 (graded) bounds only the length of a hallway end.",
+    "n": 24,
+    "comments": [
+     "F02C/u1",
+     "F03B/u2",
+     "F08D/u1",
+     "F08D/u3",
+     "F12A/u1",
+     "F03C/u1",
+     "F08B/u1",
+     "F11B/u5",
+     "F20B/u1",
+     "F20B/u4",
+     "F02B/u1",
+     "F02B/u3",
+     "F03D/u3",
+     "F08A/u1",
+     "F11C/u1",
+     "F20A/u2",
+     "F20A/u4",
+     "F20A/u5",
+     "F02A/u1",
+     "F03A/u1",
+     "F08C/u1",
+     "F12C/u2",
+     "F19B/u1",
+     "F19B/u2"
+    ]
+   },
+   {
+    "theme": "T01",
+    "label": "in-unit corridor redundant, without purpose, or oddly shaped",
+    "class": 3,
+    "class_name": "architect's point with no rule",
+    "unsure": true,
+    "clauses": [],
+    "beyond_the_rule": "unsure for the 'oddly shaped' comments (F03B/u1, F20D/u1, F20D/u4, F03C/u3), which name no purpose.",
+    "n": 16,
+    "comments": [
+     "F02C/u2",
+     "F02C/u4",
+     "F02C/u5",
+     "F03B/u1",
+     "F20D/u1",
+     "F20D/u4",
+     "F01B/u1",
+     "F02D/u1",
+     "F02D/u4",
+     "F03C/u3",
+     "F03D/u1",
+     "F01A/u1",
+     "F03A/u1",
+     "F03A/u2",
+     "F03A/u3",
+     "F08C/u3"
+    ]
+   },
+   {
+    "theme": "T02",
+    "label": "corridor runs on to the end of the unit",
+    "class": 1,
+    "class_name": "graded rule, same property",
+    "unsure": false,
+    "clauses": [
+     "R23"
+    ],
+    "beyond_the_rule": "he wants no tail past the last door; R23 lets an end run 4.31 m past the second door or opening counted from that end.",
+    "n": 4,
+    "comments": [
+     "F19A/u1",
+     "F11B/u2",
+     "F19C/u1",
+     "F11D/u1"
+    ]
+   },
+   {
+    "theme": "T03",
+    "label": "kitchen detached from the living room",
+    "class": 2,
+    "class_name": "reported measure only",
+    "unsure": false,
+    "clauses": [
+     "M-KITCHEN-ATTACHED"
+    ],
+    "beyond_the_rule": "nothing grades it; R28 reads an attached kitchen only for its proportion.",
+    "n": 21,
+    "comments": [
+     "F02C/u2",
+     "F03B/u4",
+     "F11A/u5",
+     "F12A/u1",
+     "F19A/u1",
+     "F03C/u4",
+     "F12D/u1",
+     "F19D/u2",
+     "F02B/u4",
+     "F03D/u1",
+     "F03D/u2",
+     "F03D/u3",
+     "F08A/u1",
+     "F11C/u2",
+     "F12B/u2",
+     "F20A/u3",
+     "F20A/u5",
+     "F01A/u1",
+     "F01A/m0",
+     "F03A/u2",
+     "F08C/u2"
+    ]
+   },
+   {
+    "theme": "T04",
+    "label": "living room proportion or shape",
+    "class": 1,
+    "class_name": "graded rule, same property",
+    "unsure": false,
+    "clauses": [
+     "R14",
+     "R29",
+     "M-LIVING-R1",
+     "M-PROPORTION"
+    ],
+    "beyond_the_rule": "he rejects living rooms that pass R14 (short side at least 0.37 of the long side) as too deep or too long, and L or 'pistol' shapes, which the enclosing rectangle of R14 cannot see and which pass R29 when no neck is under 1.5 m; R29 ignores parts under 4 m2.",
+    "n": 16,
+    "comments": [
+     "F11A/u1",
+     "F02D/u1",
+     "F03C/u4",
+     "F08B/u1",
+     "F12D/u2",
+     "F20B/u2",
+     "F02B/u6",
+     "F03D/u4",
+     "F08A/u1",
+     "F11C/u2",
+     "F11C/u5",
+     "F20A/u5",
+     "F03A/u2",
+     "F03A/u4",
+     "F11D/u5",
+     "F12C/u1"
+    ]
+   },
+   {
+    "theme": "T05",
+    "label": "bathroom shape, proportion or usability",
+    "class": 1,
+    "class_name": "graded rule, same property",
+    "unsure": false,
+    "clauses": [
+     "R16",
+     "R19"
+    ],
+    "beyond_the_rule": "R19 tests only the largest bathroom of a unit and only its short side; no rule bounds a bathroom's aspect ratio or L shape; R17's angle test leaves bathrooms out.",
+    "n": 14,
+    "comments": [
+     "F19A/u1",
+     "F01C/m0",
+     "F02B/u6",
+     "F03D/u2",
+     "F03D/u3",
+     "F11C/u5",
+     "F12B/u1",
+     "F12B/u2",
+     "F20A/u4",
+     "F03A/u2",
+     "F11D/u1",
+     "F11D/u5",
+     "F12C/u2",
+     "F19B/u2"
+    ]
+   },
+   {
+    "theme": "T06",
+    "label": "two bathrooms side by side",
+    "class": 3,
+    "class_name": "architect's point with no rule",
+    "unsure": true,
+    "clauses": [],
+    "beyond_the_rule": "the overlap is his remedy (open one to a bedroom as en suite, F02B/u6); the adjacency of two bathrooms itself is in no rule, measure, point or ruling found (searched: side by side, adjacent, two bathrooms, en suite).",
+    "n": 8,
+    "comments": [
+     "F12A/u2",
+     "F03C/u1",
+     "F08B/u2",
+     "F02B/u6",
+     "F03D/u1",
+     "F03D/u2",
+     "F08A/u2",
+     "F03A/u2"
+    ]
+   },
+   {
+    "theme": "T07",
+    "label": "storage room shape (elongated, unusable)",
+    "class": 3,
+    "class_name": "architect's point with no rule",
+    "unsure": true,
+    "clauses": [],
+    "beyond_the_rule": "R24 bounds a storeroom's area against the smallest bedroom; no rule or measure reads a storeroom's shape.",
+    "n": 7,
+    "comments": [
+     "F03C/u1",
+     "F08B/u1",
+     "F19D/u1",
+     "F03A/u1",
+     "F08C/u2",
+     "F11D/u1",
+     "F12C/u2"
+    ]
+   },
+   {
+    "theme": "T07",
+    "label": "bedroom or kitchen shape (notch, appendix, crooked edge, proportion)",
+    "class": 1,
+    "class_name": "graded rule, same property",
+    "unsure": false,
+    "clauses": [
+     "R14",
+     "R17",
+     "R20",
+     "R28"
+    ],
+    "beyond_the_rule": "notches and appendices pass R14 when the enclosing rectangle is not elongated; no fill test for bedrooms (R20 is for kitchens only); R17 lets 26.8 per cent of long edges run off the main directions.",
+    "n": 12,
+    "comments": [
+     "F03C/u3",
+     "F11B/u5",
+     "F20B/u2",
+     "F03D/u3",
+     "F03D/u4",
+     "F11C/u1",
+     "F03A/u1",
+     "F03A/u2",
+     "F03A/u3",
+     "F03A/u4",
+     "F08C/u1",
+     "F11D/u5"
+    ]
+   },
+   {
+    "theme": "T08",
+    "label": "unusable sliver",
+    "class": 1,
+    "class_name": "graded rule, same property",
+    "unsure": true,
+    "clauses": [
+     "R29",
+     "R04"
+    ],
+    "beyond_the_rule": "R29 drops parts of a living room under 4 m2 and reads living rooms only; R04 reads floor in no room, not a sliver inside a room. No rule reads a sliver inside a bedroom, corridor or bathroom.",
+    "n": 8,
+    "comments": [
+     "F02D/u4",
+     "F08A/u1",
+     "F08A/u2",
+     "F11C/u1",
+     "F03A/u1",
+     "F08C/u1",
+     "F08C/u2",
+     "F08C/u3"
+    ]
+   },
+   {
+    "theme": "T09",
+    "label": "entry: a bathroom door met at the entrance",
+    "class": 1,
+    "class_name": "graded rule, same property",
+    "unsure": false,
+    "clauses": [
+     "R31"
+    ],
+    "beyond_the_rule": "the one comment is on a built plan (F12A), which fails the preference verdict.",
+    "n": 1,
+    "comments": [
+     "F12A/u1"
+    ]
+   },
+   {
+    "theme": "T09",
+    "label": "entry sequence: no foyer, a junction, a long corridor, private rooms first",
+    "class": 3,
+    "class_name": "architect's point with no rule",
+    "unsure": false,
+    "clauses": [
+     "R25"
+    ],
+    "beyond_the_rule": "R25 (graded) asks only that the entrance opens into a public room, and an in-unit corridor is public, so a long corridor or a junction of doors passes.",
+    "n": 11,
+    "comments": [
+     "F03B/u3",
+     "F11A/u5",
+     "F20D/u1",
+     "F20D/u4",
+     "F03C/u2",
+     "F11B/u4",
+     "F20B/u4",
+     "F03D/u4",
+     "F19B/u1",
+     "F20C/u3",
+     "F20C/u4"
+    ]
+   },
+   {
+    "theme": "T10",
+    "label": "living room should hold the corner",
+    "class": 2,
+    "class_name": "reported measure only",
+    "unsure": false,
+    "clauses": [
+     "M-LIVING-CORNER"
+    ],
+    "beyond_the_rule": "reported only; nothing grades it.",
+    "n": 7,
+    "comments": [
+     "F03B/u4",
+     "F08D/u2",
+     "F08D/u3",
+     "F03C/u1",
+     "F03D/u4",
+     "F08A/u3",
+     "F20A/u1"
+    ]
+   },
+   {
+    "theme": "T10",
+    "label": "storage, bathroom or corridor on the facade",
+    "class": 3,
+    "class_name": "architect's point with no rule",
+    "unsure": false,
+    "clauses": [],
+    "beyond_the_rule": "unsure for the corridor on the facade (F08C/u1), which neither architect named.",
+    "n": 4,
+    "comments": [
+     "F20B/u2",
+     "F02B/u1",
+     "F01A/u1",
+     "F08C/u1"
+    ]
+   },
+   {
+    "theme": "T10",
+    "label": "bathroom as an island or at a random place",
+    "class": 5,
+    "class_name": "new",
+    "unsure": true,
+    "clauses": [],
+    "beyond_the_rule": "searched: island, middle, centre, random, bathroom location; the nearest is S.S.'s \"a balcony at the centre of the plan\" (balcony row), a different room.",
+    "n": 3,
+    "comments": [
+     "F12D/u1",
+     "F08A/u2",
+     "F03A/u1"
+    ]
+   },
+   {
+    "theme": "T11",
+    "label": "kitchen too large or too small",
+    "class": 1,
+    "class_name": "graded rule, same property",
+    "unsure": false,
+    "clauses": [
+     "R15",
+     "R27"
+    ],
+    "beyond_the_rule": "R27 bounds a kitchen only by the largest living room; he judges kitchen size against the unit.",
+    "n": 4,
+    "comments": [
+     "F12A/u1",
+     "F12B/u2",
+     "F08C/u2",
+     "F11D/u5"
+    ]
+   },
+   {
+    "theme": "T11",
+    "label": "living room smaller than a bedroom or dining room; bathroom size against the unit or a storeroom",
+    "class": 5,
+    "class_name": "new",
+    "unsure": true,
+    "clauses": [],
+    "beyond_the_rule": "searched: smaller than, living room size, bathroom size, too large; nearest are S.T. remark 58 \"the bathroom it got is too small\" (new, unsure) and R12 (10 m2 floor for living rooms). No rule compares a living room with a bedroom.",
+    "n": 8,
+    "comments": [
+     "F03B/u2",
+     "F08D/u3",
+     "F03A/u3",
+     "F03A/u4",
+     "F03C/u2",
+     "F01C/m0",
+     "F01A/u1",
+     "F02B/u3"
+    ]
+   },
+   {
+    "theme": "T12",
+    "label": "room connection graph",
+    "class": 1,
+    "class_name": "graded rule, same property",
+    "unsure": true,
+    "clauses": [
+     "R25",
+     "R26"
+    ],
+    "beyond_the_rule": "R25 counts living and dining rooms as public, so a dining or living room as a hub, a bedroom opening onto the living room and a bathroom off the living room all pass; R26 lets a bedroom open onto a living room. He asks for a bedroom lobby and no loops.",
+    "n": 11,
+    "comments": [
+     "F19A/u1",
+     "F20D/u2",
+     "F02B/u6",
+     "F03D/u4",
+     "F19C/u1",
+     "F20A/u5",
+     "F03A/plan",
+     "F03A/u1",
+     "F03A/u3",
+     "F11D/u5",
+     "F12C/u1"
+    ]
+   },
+   {
+    "theme": "T13",
+    "label": "outline protrusions and balcony recesses misused",
+    "class": 5,
+    "class_name": "new",
+    "unsure": true,
+    "clauses": [],
+    "beyond_the_rule": "searched: notch, protrusion, recess, balcony assignment; S.S. praised \"notches marking room entries\" and S.T. remark 29 questioned a notch, neither on a notch left for a balcony.",
+    "n": 6,
+    "comments": [
+     "F08B/u2",
+     "F08B/u3",
+     "F11B/u5",
+     "F08A/u3",
+     "F11C/u2",
+     "F08C/u1"
+    ]
+   },
+   {
+    "theme": "T14",
+    "label": "a bedroom door in line with the unit entrance",
+    "class": 1,
+    "class_name": "graded rule, same property",
+    "unsure": true,
+    "clauses": [
+     "R31"
+    ],
+    "beyond_the_rule": "R31 reads bathroom doors only; he asks the same of a bedroom door.",
+    "n": 1,
+    "comments": [
+     "F20C/u2"
+    ]
+   },
+   {
+    "theme": "T14",
+    "label": "door placed mid-wall in a bedroom",
+    "class": 5,
+    "class_name": "new",
+    "unsure": false,
+    "clauses": [],
+    "beyond_the_rule": "searched: door position, door location, corner, middle; S.S.'s merit \"door alignment from hallway through living room to balcony\" is a different property.",
+    "n": 2,
+    "comments": [
+     "F01A/u1",
+     "F12B/u1"
+    ]
+   },
+   {
+    "theme": "T15",
+    "label": "public corridor too large",
+    "class": 1,
+    "class_name": "graded rule, same property",
+    "unsure": false,
+    "clauses": [
+     "R18"
+    ],
+    "beyond_the_rule": "every agent plan passes R18 (at most 8.7 per cent of the plate); he asks for a stricter bound.",
+    "n": 3,
+    "comments": [
+     "F03D/u1",
+     "F11C/plan",
+     "F12C/plan"
+    ]
+   },
+   {
+    "theme": "T16",
+    "label": "unit demising (how the floor is split into units)",
+    "class": 3,
+    "class_name": "architect's point with no rule",
+    "unsure": true,
+    "clauses": [],
+    "beyond_the_rule": "R05 tests the walls between units, not their outline; the unit programme is given to every author.",
+    "n": 1,
+    "comments": [
+     "F11D/plan"
+    ]
+   },
+   {
+    "theme": "T17",
+    "label": "whole-unit verdict",
+    "class": 3,
+    "class_name": "architect's point with no rule",
+    "unsure": false,
+    "clauses": [],
+    "n": 9,
+    "comments": [
+     "F02C/u2",
+     "F12D/u2",
+     "F02B/u6",
+     "F01A/u2",
+     "F03A/plan",
+     "F03A/u1",
+     "F03A/u3",
+     "F03A/u4",
+     "F19B/u2"
+    ]
+   },
+   {
+    "theme": "T18",
+    "label": "corridor too narrow to pass",
+    "class": 1,
+    "class_name": "graded rule, same property",
+    "unsure": false,
+    "clauses": [
+     "R09"
+    ],
+    "beyond_the_rule": "R09 reads the public escape route only (grade.py line 363 builds it from the plan's public corridors); no rule bounds the width of a corridor inside a unit.",
+    "n": 1,
+    "comments": [
+     "F03A/u4"
+    ]
+   }
+  ],
+  "result2_reach": {
+   "points": 64,
+   "agent_plans": 24,
+   "agent_units": 96,
+   "class_total": {
+    "a": 17,
+    "c": 42,
+    "b": 5
+   },
+   "by_rule": {
+    "R23": {
+     "a": 3
+    },
+    "R29": {
+     "c": 16
+    },
+    "R14": {
+     "a": 8,
+     "b": 2,
+     "c": 4
+    },
+    "R19": {
+     "c": 8,
+     "b": 3
+    },
+    "R16": {
+     "a": 1
+    },
+    "R17": {
+     "c": 4
+    },
+    "R20": {
+     "a": 1
+    },
+    "R27": {
+     "a": 1
+    },
+    "R15": {
+     "a": 2
+    },
+    "R25": {
+     "c": 3
+    },
+    "R26": {
+     "c": 5
+    },
+    "R31": {
+     "c": 1
+    },
+    "R18": {
+     "a": 1
+    },
+    "R09": {
+     "c": 1
+    }
+   },
+   "by_source": {
+    "claude": {
+     "a": 4,
+     "c": 6
+    },
+    "codex": {
+     "a": 6,
+     "b": 2,
+     "c": 18
+    },
+    "qwen": {
+     "a": 7,
+     "c": 18,
+     "b": 3
+    }
+   },
+   "points_list": [
+    {
+     "comment": "F11B/u2",
+     "theme": "T02",
+     "rule": "R23",
+     "room": "corridor",
+     "value": "3.29 m",
+     "threshold": "<= 4.31 m",
+     "class": "a",
+     "unsure": "0",
+     "reason": "end 24% inside"
+    },
+    {
+     "comment": "F19C/u1",
+     "theme": "T02",
+     "rule": "R23",
+     "room": "corridor",
+     "value": "1.44 m",
+     "threshold": "<= 4.31 m",
+     "class": "a",
+     "unsure": "0",
+     "reason": ""
+    },
+    {
+     "comment": "F11D/u1",
+     "theme": "T02",
+     "rule": "R23",
+     "room": "corridor",
+     "value": "3.18 m",
+     "threshold": "<= 4.31 m",
+     "class": "a",
+     "unsure": "0",
+     "reason": ""
+    },
+    {
+     "comment": "F02D/u1",
+     "theme": "T04",
+     "rule": "R29",
+     "room": "living",
+     "value": "one part 27.09 m2",
+     "threshold": "one part >= 4 m2",
+     "class": "c",
+     "unsure": "0",
+     "reason": "an L of two wide arms is not 'pinched in two' for a 1.5 m disc"
+    },
+    {
+     "comment": "F03C/u4",
+     "theme": "T04",
+     "rule": "R29",
+     "room": "living",
+     "value": "one part 22.72 m2",
+     "threshold": "one part >= 4 m2",
+     "class": "c",
+     "unsure": "0",
+     "reason": "L shape, not a pinch"
+    },
+    {
+     "comment": "F08B/u1",
+     "theme": "T04",
+     "rule": "R14",
+     "room": "living",
+     "value": "0.466",
+     "threshold": ">= 0.37",
+     "class": "a",
+     "unsure": "0",
+     "reason": ""
+    },
+    {
+     "comment": "F12D/u2",
+     "theme": "T04",
+     "rule": "R29",
+     "room": "living",
+     "value": "one part 23.37 m2",
+     "threshold": "one part >= 4 m2",
+     "class": "c",
+     "unsure": "0",
+     "reason": "'pistol' shape, not a pinch"
+    },
+    {
+     "comment": "F20B/u2",
+     "theme": "T04",
+     "rule": "R14",
+     "room": "living",
+     "value": "0.412",
+     "threshold": ">= 0.37",
+     "class": "a",
+     "unsure": "0",
+     "reason": "margin 11.4%"
+    },
+    {
+     "comment": "F02B/u6",
+     "theme": "T04",
+     "rule": "R14",
+     "room": "living",
+     "value": "0.395",
+     "threshold": ">= 0.37",
+     "class": "b",
+     "unsure": "0",
+     "reason": "margin 6.8%"
+    },
+    {
+     "comment": "F03D/u4",
+     "theme": "T04",
+     "rule": "R29",
+     "room": "living",
+     "value": "one part 27.85 m2",
+     "threshold": "one part >= 4 m2",
+     "class": "c",
+     "unsure": "1",
+     "reason": "'weird shape', not a pinch; R14 0.602"
+    },
+    {
+     "comment": "F08A/u1",
+     "theme": "T04",
+     "rule": "R14",
+     "room": "living",
+     "value": "0.452",
+     "threshold": ">= 0.37",
+     "class": "a",
+     "unsure": "0",
+     "reason": ""
+    },
+    {
+     "comment": "F11C/u2",
+     "theme": "T04",
+     "rule": "R29",
+     "room": "living",
+     "value": "one part 21.5 of 27.47 m2",
+     "threshold": "one part >= 4 m2",
+     "class": "c",
+     "unsure": "0",
+     "reason": "appendices narrower than 1.5 m form no part; R14 0.67 reads the rectangle"
+    },
+    {
+     "comment": "F11C/u5",
+     "theme": "T04",
+     "rule": "R14",
+     "room": "living",
+     "value": "0.472",
+     "threshold": ">= 0.37",
+     "class": "a",
+     "unsure": "0",
+     "reason": ""
+    },
+    {
+     "comment": "F20A/u5",
+     "theme": "T04",
+     "rule": "R14",
+     "room": "living",
+     "value": "0.518",
+     "threshold": ">= 0.37",
+     "class": "a",
+     "unsure": "0",
+     "reason": ""
+    },
+    {
+     "comment": "F03A/u2",
+     "theme": "T04",
+     "rule": "R14",
+     "room": "living",
+     "value": "0.467",
+     "threshold": ">= 0.37",
+     "class": "a",
+     "unsure": "0",
+     "reason": ""
+    },
+    {
+     "comment": "F03A/u4",
+     "theme": "T04",
+     "rule": "R29",
+     "room": "living",
+     "value": "one part 7.0 of 10.27 m2",
+     "threshold": "one part >= 4 m2",
+     "class": "c",
+     "unsure": "0",
+     "reason": "L shape, not a pinch"
+    },
+    {
+     "comment": "F11D/u5",
+     "theme": "T04",
+     "rule": "R29",
+     "room": "living",
+     "value": "one part 26.96 m2",
+     "threshold": "one part >= 4 m2",
+     "class": "c",
+     "unsure": "0",
+     "reason": "L shape, not a pinch"
+    },
+    {
+     "comment": "F12C/u1",
+     "theme": "T04",
+     "rule": "R29",
+     "room": "living",
+     "value": "one part 37.11 m2",
+     "threshold": "one part >= 4 m2",
+     "class": "c",
+     "unsure": "1",
+     "reason": "'weird shape'; R14 0.882"
+    },
+    {
+     "comment": "F02B/u6",
+     "theme": "T05",
+     "rule": "R19",
+     "room": "bathroom (L)",
+     "value": "largest 2.47 m",
+     "threshold": ">= 1.26 m",
+     "class": "c",
+     "unsure": "1",
+     "reason": "L shape; R19 reads the short side of the rectangle only"
+    },
+    {
+     "comment": "F03D/u2",
+     "theme": "T05",
+     "rule": "R19",
+     "room": "bathroom (elongated)",
+     "value": "largest 1.95 m; other 1.55 m, ratio 0.39",
+     "threshold": ">= 1.26 m",
+     "class": "c",
+     "unsure": "1",
+     "reason": "ratio; R19 reads width of 'its largest bathroom' only"
+    },
+    {
+     "comment": "F03D/u3",
+     "theme": "T05",
+     "rule": "R19",
+     "room": "bathroom (elongated)",
+     "value": "1.54 m, ratio 0.36",
+     "threshold": ">= 1.26 m",
+     "class": "c",
+     "unsure": "0",
+     "reason": "ratio, not width"
+    },
+    {
+     "comment": "F11C/u5",
+     "theme": "T05",
+     "rule": "R19",
+     "room": "bathroom",
+     "value": "1.36 m",
+     "threshold": ">= 1.26 m",
+     "class": "b",
+     "unsure": "0",
+     "reason": "margin 7.9%"
+    },
+    {
+     "comment": "F12B/u1",
+     "theme": "T05",
+     "rule": "R19",
+     "room": "bathroom (shape)",
+     "value": "1.88 m",
+     "threshold": ">= 1.26 m",
+     "class": "c",
+     "unsure": "1",
+     "reason": "shape, not width"
+    },
+    {
+     "comment": "F12B/u2",
+     "theme": "T05",
+     "rule": "R19",
+     "room": "bathroom (shape)",
+     "value": "largest 2.60 m",
+     "threshold": ">= 1.26 m",
+     "class": "c",
+     "unsure": "1",
+     "reason": "shape; second bath 1.54 m"
+    },
+    {
+     "comment": "F20A/u4",
+     "theme": "T05",
+     "rule": "R19",
+     "room": "bathroom 4.5 m2",
+     "value": "1.10 m (not the largest; largest 1.39 m)",
+     "threshold": ">= 1.26 m",
+     "class": "c",
+     "unsure": "1",
+     "reason": "'its largest bathroom': the 1.10 m bathroom is not read"
+    },
+    {
+     "comment": "F03A/u2",
+     "theme": "T05",
+     "rule": "R19",
+     "room": "right bathroom 2.84 m2",
+     "value": "1.14 m (not the largest; largest 2.29 m)",
+     "threshold": ">= 1.26 m",
+     "class": "c",
+     "unsure": "1",
+     "reason": "'its largest bathroom'"
+    },
+    {
+     "comment": "F11D/u1",
+     "theme": "T05",
+     "rule": "R19",
+     "room": "bathroom",
+     "value": "1.37 m",
+     "threshold": ">= 1.26 m",
+     "class": "b",
+     "unsure": "0",
+     "reason": "margin 8.7%"
+    },
+    {
+     "comment": "F11D/u5",
+     "theme": "T05",
+     "rule": "R19",
+     "room": "bathroom",
+     "value": "1.30 m",
+     "threshold": ">= 1.26 m",
+     "class": "b",
+     "unsure": "0",
+     "reason": "margin 3.2%"
+    },
+    {
+     "comment": "F12C/u2",
+     "theme": "T05",
+     "rule": "R16",
+     "room": "left bathroom",
+     "value": "1.38 m2",
+     "threshold": ">= 1.2 m2",
+     "class": "a",
+     "unsure": "0",
+     "reason": "margin 15%; its width 1.18 m is not read by R19 (not the largest)"
+    },
+    {
+     "comment": "F19B/u2",
+     "theme": "T05",
+     "rule": "R19",
+     "room": "bathroom",
+     "value": "2.00 m",
+     "threshold": ">= 1.26 m",
+     "class": "c",
+     "unsure": "1",
+     "reason": "a wall inside the room; no rule reads it"
+    },
+    {
+     "comment": "F03C/u3",
+     "theme": "T07",
+     "rule": "R14",
+     "room": "bedrooms",
+     "value": "0.827, 0.815",
+     "threshold": ">= 0.37",
+     "class": "c",
+     "unsure": "0",
+     "reason": "appendix inside the rectangle"
+    },
+    {
+     "comment": "F11B/u5",
+     "theme": "T07",
+     "rule": "R17",
+     "room": "bedroom",
+     "value": "angle 89.9 deg",
+     "threshold": ">= 45 deg",
+     "class": "c",
+     "unsure": "1",
+     "reason": "crooked piece with right angles"
+    },
+    {
+     "comment": "F20B/u2",
+     "theme": "T07",
+     "rule": "R14",
+     "room": "bedroom",
+     "value": "0.421",
+     "threshold": ">= 0.37",
+     "class": "a",
+     "unsure": "0",
+     "reason": "margin 13.8%"
+    },
+    {
+     "comment": "F03D/u3",
+     "theme": "T07",
+     "rule": "R17",
+     "room": "rooms",
+     "value": "align 1.00, angle 89.2",
+     "threshold": ">= 0.732, >= 45",
+     "class": "c",
+     "unsure": "0",
+     "reason": "orthogonal jogs pass both parts"
+    },
+    {
+     "comment": "F03D/u4",
+     "theme": "T07",
+     "rule": "R17",
+     "room": "rooms",
+     "value": "align 1.00, angle 89.0",
+     "threshold": ">= 0.732, >= 45",
+     "class": "c",
+     "unsure": "0",
+     "reason": "orthogonal jogs"
+    },
+    {
+     "comment": "F11C/u1",
+     "theme": "T07",
+     "rule": "R17",
+     "room": "bedroom",
+     "value": "angle 89.9",
+     "threshold": ">= 45 deg",
+     "class": "c",
+     "unsure": "0",
+     "reason": "right-angled notch"
+    },
+    {
+     "comment": "F03A/u1",
+     "theme": "T07",
+     "rule": "R14",
+     "room": "bedrooms",
+     "value": "0.686, 0.957, 0.826",
+     "threshold": ">= 0.37",
+     "class": "c",
+     "unsure": "0",
+     "reason": "two overlapping rectangles fill one rectangle"
+    },
+    {
+     "comment": "F03A/u2",
+     "theme": "T07",
+     "rule": "R14",
+     "room": "bedroom",
+     "value": "0.543",
+     "threshold": ">= 0.37",
+     "class": "c",
+     "unsure": "1",
+     "reason": "same shape fault as unit 1"
+    },
+    {
+     "comment": "F03A/u3",
+     "theme": "T07",
+     "rule": "R14",
+     "room": "bedrooms",
+     "value": "0.469, 0.523",
+     "threshold": ">= 0.37",
+     "class": "a",
+     "unsure": "0",
+     "reason": ""
+    },
+    {
+     "comment": "F03A/u4",
+     "theme": "T07",
+     "rule": "R14",
+     "room": "bedroom",
+     "value": "0.405",
+     "threshold": ">= 0.37",
+     "class": "b",
+     "unsure": "0",
+     "reason": "margin 9.5%"
+    },
+    {
+     "comment": "F08C/u1",
+     "theme": "T07",
+     "rule": "R14",
+     "room": "bedroom",
+     "value": "0.936",
+     "threshold": ">= 0.37",
+     "class": "c",
+     "unsure": "0",
+     "reason": "notch"
+    },
+    {
+     "comment": "F11D/u5",
+     "theme": "T07",
+     "rule": "R20",
+     "room": "kitchen",
+     "value": "0.835",
+     "threshold": ">= 0.759",
+     "class": "a",
+     "unsure": "0",
+     "reason": "margin 10.0% (10.01), on the line"
+    },
+    {
+     "comment": "F02D/u4",
+     "theme": "T08",
+     "rule": "R29",
+     "room": "storeroom?",
+     "value": "n/a",
+     "threshold": "living only",
+     "class": "c",
+     "unsure": "1",
+     "reason": "R29 reads living rooms; R04 reads floor in no room"
+    },
+    {
+     "comment": "F08A/u1",
+     "theme": "T08",
+     "rule": "R29",
+     "room": "living",
+     "value": "one part 18.57 of 19.71 m2",
+     "threshold": "parts < 4 m2 ignored",
+     "class": "c",
+     "unsure": "0",
+     "reason": "sliver under 4 m2 / narrower than 1.5 m"
+    },
+    {
+     "comment": "F08A/u2",
+     "theme": "T08",
+     "rule": "R29",
+     "room": "living",
+     "value": "one part 18.2 of 19.07 m2",
+     "threshold": "parts < 4 m2 ignored",
+     "class": "c",
+     "unsure": "0",
+     "reason": ""
+    },
+    {
+     "comment": "F11C/u1",
+     "theme": "T08",
+     "rule": "R29",
+     "room": "living",
+     "value": "one part 22.22 of 24.83 m2",
+     "threshold": "parts < 4 m2 ignored",
+     "class": "c",
+     "unsure": "0",
+     "reason": ""
+    },
+    {
+     "comment": "F03A/u1",
+     "theme": "T08",
+     "rule": "R29",
+     "room": "corridor",
+     "value": "n/a",
+     "threshold": "living only",
+     "class": "c",
+     "unsure": "0",
+     "reason": "slivers in corridors"
+    },
+    {
+     "comment": "F08C/u1",
+     "theme": "T08",
+     "rule": "R29",
+     "room": "corridor",
+     "value": "n/a",
+     "threshold": "living only",
+     "class": "c",
+     "unsure": "0",
+     "reason": ""
+    },
+    {
+     "comment": "F08C/u2",
+     "theme": "T08",
+     "rule": "R29",
+     "room": "corridor/bathroom",
+     "value": "n/a",
+     "threshold": "living only",
+     "class": "c",
+     "unsure": "0",
+     "reason": ""
+    },
+    {
+     "comment": "F08C/u3",
+     "theme": "T08",
+     "rule": "R29",
+     "room": "living",
+     "value": "one part 17.66 of 24.44 m2",
+     "threshold": "parts < 4 m2 ignored",
+     "class": "c",
+     "unsure": "0",
+     "reason": "6.8 m2 strip too narrow for the disc"
+    },
+    {
+     "comment": "F12B/u2",
+     "theme": "T11",
+     "rule": "R27",
+     "room": "kitchen",
+     "value": "12.69 m2 vs living 27.38",
+     "threshold": "<= largest living",
+     "class": "a",
+     "unsure": "0",
+     "reason": ""
+    },
+    {
+     "comment": "F08C/u2",
+     "theme": "T11",
+     "rule": "R15",
+     "room": "kitchen",
+     "value": "4.83 m2",
+     "threshold": ">= 3.2 m2",
+     "class": "a",
+     "unsure": "0",
+     "reason": ""
+    },
+    {
+     "comment": "F11D/u5",
+     "theme": "T11",
+     "rule": "R15",
+     "room": "kitchen",
+     "value": "4.30 m2",
+     "threshold": ">= 3.2 m2",
+     "class": "a",
+     "unsure": "0",
+     "reason": ""
+    },
+    {
+     "comment": "F02B/u6",
+     "theme": "T12",
+     "rule": "R25",
+     "room": "living via dining",
+     "value": "pass",
+     "threshold": "-",
+     "class": "c",
+     "unsure": "0",
+     "reason": "'living rooms and dining rooms are public'"
+    },
+    {
+     "comment": "F03D/u4",
+     "theme": "T12",
+     "rule": "R25",
+     "room": "bathroom off living",
+     "value": "pass",
+     "threshold": "-",
+     "class": "c",
+     "unsure": "0",
+     "reason": "living is public"
+    },
+    {
+     "comment": "F19C/u1",
+     "theme": "T12",
+     "rule": "R26",
+     "room": "bedrooms",
+     "value": "pass",
+     "threshold": "-",
+     "class": "c",
+     "unsure": "0",
+     "reason": "'a corridor inside the unit' is public; no lobby required"
+    },
+    {
+     "comment": "F20A/u5",
+     "theme": "T12",
+     "rule": "R26",
+     "room": "bedrooms to dining",
+     "value": "pass",
+     "threshold": "-",
+     "class": "c",
+     "unsure": "0",
+     "reason": "'or a dining room'"
+    },
+    {
+     "comment": "F03A/u1",
+     "theme": "T12",
+     "rule": "R25",
+     "room": "kitchen with three doors",
+     "value": "pass",
+     "threshold": "-",
+     "class": "c",
+     "unsure": "0",
+     "reason": "reachability only; a second door of a private room is not read"
+    },
+    {
+     "comment": "F03A/u3",
+     "theme": "T12",
+     "rule": "R26",
+     "room": "bedrooms to dining and living",
+     "value": "pass",
+     "threshold": "-",
+     "class": "c",
+     "unsure": "0",
+     "reason": "'a living room or a dining room'"
+    },
+    {
+     "comment": "F11D/u5",
+     "theme": "T12",
+     "rule": "R26",
+     "room": "bedroom to living",
+     "value": "pass",
+     "threshold": "-",
+     "class": "c",
+     "unsure": "0",
+     "reason": "'a living room'"
+    },
+    {
+     "comment": "F12C/u1",
+     "theme": "T12",
+     "rule": "R26",
+     "room": "bedrooms to living",
+     "value": "pass",
+     "threshold": "-",
+     "class": "c",
+     "unsure": "0",
+     "reason": "'a living room'"
+    },
+    {
+     "comment": "F20C/u2",
+     "theme": "T14",
+     "rule": "R31",
+     "room": "bedroom door",
+     "value": "n/a",
+     "threshold": "bathroom doors only",
+     "class": "c",
+     "unsure": "0",
+     "reason": "'no bathroom door faces the entrance'"
+    },
+    {
+     "comment": "F03D/u1",
+     "theme": "T15",
+     "rule": "R18",
+     "room": "public corridor",
+     "value": "6.51%",
+     "threshold": "<= 8.7%",
+     "class": "a",
+     "unsure": "0",
+     "reason": "margin 25%"
+    },
+    {
+     "comment": "F03A/u4",
+     "theme": "T18",
+     "rule": "R09",
+     "room": "in-unit corridor",
+     "value": "n/a",
+     "threshold": "public escape route only",
+     "class": "c",
+     "unsure": "0",
+     "reason": "'along the corridors' from entrance door to staircase"
+    }
+   ]
+  },
+  "result2_remeasurement": {
+   "method": "own minimum enclosing rectangle by rotating calipers over the convex hull (numpy, not the grader's function), shapely areas; values of reach classes (a) and (b); agreement means a relative difference of at most 2 per cent",
+   "values": 22,
+   "agree": 19,
+   "differ": 0,
+   "not_cross_checked": 3,
+   "rows": [
+    {
+     "comment": "F11B/u2",
+     "theme": "T02",
+     "source": "claude",
+     "rule": "R23",
+     "grader_value": "3.29",
+     "own_value": "None",
+     "relative_difference": "None",
+     "own_value_meets_rule": "None",
+     "class": "a"
+    },
+    {
+     "comment": "F19C/u1",
+     "theme": "T02",
+     "source": "codex",
+     "rule": "R23",
+     "grader_value": "1.44",
+     "own_value": "None",
+     "relative_difference": "None",
+     "own_value_meets_rule": "None",
+     "class": "a"
+    },
+    {
+     "comment": "F11D/u1",
+     "theme": "T02",
+     "source": "qwen",
+     "rule": "R23",
+     "grader_value": "3.18",
+     "own_value": "None",
+     "relative_difference": "None",
+     "own_value_meets_rule": "None",
+     "class": "a"
+    },
+    {
+     "comment": "F08B/u1",
+     "theme": "T04",
+     "source": "claude",
+     "rule": "R14",
+     "grader_value": "0.466",
+     "own_value": "0.4657",
+     "relative_difference": "-0.0007",
+     "own_value_meets_rule": "True",
+     "class": "a"
+    },
+    {
+     "comment": "F20B/u2",
+     "theme": "T04",
+     "source": "claude",
+     "rule": "R14",
+     "grader_value": "0.412",
+     "own_value": "0.4117",
+     "relative_difference": "-0.0008",
+     "own_value_meets_rule": "True",
+     "class": "a"
+    },
+    {
+     "comment": "F02B/u6",
+     "theme": "T04",
+     "source": "codex",
+     "rule": "R14",
+     "grader_value": "0.395",
+     "own_value": "0.3949",
+     "relative_difference": "-0.0003",
+     "own_value_meets_rule": "True",
+     "class": "b"
+    },
+    {
+     "comment": "F08A/u1",
+     "theme": "T04",
+     "source": "codex",
+     "rule": "R14",
+     "grader_value": "0.452",
+     "own_value": "0.452",
+     "relative_difference": "-0.0001",
+     "own_value_meets_rule": "True",
+     "class": "a"
+    },
+    {
+     "comment": "F11C/u5",
+     "theme": "T04",
+     "source": "codex",
+     "rule": "R14",
+     "grader_value": "0.472",
+     "own_value": "0.4719",
+     "relative_difference": "-0.0002",
+     "own_value_meets_rule": "True",
+     "class": "a"
+    },
+    {
+     "comment": "F20A/u5",
+     "theme": "T04",
+     "source": "codex",
+     "rule": "R14",
+     "grader_value": "0.518",
+     "own_value": "0.5177",
+     "relative_difference": "-0.0005",
+     "own_value_meets_rule": "True",
+     "class": "a"
+    },
+    {
+     "comment": "F03A/u2",
+     "theme": "T04",
+     "source": "qwen",
+     "rule": "R14",
+     "grader_value": "0.467",
+     "own_value": "0.4666",
+     "relative_difference": "-0.0009",
+     "own_value_meets_rule": "True",
+     "class": "a"
+    },
+    {
+     "comment": "F11C/u5",
+     "theme": "T05",
+     "source": "codex",
+     "rule": "R19",
+     "grader_value": "1.36",
+     "own_value": "1.3606",
+     "relative_difference": "0.0004",
+     "own_value_meets_rule": "True",
+     "class": "b"
+    },
+    {
+     "comment": "F11D/u1",
+     "theme": "T05",
+     "source": "qwen",
+     "rule": "R19",
+     "grader_value": "1.37",
+     "own_value": "1.3688",
+     "relative_difference": "-0.0008",
+     "own_value_meets_rule": "True",
+     "class": "b"
+    },
+    {
+     "comment": "F11D/u5",
+     "theme": "T05",
+     "source": "qwen",
+     "rule": "R19",
+     "grader_value": "1.3",
+     "own_value": "1.3004",
+     "relative_difference": "0.0003",
+     "own_value_meets_rule": "True",
+     "class": "b"
+    },
+    {
+     "comment": "F12C/u2",
+     "theme": "T05",
+     "source": "qwen",
+     "rule": "R16",
+     "grader_value": "1.38",
+     "own_value": "1.3806",
+     "relative_difference": "0.0005",
+     "own_value_meets_rule": "True",
+     "class": "a"
+    },
+    {
+     "comment": "F20B/u2",
+     "theme": "T07",
+     "source": "claude",
+     "rule": "R14",
+     "grader_value": "0.421",
+     "own_value": "0.4211",
+     "relative_difference": "0.0002",
+     "own_value_meets_rule": "True",
+     "class": "a"
+    },
+    {
+     "comment": "F03A/u3",
+     "theme": "T07",
+     "source": "qwen",
+     "rule": "R14",
+     "grader_value": "0.469",
+     "own_value": "0.4686",
+     "relative_difference": "-0.0008",
+     "own_value_meets_rule": "True",
+     "class": "a"
+    },
+    {
+     "comment": "F03A/u4",
+     "theme": "T07",
+     "source": "qwen",
+     "rule": "R14",
+     "grader_value": "0.405",
+     "own_value": "0.4049",
+     "relative_difference": "-0.0002",
+     "own_value_meets_rule": "True",
+     "class": "b"
+    },
+    {
+     "comment": "F11D/u5",
+     "theme": "T07",
+     "source": "qwen",
+     "rule": "R20",
+     "grader_value": "0.835",
+     "own_value": "0.8351",
+     "relative_difference": "0.0001",
+     "own_value_meets_rule": "True",
+     "class": "a"
+    },
+    {
+     "comment": "F12B/u2",
+     "theme": "T11",
+     "source": "codex",
+     "rule": "R27",
+     "grader_value": "0.4634769905040175",
+     "own_value": "0.4636",
+     "relative_difference": "0.0002",
+     "own_value_meets_rule": "True",
+     "class": "a"
+    },
+    {
+     "comment": "F08C/u2",
+     "theme": "T11",
+     "source": "qwen",
+     "rule": "R15",
+     "grader_value": "4.83",
+     "own_value": "4.8327",
+     "relative_difference": "0.0006",
+     "own_value_meets_rule": "True",
+     "class": "a"
+    },
+    {
+     "comment": "F11D/u5",
+     "theme": "T11",
+     "source": "qwen",
+     "rule": "R15",
+     "grader_value": "4.3",
+     "own_value": "4.2982",
+     "relative_difference": "-0.0004",
+     "own_value_meets_rule": "True",
+     "class": "a"
+    },
+    {
+     "comment": "F03D/u1",
+     "theme": "T15",
+     "source": "codex",
+     "rule": "R18",
+     "grader_value": "0.0651",
+     "own_value": "0.0651",
+     "relative_difference": "-0.0004",
+     "own_value_meets_rule": "True",
+     "class": "a"
+    }
+   ]
+  }
+ }
+}

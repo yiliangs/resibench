@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use ResiBench, please cite it as below."
+type: dataset
+title: "ResiBench: a benchmark of whole-floor residential layout on three sources of rules"
+version: "1.0.0"
+authors:
+  - family-names: Shao
+    given-names: Yiliang
+    affiliation: "Skidmore, Owings & Merrill"
+  - family-names: Shang
+    given-names: Shulin
+  - family-names: Tu
+    given-names: Sidian
+    affiliation: "Office to Design"
+  - family-names: Cai
+    given-names: Wenzhuo
+    affiliation: "Skidmore, Owings & Merrill"
+repository-code: "https://github.com/yiliangs/resibench"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "Runs of three coding agents on a whole-floor residential layout benchmark, in every batch of the paper: one row per run with its verdicts under the freeze-18 grader, and per run the answer, the grade and the files the agent wrote; the grades of the built plan of each floor; the rules of rule sets v1 and v2. The data is released under CC BY 4.0; the code in code/ (the grader, the harness and the number scripts) under the MIT licence."

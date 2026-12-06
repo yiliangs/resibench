@@ -1,0 +1,10388 @@
+{
+ "built": {
+  "paired": [
+   {
+    "a": 50.0,
+    "b": 47.8,
+    "built": 45,
+    "built_only": 21,
+    "cell": "implicit-once",
+    "d": -2.2,
+    "hi": 12.2,
+    "lo": -16.7,
+    "model": 43,
+    "model_only": 19,
+    "n": 90,
+    "p": 0.874629,
+    "tier": "code",
+    "vendor": "claude"
+   },
+   {
+    "a": 78.9,
+    "b": 56.7,
+    "built": 71,
+    "built_only": 32,
+    "cell": "implicit-once",
+    "d": -22.2,
+    "hi": -8.9,
+    "lo": -35.6,
+    "model": 51,
+    "model_only": 12,
+    "n": 90,
+    "p": 0.003658,
+    "tier": "practice",
+    "vendor": "claude"
+   },
+   {
+    "a": 48.9,
+    "b": 34.4,
+    "built": 44,
+    "built_only": 27,
+    "cell": "implicit-once",
+    "d": -14.4,
+    "hi": 0.0,
+    "lo": -27.8,
+    "model": 31,
+    "model_only": 14,
+    "n": 90,
+    "p": 0.059584,
+    "tier": "preference",
+    "vendor": "claude"
+   },
+   {
+    "a": 24.4,
+    "b": 17.8,
+    "built": 22,
+    "built_only": 17,
+    "cell": "implicit-once",
+    "d": -6.7,
+    "hi": 4.4,
+    "lo": -16.7,
+    "model": 16,
+    "model_only": 11,
+    "n": 90,
+    "p": 0.344928,
+    "tier": "ALL",
+    "vendor": "claude"
+   },
+   {
+    "a": 52.0,
+    "b": 53.3,
+    "built": 78,
+    "built_only": 36,
+    "cell": "implicit-tools",
+    "d": 1.3,
+    "hi": 12.0,
+    "lo": -10.0,
+    "model": 80,
+    "model_only": 38,
+    "n": 150,
+    "p": 0.907561,
+    "tier": "code",
+    "vendor": "claude"
+   },
+   {
+    "a": 80.0,
+    "b": 54.7,
+    "built": 120,
+    "built_only": 53,
+    "cell": "implicit-tools",
+    "d": -25.3,
+    "hi": -15.3,
+    "lo": -35.3,
+    "model": 82,
+    "model_only": 15,
+    "n": 150,
+    "p": 4e-06,
+    "tier": "practice",
+    "vendor": "claude"
+   },
+   {
+    "a": 52.7,
+    "b": 29.3,
+    "built": 79,
+    "built_only": 50,
+    "cell": "implicit-tools",
+    "d": -23.3,
+    "hi": -13.3,
+    "lo": -32.7,
+    "model": 44,
+    "model_only": 15,
+    "n": 150,
+    "p": 1.6e-05,
+    "tier": "preference",
+    "vendor": "claude"
+   },
+   {
+    "a": 24.0,
+    "b": 11.3,
+    "built": 36,
+    "built_only": 31,
+    "cell": "implicit-tools",
+    "d": -12.7,
+    "hi": -4.7,
+    "lo": -21.3,
+    "model": 17,
+    "model_only": 12,
+    "n": 150,
+    "p": 0.005402,
+    "tier": "ALL",
+    "vendor": "claude"
+   },
+   {
+    "a": 50.0,
+    "b": 84.4,
+    "built": 45,
+    "built_only": 8,
+    "cell": "explicit-once",
+    "d": 34.4,
+    "hi": 47.8,
+    "lo": 21.1,
+    "model": 76,
+    "model_only": 39,
+    "n": 90,
+    "p": 6e-06,
+    "tier": "code",
+    "vendor": "claude"
+   },
+   {
+    "a": 78.9,
+    "b": 81.1,
+    "built": 71,
+    "built_only": 11,
+    "cell": "explicit-once",
+    "d": 2.2,
+    "hi": 12.2,
+    "lo": -7.8,
+    "model": 73,
+    "model_only": 13,
+    "n": 90,
+    "p": 0.83882,
+    "tier": "practice",
+    "vendor": "claude"
+   },
+   {
+    "a": 48.9,
+    "b": 93.3,
+    "built": 44,
+    "built_only": 2,
+    "cell": "explicit-once",
+    "d": 44.4,
+    "hi": 55.6,
+    "lo": 33.3,
+    "model": 84,
+    "model_only": 42,
+    "n": 90,
+    "p": 0.0,
+    "tier": "preference",
+    "vendor": "claude"
+   },
+   {
+    "a": 24.4,
+    "b": 75.6,
+    "built": 22,
+    "built_only": 3,
+    "cell": "explicit-once",
+    "d": 51.1,
+    "hi": 63.3,
+    "lo": 40.0,
+    "model": 68,
+    "model_only": 49,
+    "n": 90,
+    "p": 0.0,
+    "tier": "ALL",
+    "vendor": "claude"
+   },
+   {
+    "a": 46.7,
+    "b": 100.0,
+    "built": 14,
+    "built_only": 0,
+    "cell": "explicit-grader",
+    "d": 53.3,
+    "hi": 70.0,
+    "lo": 36.7,
+    "model": 30,
+    "model_only": 16,
+    "n": 30,
+    "p": 3.1e-05,
+    "tier": "code",
+    "vendor": "claude"
+   },
+   {
+    "a": 83.3,
+    "b": 100.0,
+    "built": 25,
+    "built_only": 0,
+    "cell": "explicit-grader",
+    "d": 16.7,
+    "hi": 30.0,
+    "lo": 3.3,
+    "model": 30,
+    "model_only": 5,
+    "n": 30,
+    "p": 0.0625,
+    "tier": "practice",
+    "vendor": "claude"
+   },
+   {
+    "a": 53.3,
+    "b": 100.0,
+    "built": 16,
+    "built_only": 0,
+    "cell": "explicit-grader",
+    "d": 46.7,
+    "hi": 63.3,
+    "lo": 30.0,
+    "model": 30,
+    "model_only": 14,
+    "n": 30,
+    "p": 0.000122,
+    "tier": "preference",
+    "vendor": "claude"
+   },
+   {
+    "a": 16.7,
+    "b": 100.0,
+    "built": 5,
+    "built_only": 0,
+    "cell": "explicit-grader",
+    "d": 83.3,
+    "hi": 96.7,
+    "lo": 70.0,
+    "model": 30,
+    "model_only": 25,
+    "n": 30,
+    "p": 0.0,
+    "tier": "ALL",
+    "vendor": "claude"
+   },
+   {
+    "a": 50.0,
+    "b": 67.8,
+    "built": 45,
+    "built_only": 13,
+    "cell": "implicit-once",
+    "d": 17.8,
+    "hi": 32.2,
+    "lo": 4.4,
+    "model": 61,
+    "model_only": 29,
+    "n": 90,
+    "p": 0.01952,
+    "tier": "code",
+    "vendor": "codex"
+   },
+   {
+    "a": 78.9,
+    "b": 21.1,
+    "built": 71,
+    "built_only": 53,
+    "cell": "implicit-once",
+    "d": -57.8,
+    "hi": -46.7,
+    "lo": -67.8,
+    "model": 19,
+    "model_only": 1,
+    "n": 90,
+    "p": 0.0,
+    "tier": "practice",
+    "vendor": "codex"
+   },
+   {
+    "a": 48.9,
+    "b": 14.4,
+    "built": 44,
+    "built_only": 39,
+    "cell": "implicit-once",
+    "d": -34.4,
+    "hi": -21.1,
+    "lo": -47.8,
+    "model": 13,
+    "model_only": 8,
+    "n": 90,
+    "p": 6e-06,
+    "tier": "preference",
+    "vendor": "codex"
+   },
+   {
+    "a": 24.4,
+    "b": 4.4,
+    "built": 22,
+    "built_only": 21,
+    "cell": "implicit-once",
+    "d": -20.0,
+    "hi": -10.0,
+    "lo": -30.0,
+    "model": 4,
+    "model_only": 3,
+    "n": 90,
+    "p": 0.000277,
+    "tier": "ALL",
+    "vendor": "codex"
+   },
+   {
+    "a": 52.0,
+    "b": 90.7,
+    "built": 78,
+    "built_only": 9,
+    "cell": "implicit-tools",
+    "d": 38.7,
+    "hi": 48.0,
+    "lo": 29.3,
+    "model": 136,
+    "model_only": 67,
+    "n": 150,
+    "p": 0.0,
+    "tier": "code",
+    "vendor": "codex"
+   },
+   {
+    "a": 80.0,
+    "b": 27.3,
+    "built": 120,
+    "built_only": 84,
+    "cell": "implicit-tools",
+    "d": -52.7,
+    "hi": -43.3,
+    "lo": -61.3,
+    "model": 41,
+    "model_only": 5,
+    "n": 150,
+    "p": 0.0,
+    "tier": "practice",
+    "vendor": "codex"
+   },
+   {
+    "a": 52.7,
+    "b": 33.3,
+    "built": 79,
+    "built_only": 51,
+    "cell": "implicit-tools",
+    "d": -19.3,
+    "hi": -8.7,
+    "lo": -30.0,
+    "model": 50,
+    "model_only": 22,
+    "n": 150,
+    "p": 0.000914,
+    "tier": "preference",
+    "vendor": "codex"
+   },
+   {
+    "a": 24.0,
+    "b": 12.0,
+    "built": 36,
+    "built_only": 31,
+    "cell": "implicit-tools",
+    "d": -12.0,
+    "hi": -3.3,
+    "lo": -20.7,
+    "model": 18,
+    "model_only": 13,
+    "n": 150,
+    "p": 0.00956,
+    "tier": "ALL",
+    "vendor": "codex"
+   },
+   {
+    "a": 50.0,
+    "b": 81.1,
+    "built": 45,
+    "built_only": 7,
+    "cell": "explicit-once",
+    "d": 31.1,
+    "hi": 43.3,
+    "lo": 18.9,
+    "model": 73,
+    "model_only": 35,
+    "n": 90,
+    "p": 1.5e-05,
+    "tier": "code",
+    "vendor": "codex"
+   },
+   {
+    "a": 78.9,
+    "b": 67.8,
+    "built": 71,
+    "built_only": 23,
+    "cell": "explicit-once",
+    "d": -11.1,
+    "hi": 1.1,
+    "lo": -24.4,
+    "model": 61,
+    "model_only": 13,
+    "n": 90,
+    "p": 0.132498,
+    "tier": "practice",
+    "vendor": "codex"
+   },
+   {
+    "a": 48.9,
+    "b": 94.4,
+    "built": 44,
+    "built_only": 2,
+    "cell": "explicit-once",
+    "d": 45.6,
+    "hi": 56.7,
+    "lo": 34.4,
+    "model": 85,
+    "model_only": 43,
+    "n": 90,
+    "p": 0.0,
+    "tier": "preference",
+    "vendor": "codex"
+   },
+   {
+    "a": 24.4,
+    "b": 57.8,
+    "built": 22,
+    "built_only": 8,
+    "cell": "explicit-once",
+    "d": 33.3,
+    "hi": 46.7,
+    "lo": 20.0,
+    "model": 52,
+    "model_only": 38,
+    "n": 90,
+    "p": 9e-06,
+    "tier": "ALL",
+    "vendor": "codex"
+   },
+   {
+    "a": 46.7,
+    "b": 100.0,
+    "built": 14,
+    "built_only": 0,
+    "cell": "explicit-grader",
+    "d": 53.3,
+    "hi": 70.0,
+    "lo": 36.7,
+    "model": 30,
+    "model_only": 16,
+    "n": 30,
+    "p": 3.1e-05,
+    "tier": "code",
+    "vendor": "codex"
+   },
+   {
+    "a": 83.3,
+    "b": 100.0,
+    "built": 25,
+    "built_only": 0,
+    "cell": "explicit-grader",
+    "d": 16.7,
+    "hi": 30.0,
+    "lo": 3.3,
+    "model": 30,
+    "model_only": 5,
+    "n": 30,
+    "p": 0.0625,
+    "tier": "practice",
+    "vendor": "codex"
+   },
+   {
+    "a": 53.3,
+    "b": 100.0,
+    "built": 16,
+    "built_only": 0,
+    "cell": "explicit-grader",
+    "d": 46.7,
+    "hi": 63.3,
+    "lo": 30.0,
+    "model": 30,
+    "model_only": 14,
+    "n": 30,
+    "p": 0.000122,
+    "tier": "preference",
+    "vendor": "codex"
+   },
+   {
+    "a": 16.7,
+    "b": 100.0,
+    "built": 5,
+    "built_only": 0,
+    "cell": "explicit-grader",
+    "d": 83.3,
+    "hi": 96.7,
+    "lo": 70.0,
+    "model": 30,
+    "model_only": 25,
+    "n": 30,
+    "p": 0.0,
+    "tier": "ALL",
+    "vendor": "codex"
+   },
+   {
+    "a": 50.0,
+    "b": 12.2,
+    "built": 45,
+    "built_only": 40,
+    "cell": "implicit-once",
+    "d": -37.8,
+    "hi": -24.4,
+    "lo": -50.0,
+    "model": 11,
+    "model_only": 6,
+    "n": 90,
+    "p": 0.0,
+    "tier": "code",
+    "vendor": "qwen"
+   },
+   {
+    "a": 78.9,
+    "b": 15.6,
+    "built": 71,
+    "built_only": 60,
+    "cell": "implicit-once",
+    "d": -63.3,
+    "hi": -52.2,
+    "lo": -74.4,
+    "model": 14,
+    "model_only": 3,
+    "n": 90,
+    "p": 0.0,
+    "tier": "practice",
+    "vendor": "qwen"
+   },
+   {
+    "a": 48.9,
+    "b": 13.3,
+    "built": 44,
+    "built_only": 37,
+    "cell": "implicit-once",
+    "d": -35.6,
+    "hi": -23.3,
+    "lo": -47.8,
+    "model": 12,
+    "model_only": 5,
+    "n": 90,
+    "p": 0.0,
+    "tier": "preference",
+    "vendor": "qwen"
+   },
+   {
+    "a": 24.4,
+    "b": 3.3,
+    "built": 22,
+    "built_only": 19,
+    "cell": "implicit-once",
+    "d": -21.1,
+    "hi": -13.3,
+    "lo": -30.0,
+    "model": 3,
+    "model_only": 0,
+    "n": 90,
+    "p": 4e-06,
+    "tier": "ALL",
+    "vendor": "qwen"
+   },
+   {
+    "a": 52.0,
+    "b": 20.0,
+    "built": 78,
+    "built_only": 59,
+    "cell": "implicit-tools",
+    "d": -32.0,
+    "hi": -22.0,
+    "lo": -41.3,
+    "model": 30,
+    "model_only": 11,
+    "n": 150,
+    "p": 0.0,
+    "tier": "code",
+    "vendor": "qwen"
+   },
+   {
+    "a": 80.0,
+    "b": 20.0,
+    "built": 120,
+    "built_only": 95,
+    "cell": "implicit-tools",
+    "d": -60.0,
+    "hi": -51.3,
+    "lo": -68.7,
+    "model": 30,
+    "model_only": 5,
+    "n": 150,
+    "p": 0.0,
+    "tier": "practice",
+    "vendor": "qwen"
+   },
+   {
+    "a": 52.7,
+    "b": 9.3,
+    "built": 79,
+    "built_only": 71,
+    "cell": "implicit-tools",
+    "d": -43.3,
+    "hi": -34.0,
+    "lo": -52.0,
+    "model": 14,
+    "model_only": 6,
+    "n": 150,
+    "p": 0.0,
+    "tier": "preference",
+    "vendor": "qwen"
+   },
+   {
+    "a": 24.0,
+    "b": 2.0,
+    "built": 36,
+    "built_only": 35,
+    "cell": "implicit-tools",
+    "d": -22.0,
+    "hi": -15.3,
+    "lo": -29.3,
+    "model": 3,
+    "model_only": 2,
+    "n": 150,
+    "p": 0.0,
+    "tier": "ALL",
+    "vendor": "qwen"
+   },
+   {
+    "a": 50.0,
+    "b": 20.0,
+    "built": 45,
+    "built_only": 36,
+    "cell": "explicit-once",
+    "d": -30.0,
+    "hi": -16.7,
+    "lo": -43.3,
+    "model": 18,
+    "model_only": 9,
+    "n": 90,
+    "p": 6.6e-05,
+    "tier": "code",
+    "vendor": "qwen"
+   },
+   {
+    "a": 78.9,
+    "b": 46.7,
+    "built": 71,
+    "built_only": 37,
+    "cell": "explicit-once",
+    "d": -32.2,
+    "hi": -18.9,
+    "lo": -45.6,
+    "model": 42,
+    "model_only": 8,
+    "n": 90,
+    "p": 1.5e-05,
+    "tier": "practice",
+    "vendor": "qwen"
+   },
+   {
+    "a": 48.9,
+    "b": 41.1,
+    "built": 44,
+    "built_only": 25,
+    "cell": "explicit-once",
+    "d": -7.8,
+    "hi": 6.7,
+    "lo": -22.2,
+    "model": 37,
+    "model_only": 18,
+    "n": 90,
+    "p": 0.360378,
+    "tier": "preference",
+    "vendor": "qwen"
+   },
+   {
+    "a": 24.4,
+    "b": 14.4,
+    "built": 22,
+    "built_only": 17,
+    "cell": "explicit-once",
+    "d": -10.0,
+    "hi": 1.1,
+    "lo": -21.1,
+    "model": 13,
+    "model_only": 8,
+    "n": 90,
+    "p": 0.107752,
+    "tier": "ALL",
+    "vendor": "qwen"
+   },
+   {
+    "a": 50.0,
+    "b": 83.3,
+    "built": 45,
+    "built_only": 9,
+    "cell": "explicit-grader",
+    "d": 33.3,
+    "hi": 46.7,
+    "lo": 20.0,
+    "model": 75,
+    "model_only": 39,
+    "n": 90,
+    "p": 1.5e-05,
+    "tier": "code",
+    "vendor": "qwen"
+   },
+   {
+    "a": 78.9,
+    "b": 84.4,
+    "built": 71,
+    "built_only": 9,
+    "cell": "explicit-grader",
+    "d": 5.6,
+    "hi": 15.6,
+    "lo": -5.6,
+    "model": 76,
+    "model_only": 14,
+    "n": 90,
+    "p": 0.404873,
+    "tier": "practice",
+    "vendor": "qwen"
+   },
+   {
+    "a": 48.9,
+    "b": 80.0,
+    "built": 44,
+    "built_only": 10,
+    "cell": "explicit-grader",
+    "d": 31.1,
+    "hi": 44.4,
+    "lo": 16.7,
+    "model": 72,
+    "model_only": 38,
+    "n": 90,
+    "p": 6.2e-05,
+    "tier": "preference",
+    "vendor": "qwen"
+   },
+   {
+    "a": 24.4,
+    "b": 77.8,
+    "built": 22,
+    "built_only": 7,
+    "cell": "explicit-grader",
+    "d": 53.3,
+    "hi": 66.7,
+    "lo": 40.0,
+    "model": 70,
+    "model_only": 55,
+    "n": 90,
+    "p": 0.0,
+    "tier": "ALL",
+    "vendor": "qwen"
+   }
+  ],
+  "sets": [
+   {
+    "ALL": {
+     "hi": 30.7,
+     "k": 36,
+     "lo": 17.3,
+     "n": 150,
+     "pct": 24.0,
+     "whi": 31.4,
+     "wlo": 17.9
+    },
+    "cell": "-",
+    "code": {
+     "hi": 60.0,
+     "k": 78,
+     "lo": 44.0,
+     "n": 150,
+     "pct": 52.0,
+     "whi": 59.8,
+     "wlo": 44.1
+    },
+    "floors": 150,
+    "graded": 150,
+    "practice": {
+     "hi": 86.0,
+     "k": 120,
+     "lo": 73.3,
+     "n": 150,
+     "pct": 80.0,
+     "whi": 85.6,
+     "wlo": 72.9
+    },
+    "preference": {
+     "hi": 60.7,
+     "k": 79,
+     "lo": 44.7,
+     "n": 150,
+     "pct": 52.7,
+     "whi": 60.5,
+     "wlo": 44.7
+    },
+    "vendor": "all ledger floors"
+   },
+   {
+    "ALL": {
+     "hi": 33.3,
+     "k": 22,
+     "lo": 15.6,
+     "n": 90,
+     "pct": 24.4,
+     "whi": 34.2,
+     "wlo": 16.7
+    },
+    "cell": "implicit-once",
+    "code": {
+     "hi": 60.0,
+     "k": 45,
+     "lo": 40.0,
+     "n": 90,
+     "pct": 50.0,
+     "whi": 60.1,
+     "wlo": 39.9
+    },
+    "floors": 90,
+    "graded": 90,
+    "practice": {
+     "hi": 86.7,
+     "k": 71,
+     "lo": 70.0,
+     "n": 90,
+     "pct": 78.9,
+     "whi": 86.0,
+     "wlo": 69.4
+    },
+    "preference": {
+     "hi": 58.9,
+     "k": 44,
+     "lo": 38.9,
+     "n": 90,
+     "pct": 48.9,
+     "whi": 59.0,
+     "wlo": 38.8
+    },
+    "vendor": "claude"
+   },
+   {
+    "ALL": {
+     "hi": 30.7,
+     "k": 36,
+     "lo": 17.3,
+     "n": 150,
+     "pct": 24.0,
+     "whi": 31.4,
+     "wlo": 17.9
+    },
+    "cell": "implicit-tools",
+    "code": {
+     "hi": 60.0,
+     "k": 78,
+     "lo": 44.0,
+     "n": 150,
+     "pct": 52.0,
+     "whi": 59.8,
+     "wlo": 44.1
+    },
+    "floors": 150,
+    "graded": 150,
+    "practice": {
+     "hi": 86.0,
+     "k": 120,
+     "lo": 73.3,
+     "n": 150,
+     "pct": 80.0,
+     "whi": 85.6,
+     "wlo": 72.9
+    },
+    "preference": {
+     "hi": 60.7,
+     "k": 79,
+     "lo": 44.7,
+     "n": 150,
+     "pct": 52.7,
+     "whi": 60.5,
+     "wlo": 44.7
+    },
+    "vendor": "claude"
+   },
+   {
+    "ALL": {
+     "hi": 33.3,
+     "k": 22,
+     "lo": 15.6,
+     "n": 90,
+     "pct": 24.4,
+     "whi": 34.2,
+     "wlo": 16.7
+    },
+    "cell": "explicit-once",
+    "code": {
+     "hi": 60.0,
+     "k": 45,
+     "lo": 40.0,
+     "n": 90,
+     "pct": 50.0,
+     "whi": 60.1,
+     "wlo": 39.9
+    },
+    "floors": 90,
+    "graded": 90,
+    "practice": {
+     "hi": 86.7,
+     "k": 71,
+     "lo": 70.0,
+     "n": 90,
+     "pct": 78.9,
+     "whi": 86.0,
+     "wlo": 69.4
+    },
+    "preference": {
+     "hi": 58.9,
+     "k": 44,
+     "lo": 38.9,
+     "n": 90,
+     "pct": 48.9,
+     "whi": 59.0,
+     "wlo": 38.8
+    },
+    "vendor": "claude"
+   },
+   {
+    "ALL": {
+     "hi": 30.0,
+     "k": 5,
+     "lo": 3.3,
+     "n": 30,
+     "pct": 16.7,
+     "whi": 33.6,
+     "wlo": 7.3
+    },
+    "cell": "explicit-grader",
+    "code": {
+     "hi": 63.3,
+     "k": 14,
+     "lo": 30.0,
+     "n": 30,
+     "pct": 46.7,
+     "whi": 63.9,
+     "wlo": 30.2
+    },
+    "floors": 30,
+    "graded": 30,
+    "practice": {
+     "hi": 96.7,
+     "k": 25,
+     "lo": 70.0,
+     "n": 30,
+     "pct": 83.3,
+     "whi": 92.7,
+     "wlo": 66.4
+    },
+    "preference": {
+     "hi": 70.0,
+     "k": 16,
+     "lo": 36.7,
+     "n": 30,
+     "pct": 53.3,
+     "whi": 69.8,
+     "wlo": 36.1
+    },
+    "vendor": "claude"
+   },
+   {
+    "ALL": {
+     "hi": 33.3,
+     "k": 22,
+     "lo": 15.6,
+     "n": 90,
+     "pct": 24.4,
+     "whi": 34.2,
+     "wlo": 16.7
+    },
+    "cell": "implicit-once",
+    "code": {
+     "hi": 60.0,
+     "k": 45,
+     "lo": 40.0,
+     "n": 90,
+     "pct": 50.0,
+     "whi": 60.1,
+     "wlo": 39.9
+    },
+    "floors": 90,
+    "graded": 90,
+    "practice": {
+     "hi": 86.7,
+     "k": 71,
+     "lo": 70.0,
+     "n": 90,
+     "pct": 78.9,
+     "whi": 86.0,
+     "wlo": 69.4
+    },
+    "preference": {
+     "hi": 58.9,
+     "k": 44,
+     "lo": 38.9,
+     "n": 90,
+     "pct": 48.9,
+     "whi": 59.0,
+     "wlo": 38.8
+    },
+    "vendor": "codex"
+   },
+   {
+    "ALL": {
+     "hi": 30.7,
+     "k": 36,
+     "lo": 17.3,
+     "n": 150,
+     "pct": 24.0,
+     "whi": 31.4,
+     "wlo": 17.9
+    },
+    "cell": "implicit-tools",
+    "code": {
+     "hi": 60.0,
+     "k": 78,
+     "lo": 44.0,
+     "n": 150,
+     "pct": 52.0,
+     "whi": 59.8,
+     "wlo": 44.1
+    },
+    "floors": 150,
+    "graded": 150,
+    "practice": {
+     "hi": 86.0,
+     "k": 120,
+     "lo": 73.3,
+     "n": 150,
+     "pct": 80.0,
+     "whi": 85.6,
+     "wlo": 72.9
+    },
+    "preference": {
+     "hi": 60.7,
+     "k": 79,
+     "lo": 44.7,
+     "n": 150,
+     "pct": 52.7,
+     "whi": 60.5,
+     "wlo": 44.7
+    },
+    "vendor": "codex"
+   },
+   {
+    "ALL": {
+     "hi": 33.3,
+     "k": 22,
+     "lo": 15.6,
+     "n": 90,
+     "pct": 24.4,
+     "whi": 34.2,
+     "wlo": 16.7
+    },
+    "cell": "explicit-once",
+    "code": {
+     "hi": 60.0,
+     "k": 45,
+     "lo": 40.0,
+     "n": 90,
+     "pct": 50.0,
+     "whi": 60.1,
+     "wlo": 39.9
+    },
+    "floors": 90,
+    "graded": 90,
+    "practice": {
+     "hi": 86.7,
+     "k": 71,
+     "lo": 70.0,
+     "n": 90,
+     "pct": 78.9,
+     "whi": 86.0,
+     "wlo": 69.4
+    },
+    "preference": {
+     "hi": 58.9,
+     "k": 44,
+     "lo": 38.9,
+     "n": 90,
+     "pct": 48.9,
+     "whi": 59.0,
+     "wlo": 38.8
+    },
+    "vendor": "codex"
+   },
+   {
+    "ALL": {
+     "hi": 30.0,
+     "k": 5,
+     "lo": 3.3,
+     "n": 30,
+     "pct": 16.7,
+     "whi": 33.6,
+     "wlo": 7.3
+    },
+    "cell": "explicit-grader",
+    "code": {
+     "hi": 63.3,
+     "k": 14,
+     "lo": 30.0,
+     "n": 30,
+     "pct": 46.7,
+     "whi": 63.9,
+     "wlo": 30.2
+    },
+    "floors": 30,
+    "graded": 30,
+    "practice": {
+     "hi": 96.7,
+     "k": 25,
+     "lo": 70.0,
+     "n": 30,
+     "pct": 83.3,
+     "whi": 92.7,
+     "wlo": 66.4
+    },
+    "preference": {
+     "hi": 70.0,
+     "k": 16,
+     "lo": 36.7,
+     "n": 30,
+     "pct": 53.3,
+     "whi": 69.8,
+     "wlo": 36.1
+    },
+    "vendor": "codex"
+   },
+   {
+    "ALL": {
+     "hi": 33.3,
+     "k": 22,
+     "lo": 15.6,
+     "n": 90,
+     "pct": 24.4,
+     "whi": 34.2,
+     "wlo": 16.7
+    },
+    "cell": "implicit-once",
+    "code": {
+     "hi": 60.0,
+     "k": 45,
+     "lo": 40.0,
+     "n": 90,
+     "pct": 50.0,
+     "whi": 60.1,
+     "wlo": 39.9
+    },
+    "floors": 90,
+    "graded": 90,
+    "practice": {
+     "hi": 86.7,
+     "k": 71,
+     "lo": 70.0,
+     "n": 90,
+     "pct": 78.9,
+     "whi": 86.0,
+     "wlo": 69.4
+    },
+    "preference": {
+     "hi": 58.9,
+     "k": 44,
+     "lo": 38.9,
+     "n": 90,
+     "pct": 48.9,
+     "whi": 59.0,
+     "wlo": 38.8
+    },
+    "vendor": "qwen"
+   },
+   {
+    "ALL": {
+     "hi": 30.7,
+     "k": 36,
+     "lo": 17.3,
+     "n": 150,
+     "pct": 24.0,
+     "whi": 31.4,
+     "wlo": 17.9
+    },
+    "cell": "implicit-tools",
+    "code": {
+     "hi": 60.0,
+     "k": 78,
+     "lo": 44.0,
+     "n": 150,
+     "pct": 52.0,
+     "whi": 59.8,
+     "wlo": 44.1
+    },
+    "floors": 150,
+    "graded": 150,
+    "practice": {
+     "hi": 86.0,
+     "k": 120,
+     "lo": 73.3,
+     "n": 150,
+     "pct": 80.0,
+     "whi": 85.6,
+     "wlo": 72.9
+    },
+    "preference": {
+     "hi": 60.7,
+     "k": 79,
+     "lo": 44.7,
+     "n": 150,
+     "pct": 52.7,
+     "whi": 60.5,
+     "wlo": 44.7
+    },
+    "vendor": "qwen"
+   },
+   {
+    "ALL": {
+     "hi": 33.3,
+     "k": 22,
+     "lo": 15.6,
+     "n": 90,
+     "pct": 24.4,
+     "whi": 34.2,
+     "wlo": 16.7
+    },
+    "cell": "explicit-once",
+    "code": {
+     "hi": 60.0,
+     "k": 45,
+     "lo": 40.0,
+     "n": 90,
+     "pct": 50.0,
+     "whi": 60.1,
+     "wlo": 39.9
+    },
+    "floors": 90,
+    "graded": 90,
+    "practice": {
+     "hi": 86.7,
+     "k": 71,
+     "lo": 70.0,
+     "n": 90,
+     "pct": 78.9,
+     "whi": 86.0,
+     "wlo": 69.4
+    },
+    "preference": {
+     "hi": 58.9,
+     "k": 44,
+     "lo": 38.9,
+     "n": 90,
+     "pct": 48.9,
+     "whi": 59.0,
+     "wlo": 38.8
+    },
+    "vendor": "qwen"
+   },
+   {
+    "ALL": {
+     "hi": 33.3,
+     "k": 22,
+     "lo": 15.6,
+     "n": 90,
+     "pct": 24.4,
+     "whi": 34.2,
+     "wlo": 16.7
+    },
+    "cell": "explicit-grader",
+    "code": {
+     "hi": 60.0,
+     "k": 45,
+     "lo": 40.0,
+     "n": 90,
+     "pct": 50.0,
+     "whi": 60.1,
+     "wlo": 39.9
+    },
+    "floors": 90,
+    "graded": 90,
+    "practice": {
+     "hi": 86.7,
+     "k": 71,
+     "lo": 70.0,
+     "n": 90,
+     "pct": 78.9,
+     "whi": 86.0,
+     "wlo": 69.4
+    },
+    "preference": {
+     "hi": 58.9,
+     "k": 44,
+     "lo": 38.9,
+     "n": 90,
+     "pct": 48.9,
+     "whi": 59.0,
+     "wlo": 38.8
+    },
+    "vendor": "qwen"
+   }
+  ]
+ },
+ "class_by_intervention": [
+  {
+   "a": 19.4,
+   "b": 0.0,
+   "cls": "tacit",
+   "d": -19.4,
+   "floors": 90,
+   "hi": -13.3,
+   "intervention": "statement",
+   "lo": -25.6,
+   "rules": 2,
+   "vendor": "claude"
+  },
+  {
+   "a": 27.8,
+   "b": 1.1,
+   "cls": "tacit",
+   "d": -26.7,
+   "floors": 90,
+   "hi": -20.0,
+   "intervention": "statement",
+   "lo": -33.8,
+   "rules": 2,
+   "vendor": "codex"
+  },
+  {
+   "a": 36.8,
+   "b": 17.2,
+   "cls": "tacit",
+   "d": -19.6,
+   "floors": 90,
+   "hi": -14.5,
+   "intervention": "statement",
+   "lo": -25.0,
+   "rules": 6,
+   "vendor": "qwen"
+  },
+  {
+   "a": 31.0,
+   "b": 10.0,
+   "cls": "tacit",
+   "d": -21.0,
+   "floors": 90,
+   "hi": -17.3,
+   "intervention": "statement",
+   "lo": -24.5,
+   "rules": 10,
+   "vendor": "pooled"
+  },
+  {
+   "a": 19.4,
+   "b": 16.7,
+   "cls": "tacit",
+   "d": -2.8,
+   "floors": 90,
+   "hi": 4.3,
+   "intervention": "own tools",
+   "lo": -9.6,
+   "rules": 2,
+   "vendor": "claude"
+  },
+  {
+   "a": 27.8,
+   "b": 18.9,
+   "cls": "tacit",
+   "d": -8.9,
+   "floors": 90,
+   "hi": -3.3,
+   "intervention": "own tools",
+   "lo": -15.6,
+   "rules": 2,
+   "vendor": "codex"
+  },
+  {
+   "a": 36.8,
+   "b": 36.6,
+   "cls": "tacit",
+   "d": -0.2,
+   "floors": 90,
+   "hi": 4.8,
+   "intervention": "own tools",
+   "lo": -5.4,
+   "rules": 6,
+   "vendor": "qwen"
+  },
+  {
+   "a": 31.0,
+   "b": 28.7,
+   "cls": "tacit",
+   "d": -2.3,
+   "floors": 90,
+   "hi": 1.0,
+   "intervention": "own tools",
+   "lo": -5.8,
+   "rules": 10,
+   "vendor": "pooled"
+  },
+  {
+   "a": 0.0,
+   "b": 0.0,
+   "cls": "tacit",
+   "d": 0.0,
+   "floors": 30,
+   "hi": 0.0,
+   "intervention": "checker",
+   "lo": 0.0,
+   "rules": 2,
+   "vendor": "claude"
+  },
+  {
+   "a": 1.7,
+   "b": 0.0,
+   "cls": "tacit",
+   "d": -1.7,
+   "floors": 30,
+   "hi": 0.0,
+   "intervention": "checker",
+   "lo": -5.0,
+   "rules": 2,
+   "vendor": "codex"
+  },
+  {
+   "a": 17.2,
+   "b": 5.3,
+   "cls": "tacit",
+   "d": -11.9,
+   "floors": 90,
+   "hi": -8.5,
+   "intervention": "checker",
+   "lo": -15.5,
+   "rules": 6,
+   "vendor": "qwen"
+  },
+  {
+   "a": 13.9,
+   "b": 4.3,
+   "cls": "tacit",
+   "d": -9.6,
+   "floors": 90,
+   "hi": -6.8,
+   "intervention": "checker",
+   "lo": -12.7,
+   "rules": 10,
+   "vendor": "pooled"
+  },
+  {
+   "a": 0.0,
+   "b": 0.0,
+   "cls": "skill",
+   "d": 0.0,
+   "floors": 90,
+   "hi": 0.0,
+   "intervention": "statement",
+   "lo": 0.0,
+   "rules": 2,
+   "vendor": "claude"
+  },
+  {
+   "a": 0.0,
+   "b": 0.0,
+   "cls": "skill",
+   "d": 0.0,
+   "floors": 90,
+   "hi": 0.0,
+   "intervention": "statement",
+   "lo": 0.0,
+   "rules": 2,
+   "vendor": "codex"
+  },
+  {
+   "a": 15.4,
+   "b": 9.2,
+   "cls": "skill",
+   "d": -6.2,
+   "floors": 90,
+   "hi": -2.4,
+   "intervention": "statement",
+   "lo": -10.1,
+   "rules": 11,
+   "vendor": "qwen"
+  },
+  {
+   "a": 10.9,
+   "b": 6.5,
+   "cls": "skill",
+   "d": -4.3,
+   "floors": 90,
+   "hi": -1.7,
+   "intervention": "statement",
+   "lo": -7.1,
+   "rules": 15,
+   "vendor": "pooled"
+  },
+  {
+   "a": 0.0,
+   "b": 0.0,
+   "cls": "skill",
+   "d": 0.0,
+   "floors": 90,
+   "hi": 0.0,
+   "intervention": "own tools",
+   "lo": 0.0,
+   "rules": 2,
+   "vendor": "claude"
+  },
+  {
+   "a": 0.0,
+   "b": 0.0,
+   "cls": "skill",
+   "d": 0.0,
+   "floors": 90,
+   "hi": 0.0,
+   "intervention": "own tools",
+   "lo": 0.0,
+   "rules": 2,
+   "vendor": "codex"
+  },
+  {
+   "a": 15.4,
+   "b": 10.0,
+   "cls": "skill",
+   "d": -5.4,
+   "floors": 90,
+   "hi": -1.1,
+   "intervention": "own tools",
+   "lo": -9.6,
+   "rules": 11,
+   "vendor": "qwen"
+  },
+  {
+   "a": 10.9,
+   "b": 7.2,
+   "cls": "skill",
+   "d": -3.7,
+   "floors": 90,
+   "hi": -0.7,
+   "intervention": "own tools",
+   "lo": -6.6,
+   "rules": 15,
+   "vendor": "pooled"
+  },
+  {
+   "a": 0.0,
+   "b": 0.0,
+   "cls": "skill",
+   "d": 0.0,
+   "floors": 30,
+   "hi": 0.0,
+   "intervention": "checker",
+   "lo": 0.0,
+   "rules": 2,
+   "vendor": "claude"
+  },
+  {
+   "a": 0.0,
+   "b": 0.0,
+   "cls": "skill",
+   "d": 0.0,
+   "floors": 30,
+   "hi": 0.0,
+   "intervention": "checker",
+   "lo": 0.0,
+   "rules": 2,
+   "vendor": "codex"
+  },
+  {
+   "a": 9.2,
+   "b": 3.0,
+   "cls": "skill",
+   "d": -6.2,
+   "floors": 90,
+   "hi": -3.8,
+   "intervention": "checker",
+   "lo": -8.7,
+   "rules": 11,
+   "vendor": "qwen"
+  },
+  {
+   "a": 8.1,
+   "b": 2.6,
+   "cls": "skill",
+   "d": -5.4,
+   "floors": 90,
+   "hi": -3.3,
+   "intervention": "checker",
+   "lo": -7.6,
+   "rules": 15,
+   "vendor": "pooled"
+  },
+  {
+   "a": 14.4,
+   "b": 8.6,
+   "cls": "residue",
+   "d": -5.8,
+   "floors": 90,
+   "hi": -0.5,
+   "intervention": "statement",
+   "lo": -11.3,
+   "rules": 2,
+   "vendor": "claude"
+  },
+  {
+   "a": 11.1,
+   "b": 12.9,
+   "cls": "residue",
+   "d": 1.8,
+   "floors": 90,
+   "hi": 7.4,
+   "intervention": "statement",
+   "lo": -4.1,
+   "rules": 2,
+   "vendor": "codex"
+  },
+  {
+   "a": 37.1,
+   "b": 27.0,
+   "cls": "residue",
+   "d": -10.1,
+   "floors": 90,
+   "hi": 0.7,
+   "intervention": "statement",
+   "lo": -21.6,
+   "rules": 1,
+   "vendor": "qwen"
+  },
+  {
+   "a": 17.6,
+   "b": 14.1,
+   "cls": "residue",
+   "d": -3.5,
+   "floors": 90,
+   "hi": -0.1,
+   "intervention": "statement",
+   "lo": -7.4,
+   "rules": 5,
+   "vendor": "pooled"
+  },
+  {
+   "a": 14.4,
+   "b": 13.8,
+   "cls": "residue",
+   "d": -0.7,
+   "floors": 90,
+   "hi": 5.1,
+   "intervention": "own tools",
+   "lo": -6.2,
+   "rules": 2,
+   "vendor": "claude"
+  },
+  {
+   "a": 11.1,
+   "b": 7.2,
+   "cls": "residue",
+   "d": -3.9,
+   "floors": 90,
+   "hi": 1.7,
+   "intervention": "own tools",
+   "lo": -10.0,
+   "rules": 2,
+   "vendor": "codex"
+  },
+  {
+   "a": 37.1,
+   "b": 25.9,
+   "cls": "residue",
+   "d": -11.2,
+   "floors": 90,
+   "hi": 1.8,
+   "intervention": "own tools",
+   "lo": -24.9,
+   "rules": 1,
+   "vendor": "qwen"
+  },
+  {
+   "a": 17.6,
+   "b": 13.4,
+   "cls": "residue",
+   "d": -4.2,
+   "floors": 90,
+   "hi": -0.4,
+   "intervention": "own tools",
+   "lo": -7.9,
+   "rules": 5,
+   "vendor": "pooled"
+  },
+  {
+   "a": 12.1,
+   "b": 0.0,
+   "cls": "residue",
+   "d": -12.1,
+   "floors": 30,
+   "hi": -5.0,
+   "intervention": "checker",
+   "lo": -20.0,
+   "rules": 2,
+   "vendor": "claude"
+  },
+  {
+   "a": 13.3,
+   "b": 0.0,
+   "cls": "residue",
+   "d": -13.3,
+   "floors": 30,
+   "hi": -5.0,
+   "intervention": "checker",
+   "lo": -23.3,
+   "rules": 2,
+   "vendor": "codex"
+  },
+  {
+   "a": 27.0,
+   "b": 7.8,
+   "cls": "residue",
+   "d": -19.2,
+   "floors": 90,
+   "hi": -10.2,
+   "intervention": "checker",
+   "lo": -28.9,
+   "rules": 1,
+   "vendor": "qwen"
+  },
+  {
+   "a": 18.8,
+   "b": 3.3,
+   "cls": "residue",
+   "d": -15.5,
+   "floors": 90,
+   "hi": -10.9,
+   "intervention": "checker",
+   "lo": -20.8,
+   "rules": 5,
+   "vendor": "pooled"
+  },
+  {
+   "a": 5.6,
+   "b": 0.6,
+   "cls": "other",
+   "d": -5.0,
+   "floors": 90,
+   "hi": -1.6,
+   "intervention": "statement",
+   "lo": -8.9,
+   "rules": 2,
+   "vendor": "claude"
+  },
+  {
+   "a": 1.4,
+   "b": 0.0,
+   "cls": "other",
+   "d": -1.4,
+   "floors": 90,
+   "hi": 0.0,
+   "intervention": "statement",
+   "lo": -3.6,
+   "rules": 2,
+   "vendor": "codex"
+  },
+  {
+   "a": 33.0,
+   "b": 24.5,
+   "cls": "other",
+   "d": -8.5,
+   "floors": 90,
+   "hi": -2.2,
+   "intervention": "statement",
+   "lo": -14.5,
+   "rules": 4,
+   "vendor": "qwen"
+  },
+  {
+   "a": 18.2,
+   "b": 12.5,
+   "cls": "other",
+   "d": -5.7,
+   "floors": 90,
+   "hi": -2.5,
+   "intervention": "statement",
+   "lo": -8.9,
+   "rules": 8,
+   "vendor": "pooled"
+  },
+  {
+   "a": 5.6,
+   "b": 8.0,
+   "cls": "other",
+   "d": 2.5,
+   "floors": 90,
+   "hi": 6.8,
+   "intervention": "own tools",
+   "lo": -1.6,
+   "rules": 2,
+   "vendor": "claude"
+  },
+  {
+   "a": 1.4,
+   "b": 1.9,
+   "cls": "other",
+   "d": 0.5,
+   "floors": 90,
+   "hi": 3.3,
+   "intervention": "own tools",
+   "lo": -2.2,
+   "rules": 2,
+   "vendor": "codex"
+  },
+  {
+   "a": 33.0,
+   "b": 13.0,
+   "cls": "other",
+   "d": -20.0,
+   "floors": 90,
+   "hi": -14.5,
+   "intervention": "own tools",
+   "lo": -25.6,
+   "rules": 4,
+   "vendor": "qwen"
+  },
+  {
+   "a": 18.2,
+   "b": 9.1,
+   "cls": "other",
+   "d": -9.1,
+   "floors": 90,
+   "hi": -6.1,
+   "intervention": "own tools",
+   "lo": -12.2,
+   "rules": 8,
+   "vendor": "pooled"
+  },
+  {
+   "a": 1.7,
+   "b": 0.0,
+   "cls": "other",
+   "d": -1.7,
+   "floors": 30,
+   "hi": 0.0,
+   "intervention": "checker",
+   "lo": -5.6,
+   "rules": 2,
+   "vendor": "claude"
+  },
+  {
+   "a": 0.0,
+   "b": 0.0,
+   "cls": "other",
+   "d": 0.0,
+   "floors": 30,
+   "hi": 0.0,
+   "intervention": "checker",
+   "lo": 0.0,
+   "rules": 2,
+   "vendor": "codex"
+  },
+  {
+   "a": 24.5,
+   "b": 3.1,
+   "cls": "other",
+   "d": -21.4,
+   "floors": 90,
+   "hi": -16.9,
+   "intervention": "checker",
+   "lo": -26.0,
+   "rules": 4,
+   "vendor": "qwen"
+  },
+  {
+   "a": 18.5,
+   "b": 2.4,
+   "cls": "other",
+   "d": -16.1,
+   "floors": 90,
+   "hi": -12.6,
+   "intervention": "checker",
+   "lo": -19.9,
+   "rules": 8,
+   "vendor": "pooled"
+  }
+ ],
+ "classes": {
+  "classed_for_all": [
+   "programme",
+   "geometry admission",
+   "wall thickness",
+   "tiling",
+   "demising",
+   "unit access",
+   "entrance door width",
+   "corridor width",
+   "escape length",
+   "exit count",
+   "room minimum",
+   "window wall",
+   "room proportion",
+   "kitchen area",
+   "bath area",
+   "angle regularity",
+   "corridor share",
+   "bath width",
+   "kitchen shape",
+   "glazing area",
+   "daylight reach",
+   "hallway end",
+   "storeroom ratio",
+   "circulation",
+   "bedroom entry",
+   "kitchen size",
+   "kitchen proportion",
+   "living split",
+   "bathroom count",
+   "bathroom facing"
+  ],
+  "lovo": {
+   "claude|angle regularity": "residue",
+   "claude|bath area": "skill",
+   "claude|bath width": null,
+   "claude|bathroom count": null,
+   "claude|bathroom facing": "tacit",
+   "claude|bedroom entry": null,
+   "claude|circulation": null,
+   "claude|corridor share": "tacit",
+   "claude|corridor width": null,
+   "claude|daylight reach": null,
+   "claude|demising": null,
+   "claude|entrance door width": null,
+   "claude|escape length": null,
+   "claude|exit count": null,
+   "claude|geometry admission": "skill",
+   "claude|glazing area": null,
+   "claude|hallway end": "residue",
+   "claude|kitchen area": null,
+   "claude|kitchen proportion": null,
+   "claude|kitchen shape": null,
+   "claude|kitchen size": "other",
+   "claude|living split": null,
+   "claude|programme": null,
+   "claude|room door width": null,
+   "claude|room minimum": null,
+   "claude|room proportion": null,
+   "claude|storeroom ratio": null,
+   "claude|tiling": null,
+   "claude|unit access": null,
+   "claude|wall thickness": "other",
+   "claude|window wall": null,
+   "codex|angle regularity": "residue",
+   "codex|bath area": "skill",
+   "codex|bath width": null,
+   "codex|bathroom count": null,
+   "codex|bathroom facing": "tacit",
+   "codex|bedroom entry": null,
+   "codex|circulation": null,
+   "codex|corridor share": "tacit",
+   "codex|corridor width": null,
+   "codex|daylight reach": null,
+   "codex|demising": "residue",
+   "codex|entrance door width": null,
+   "codex|escape length": null,
+   "codex|exit count": null,
+   "codex|geometry admission": "skill",
+   "codex|glazing area": null,
+   "codex|hallway end": null,
+   "codex|kitchen area": null,
+   "codex|kitchen proportion": null,
+   "codex|kitchen shape": null,
+   "codex|kitchen size": null,
+   "codex|living split": null,
+   "codex|programme": null,
+   "codex|room door width": null,
+   "codex|room minimum": null,
+   "codex|room proportion": null,
+   "codex|storeroom ratio": "other",
+   "codex|tiling": null,
+   "codex|unit access": null,
+   "codex|wall thickness": "other",
+   "codex|window wall": null,
+   "qwen|angle regularity": "residue",
+   "qwen|bath area": "skill",
+   "qwen|bath width": "skill",
+   "qwen|bathroom count": "tacit",
+   "qwen|bathroom facing": "tacit",
+   "qwen|bedroom entry": null,
+   "qwen|circulation": "tacit",
+   "qwen|corridor share": "tacit",
+   "qwen|corridor width": "other",
+   "qwen|daylight reach": "skill",
+   "qwen|demising": null,
+   "qwen|entrance door width": null,
+   "qwen|escape length": "skill",
+   "qwen|exit count": "skill",
+   "qwen|geometry admission": "skill",
+   "qwen|glazing area": "skill",
+   "qwen|hallway end": null,
+   "qwen|kitchen area": "skill",
+   "qwen|kitchen proportion": "tacit",
+   "qwen|kitchen shape": "tacit",
+   "qwen|kitchen size": null,
+   "qwen|living split": "other",
+   "qwen|programme": "other",
+   "qwen|room door width": null,
+   "qwen|room minimum": null,
+   "qwen|room proportion": null,
+   "qwen|storeroom ratio": null,
+   "qwen|tiling": "skill",
+   "qwen|unit access": "skill",
+   "qwen|wall thickness": "other",
+   "qwen|window wall": "skill"
+  },
+  "per_vendor": {
+   "angle regularity": {
+    "claude": "residue",
+    "codex": "residue",
+    "qwen": "residue"
+   },
+   "bath area": {
+    "claude": "skill",
+    "codex": "skill",
+    "qwen": "skill"
+   },
+   "bath width": {
+    "claude": "skill",
+    "codex": "skill",
+    "qwen": "residue"
+   },
+   "bathroom count": {
+    "claude": "tacit",
+    "codex": "tacit",
+    "qwen": "residue"
+   },
+   "bathroom facing": {
+    "claude": "tacit",
+    "codex": "tacit",
+    "qwen": "tacit"
+   },
+   "bedroom entry": {
+    "claude": "skill",
+    "codex": "other",
+    "qwen": "residue"
+   },
+   "circulation": {
+    "claude": "tacit",
+    "codex": "tacit",
+    "qwen": "residue"
+   },
+   "corridor share": {
+    "claude": "tacit",
+    "codex": "tacit",
+    "qwen": "tacit"
+   },
+   "corridor width": {
+    "claude": "other",
+    "codex": "other",
+    "qwen": "residue"
+   },
+   "daylight reach": {
+    "claude": "skill",
+    "codex": "skill",
+    "qwen": "tacit"
+   },
+   "demising": {
+    "claude": "residue",
+    "codex": "other",
+    "qwen": "residue"
+   },
+   "entrance door width": {
+    "claude": "tacit",
+    "codex": "skill",
+    "qwen": "residue"
+   },
+   "escape length": {
+    "claude": "skill",
+    "codex": "skill",
+    "qwen": "residue"
+   },
+   "exit count": {
+    "claude": "skill",
+    "codex": "skill",
+    "qwen": "residue"
+   },
+   "geometry admission": {
+    "claude": "skill",
+    "codex": "skill",
+    "qwen": "skill"
+   },
+   "glazing area": {
+    "claude": "skill",
+    "codex": "skill",
+    "qwen": "tacit"
+   },
+   "hallway end": {
+    "claude": "other",
+    "codex": "residue",
+    "qwen": "residue"
+   },
+   "kitchen area": {
+    "claude": "skill",
+    "codex": "skill",
+    "qwen": "residue"
+   },
+   "kitchen proportion": {
+    "claude": "tacit",
+    "codex": "tacit",
+    "qwen": "residue"
+   },
+   "kitchen shape": {
+    "claude": "tacit",
+    "codex": "tacit",
+    "qwen": "residue"
+   },
+   "kitchen size": {
+    "claude": "skill",
+    "codex": "other",
+    "qwen": "other"
+   },
+   "living split": {
+    "claude": "other",
+    "codex": "other",
+    "qwen": "residue"
+   },
+   "programme": {
+    "claude": "other",
+    "codex": "other",
+    "qwen": "residue"
+   },
+   "room door width": {
+    "claude": null,
+    "codex": null,
+    "qwen": null
+   },
+   "room minimum": {
+    "claude": "tacit",
+    "codex": "other",
+    "qwen": "residue"
+   },
+   "room proportion": {
+    "claude": "other",
+    "codex": "tacit",
+    "qwen": "residue"
+   },
+   "storeroom ratio": {
+    "claude": "other",
+    "codex": "skill",
+    "qwen": "other"
+   },
+   "tiling": {
+    "claude": "skill",
+    "codex": "skill",
+    "qwen": "residue"
+   },
+   "unit access": {
+    "claude": "skill",
+    "codex": "skill",
+    "qwen": "residue"
+   },
+   "wall thickness": {
+    "claude": "other",
+    "codex": "other",
+    "qwen": "other"
+   },
+   "window wall": {
+    "claude": "skill",
+    "codex": "skill",
+    "qwen": "tacit"
+   }
+  },
+  "pooled": {
+   "angle regularity": "residue",
+   "bath area": "skill",
+   "bath width": "skill",
+   "bathroom count": "tacit",
+   "bathroom facing": "tacit",
+   "bedroom entry": null,
+   "circulation": "tacit",
+   "corridor share": "tacit",
+   "corridor width": "other",
+   "daylight reach": "skill",
+   "demising": "residue",
+   "entrance door width": null,
+   "escape length": "skill",
+   "exit count": "skill",
+   "geometry admission": "skill",
+   "glazing area": "skill",
+   "hallway end": "residue",
+   "kitchen area": "skill",
+   "kitchen proportion": "tacit",
+   "kitchen shape": "tacit",
+   "kitchen size": "other",
+   "living split": "other",
+   "programme": "other",
+   "room door width": null,
+   "room minimum": null,
+   "room proportion": null,
+   "storeroom ratio": "other",
+   "tiling": "skill",
+   "unit access": "skill",
+   "wall thickness": "other",
+   "window wall": "skill"
+  },
+  "same_class_all_vendors": [
+   "geometry admission",
+   "wall thickness",
+   "bath area",
+   "angle regularity",
+   "corridor share",
+   "bathroom facing"
+  ],
+  "spearman": {
+   "implicit-once|cl-io|built": {
+    "p": 0.002358,
+    "rho": 0.534,
+    "rules": 30
+   },
+   "implicit-once|cl-io|co-io": {
+    "p": 0.0,
+    "rho": 0.782,
+    "rules": 30
+   },
+   "implicit-once|cl-io|qw-io": {
+    "p": 0.000384,
+    "rho": 0.606,
+    "rules": 30
+   },
+   "implicit-once|co-io|built": {
+    "p": 0.002552,
+    "rho": 0.531,
+    "rules": 30
+   },
+   "implicit-once|co-io|qw-io": {
+    "p": 0.000269,
+    "rho": 0.619,
+    "rules": 30
+   },
+   "implicit-once|qw-io|built": {
+    "p": 0.265719,
+    "rho": 0.21,
+    "rules": 30
+   },
+   "implicit-tools|cl-it|built": {
+    "p": 0.000309,
+    "rho": 0.614,
+    "rules": 30
+   },
+   "implicit-tools|cl-it|co-it": {
+    "p": 1.4e-05,
+    "rho": 0.704,
+    "rules": 30
+   },
+   "implicit-tools|cl-it|qw-it": {
+    "p": 0.002687,
+    "rho": 0.528,
+    "rules": 30
+   },
+   "implicit-tools|co-it|built": {
+    "p": 0.004867,
+    "rho": 0.5,
+    "rules": 30
+   },
+   "implicit-tools|co-it|qw-it": {
+    "p": 0.014469,
+    "rho": 0.442,
+    "rules": 30
+   },
+   "implicit-tools|qw-it|built": {
+    "p": 0.088175,
+    "rho": 0.317,
+    "rules": 30
+   }
+  }
+ },
+ "cost": [
+  {
+   "all_pass": 16,
+   "cell": "implicit-once",
+   "in_mean": 93296,
+   "in_median": 92680,
+   "in_per_all": 524790,
+   "n": 90,
+   "out_mean": 113173,
+   "out_median": 87906,
+   "out_per_all": 636598,
+   "vendor": "claude",
+   "wall_h_per_all": 1.58,
+   "wall_mean_s": 1013.4,
+   "wall_median_s": 768.5
+  },
+  {
+   "all_pass": 17,
+   "cell": "implicit-tools",
+   "in_mean": 1020124,
+   "in_median": 611032,
+   "in_per_all": 9001090,
+   "n": 150,
+   "out_mean": 63288,
+   "out_median": 57859,
+   "out_per_all": 558427,
+   "vendor": "claude",
+   "wall_h_per_all": 1.54,
+   "wall_mean_s": 630.0,
+   "wall_median_s": 553.1
+  },
+  {
+   "all_pass": 68,
+   "cell": "explicit-once",
+   "in_mean": 107686,
+   "in_median": 113080,
+   "in_per_all": 142526,
+   "n": 90,
+   "out_mean": 139347,
+   "out_median": 103334,
+   "out_per_all": 184429,
+   "vendor": "claude",
+   "wall_h_per_all": 0.47,
+   "wall_mean_s": 1277.4,
+   "wall_median_s": 919.3
+  },
+  {
+   "all_pass": 30,
+   "cell": "explicit-grader",
+   "in_mean": 773409,
+   "in_median": 319446,
+   "in_per_all": 773409,
+   "n": 30,
+   "out_mean": 61341,
+   "out_median": 50018,
+   "out_per_all": 61341,
+   "vendor": "claude",
+   "wall_h_per_all": 0.16,
+   "wall_mean_s": 589.4,
+   "wall_median_s": 481.4
+  },
+  {
+   "all_pass": 4,
+   "cell": "implicit-once",
+   "in_mean": 40794,
+   "in_median": 38362,
+   "in_per_all": 917862,
+   "n": 90,
+   "out_mean": 19154,
+   "out_median": 19358,
+   "out_per_all": 430966,
+   "vendor": "codex",
+   "wall_h_per_all": 2.45,
+   "wall_mean_s": 391.5,
+   "wall_median_s": 393.1
+  },
+  {
+   "all_pass": 18,
+   "cell": "implicit-tools",
+   "in_mean": 622367,
+   "in_median": 564435,
+   "in_per_all": 5186396,
+   "n": 150,
+   "out_mean": 23388,
+   "out_median": 22685,
+   "out_per_all": 194901,
+   "vendor": "codex",
+   "wall_h_per_all": 1.29,
+   "wall_mean_s": 556.5,
+   "wall_median_s": 527.1
+  },
+  {
+   "all_pass": 52,
+   "cell": "explicit-once",
+   "in_mean": 42798,
+   "in_median": 41381,
+   "in_per_all": 74074,
+   "n": 90,
+   "out_mean": 19671,
+   "out_median": 18588,
+   "out_per_all": 34045,
+   "vendor": "codex",
+   "wall_h_per_all": 0.19,
+   "wall_mean_s": 401.5,
+   "wall_median_s": 382.1
+  },
+  {
+   "all_pass": 30,
+   "cell": "explicit-grader",
+   "in_mean": 512381,
+   "in_median": 385840,
+   "in_per_all": 512381,
+   "n": 30,
+   "out_mean": 14138,
+   "out_median": 13348,
+   "out_per_all": 14138,
+   "vendor": "codex",
+   "wall_h_per_all": 0.09,
+   "wall_mean_s": 335.8,
+   "wall_median_s": 321.5
+  },
+  {
+   "all_pass": 3,
+   "cell": "implicit-once",
+   "in_mean": 120710,
+   "in_median": 113818,
+   "in_per_all": 3621294,
+   "n": 90,
+   "out_mean": 100308,
+   "out_median": 99406,
+   "out_per_all": 3009254,
+   "vendor": "qwen",
+   "wall_h_per_all": 9.2,
+   "wall_mean_s": 1103.8,
+   "wall_median_s": 1021.0
+  },
+  {
+   "all_pass": 3,
+   "cell": "implicit-tools",
+   "in_mean": 5179102,
+   "in_median": 4066837,
+   "in_per_all": 258955092,
+   "n": 150,
+   "out_mean": 104915,
+   "out_median": 98540,
+   "out_per_all": 5245728,
+   "vendor": "qwen",
+   "wall_h_per_all": 23.35,
+   "wall_mean_s": 1681.2,
+   "wall_median_s": 1221.5
+  },
+  {
+   "all_pass": 13,
+   "cell": "explicit-once",
+   "in_mean": 133428,
+   "in_median": 125637,
+   "in_per_all": 923732,
+   "n": 90,
+   "out_mean": 107546,
+   "out_median": 108288,
+   "out_per_all": 744553,
+   "vendor": "qwen",
+   "wall_h_per_all": 2.45,
+   "wall_mean_s": 1274.3,
+   "wall_median_s": 1042.3
+  },
+  {
+   "all_pass": 70,
+   "cell": "explicit-grader",
+   "in_mean": 4733386,
+   "in_median": 3294868,
+   "in_per_all": 6085782,
+   "n": 90,
+   "out_mean": 114832,
+   "out_median": 102284,
+   "out_per_all": 147642,
+   "vendor": "qwen",
+   "wall_h_per_all": 0.65,
+   "wall_mean_s": 1809.4,
+   "wall_median_s": 1268.8
+  }
+ ],
+ "counterfactual": [
+  {
+   "a": 18.9,
+   "b": 75.6,
+   "cf_upper": 18.9,
+   "d": 56.7,
+   "floors": 90,
+   "hi": 66.7,
+   "io_observed": 17.8,
+   "lo": 46.7,
+   "tacit_rules": [
+    "corridor share",
+    "bathroom facing"
+   ],
+   "tacit_set": "leave-one-out tacit",
+   "vendor": "claude"
+  },
+  {
+   "a": 36.7,
+   "b": 75.6,
+   "cf_upper": 36.7,
+   "d": 38.9,
+   "floors": 90,
+   "hi": 50.0,
+   "io_observed": 17.8,
+   "lo": 27.8,
+   "tacit_rules": [
+    "corridor share",
+    "kitchen shape",
+    "circulation",
+    "kitchen proportion",
+    "bathroom count",
+    "bathroom facing"
+   ],
+   "tacit_set": "pooled tacit",
+   "vendor": "claude"
+  },
+  {
+   "a": 7.8,
+   "b": 57.8,
+   "cf_upper": 7.8,
+   "d": 50.0,
+   "floors": 90,
+   "hi": 60.0,
+   "io_observed": 4.4,
+   "lo": 38.9,
+   "tacit_rules": [
+    "corridor share",
+    "bathroom facing"
+   ],
+   "tacit_set": "leave-one-out tacit",
+   "vendor": "codex"
+  },
+  {
+   "a": 27.8,
+   "b": 57.8,
+   "cf_upper": 27.8,
+   "d": 30.0,
+   "floors": 90,
+   "hi": 42.2,
+   "io_observed": 4.4,
+   "lo": 17.8,
+   "tacit_rules": [
+    "corridor share",
+    "kitchen shape",
+    "circulation",
+    "kitchen proportion",
+    "bathroom count",
+    "bathroom facing"
+   ],
+   "tacit_set": "pooled tacit",
+   "vendor": "codex"
+  },
+  {
+   "a": 8.9,
+   "b": 14.4,
+   "cf_upper": 8.9,
+   "d": 5.6,
+   "floors": 90,
+   "hi": 13.3,
+   "io_observed": 3.3,
+   "lo": -2.2,
+   "tacit_rules": [
+    "corridor share",
+    "kitchen shape",
+    "circulation",
+    "kitchen proportion",
+    "bathroom count",
+    "bathroom facing"
+   ],
+   "tacit_set": "leave-one-out tacit",
+   "vendor": "qwen"
+  },
+  {
+   "a": 8.9,
+   "b": 14.4,
+   "cf_upper": 8.9,
+   "d": 5.6,
+   "floors": 90,
+   "hi": 13.3,
+   "io_observed": 3.3,
+   "lo": -2.2,
+   "tacit_rules": [
+    "corridor share",
+    "kitchen shape",
+    "circulation",
+    "kitchen proportion",
+    "bathroom count",
+    "bathroom facing"
+   ],
+   "tacit_set": "pooled tacit",
+   "vendor": "qwen"
+  }
+ ],
+ "decomposition": {
+  "rows": [
+   {
+    "cell": "implicit-once",
+    "fail_all": 74,
+    "n": 90,
+    "only_tacit": 17,
+    "only_tacit_with_skips": 0,
+    "other": 57,
+    "parse_fail": 0,
+    "vendor": "claude"
+   },
+   {
+    "cell": "implicit-tools",
+    "fail_all": 133,
+    "n": 150,
+    "only_tacit": 42,
+    "only_tacit_with_skips": 0,
+    "other": 88,
+    "parse_fail": 3,
+    "vendor": "claude"
+   },
+   {
+    "cell": "implicit-once",
+    "fail_all": 86,
+    "n": 90,
+    "only_tacit": 21,
+    "only_tacit_with_skips": 0,
+    "other": 65,
+    "parse_fail": 0,
+    "vendor": "codex"
+   },
+   {
+    "cell": "implicit-tools",
+    "fail_all": 132,
+    "n": 150,
+    "only_tacit": 46,
+    "only_tacit_with_skips": 0,
+    "other": 86,
+    "parse_fail": 0,
+    "vendor": "codex"
+   },
+   {
+    "cell": "implicit-once",
+    "fail_all": 87,
+    "n": 90,
+    "only_tacit": 5,
+    "only_tacit_with_skips": 0,
+    "other": 81,
+    "parse_fail": 1,
+    "vendor": "qwen"
+   },
+   {
+    "cell": "implicit-tools",
+    "fail_all": 147,
+    "n": 150,
+    "only_tacit": 9,
+    "only_tacit_with_skips": 0,
+    "other": 131,
+    "parse_fail": 7,
+    "vendor": "qwen"
+   }
+  ],
+  "tacit_rules": [
+   "corridor share",
+   "kitchen shape",
+   "circulation",
+   "kitchen proportion",
+   "bathroom count",
+   "bathroom facing"
+  ]
+ },
+ "difficulty": {
+  "all_floors": {
+   "area_median": 492.0,
+   "built_all_pass": 36,
+   "floors": [
+    79,
+    114,
+    119,
+    346,
+    448,
+    449,
+    519,
+    627,
+    832,
+    1005,
+    1315,
+    1331,
+    1464,
+    1708,
+    1725,
+    1823,
+    1872,
+    1979,
+    2001,
+    2143,
+    2148,
+    2151,
+    2457,
+    2464,
+    2747,
+    2792,
+    2801,
+    2802,
+    2803,
+    2844,
+    2992,
+    2994,
+    2998,
+    3061,
+    3084,
+    3352,
+    3361,
+    3511,
+    3512,
+    3516,
+    3974,
+    4067,
+    4397,
+    4404,
+    4561,
+    4565,
+    4750,
+    4882,
+    5150,
+    5443,
+    5865,
+    5880,
+    5970,
+    5972,
+    5987,
+    5988,
+    5989,
+    5991,
+    5993,
+    5994,
+    6054,
+    6156,
+    6159,
+    6218,
+    6227,
+    6228,
+    6233,
+    6326,
+    6337,
+    6577,
+    6611,
+    6653,
+    6681,
+    7644,
+    7699,
+    8075,
+    8112,
+    8243,
+    8253,
+    8376,
+    8520,
+    8587,
+    8633,
+    8653,
+    8669,
+    8672,
+    8785,
+    9044,
+    9046,
+    9050,
+    9218,
+    9270,
+    9808,
+    10455,
+    11117,
+    11227,
+    11240,
+    13076,
+    13617,
+    13618,
+    13688,
+    14140,
+    14549,
+    14550,
+    14572,
+    14764,
+    15370,
+    15411,
+    15417,
+    24062,
+    24216,
+    24890,
+    24921,
+    25508,
+    26024,
+    26838,
+    26846,
+    28109,
+    28624,
+    28804,
+    28873,
+    28910,
+    28937,
+    29342,
+    29471,
+    29648,
+    30405,
+    41333,
+    44375,
+    45339,
+    45758,
+    45827,
+    45839,
+    46642,
+    47115,
+    47409,
+    47659,
+    47840,
+    48434,
+    48775,
+    48946,
+    49307,
+    49343,
+    49366,
+    49369,
+    49377,
+    49399,
+    49923,
+    50901,
+    50908
+   ],
+   "n": 150,
+   "units_median": 4.0
+  },
+  "each_vendor_passes": {
+   "area_median": 397.4,
+   "built_all_pass": 1,
+   "floors": [
+    2464
+   ],
+   "n": 1,
+   "units_median": 2
+  },
+  "every_run_passes": {
+   "n": 0
+  },
+  "floors": 150,
+  "no_pass": {
+   "area_median": 517.3,
+   "built_all_pass": 22,
+   "floors": [
+    114,
+    119,
+    448,
+    449,
+    519,
+    627,
+    832,
+    1005,
+    1315,
+    1331,
+    1464,
+    1708,
+    1725,
+    1872,
+    1979,
+    2001,
+    2143,
+    2148,
+    2151,
+    2747,
+    2792,
+    2802,
+    2803,
+    2844,
+    2998,
+    3061,
+    3084,
+    3352,
+    3511,
+    3512,
+    3516,
+    4067,
+    4397,
+    4404,
+    4561,
+    4750,
+    4882,
+    5443,
+    5865,
+    5880,
+    5970,
+    5972,
+    5987,
+    5988,
+    5989,
+    5993,
+    5994,
+    6054,
+    6156,
+    6159,
+    6218,
+    6227,
+    6228,
+    6233,
+    6326,
+    6337,
+    6577,
+    6681,
+    7644,
+    8112,
+    8243,
+    8376,
+    8520,
+    8633,
+    8653,
+    8672,
+    9044,
+    9046,
+    9050,
+    9218,
+    9808,
+    10455,
+    11117,
+    11227,
+    13617,
+    13688,
+    14140,
+    14549,
+    14550,
+    15370,
+    15417,
+    24062,
+    26024,
+    26846,
+    29342,
+    29471,
+    29648,
+    30405,
+    44375,
+    45827,
+    46642,
+    47115,
+    47659,
+    47840,
+    48434,
+    48775,
+    48946,
+    49307,
+    49343,
+    49369,
+    49377,
+    49399,
+    49923,
+    50901
+   ],
+   "n": 104,
+   "units_median": 4.5
+  },
+  "runs_per_floor": {
+   "3": 60,
+   "6": 90
+  },
+  "spearman_area": {
+   "p": 1.4e-05,
+   "rho": -0.346
+  },
+  "spearman_built_all": {
+   "p": 0.222798,
+   "rho": 0.1
+  },
+  "spearman_units": {
+   "p": 0.0,
+   "rho": -0.429
+  }
+ },
+ "grader_loop": [
+  {
+   "all_pass_final": 30,
+   "all_pass_first_call": 17,
+   "all_pass_last_call": 30,
+   "hist": {
+    "1": 12,
+    "2": 11,
+    "3": 5,
+    "4": 1,
+    "6": 1
+   },
+   "max_calls": 6,
+   "mean_calls": 1.97,
+   "median_calls": 2.0,
+   "n": 30,
+   "vendor": "claude",
+   "with_call_log": 30
+  },
+  {
+   "all_pass_final": 30,
+   "all_pass_first_call": 11,
+   "all_pass_last_call": 30,
+   "hist": {
+    "1": 1,
+    "2": 16,
+    "3": 9,
+    "4": 1,
+    "5": 2,
+    "6": 1
+   },
+   "max_calls": 6,
+   "mean_calls": 2.67,
+   "median_calls": 2.0,
+   "n": 30,
+   "vendor": "codex",
+   "with_call_log": 30
+  },
+  {
+   "all_pass_final": 70,
+   "all_pass_first_call": 17,
+   "all_pass_last_call": 67,
+   "hist": {
+    "0": 2,
+    "1": 11,
+    "2": 14,
+    "3": 26,
+    "4": 12,
+    "5": 2,
+    "6": 23
+   },
+   "max_calls": 6,
+   "mean_calls": 3.48,
+   "median_calls": 3.0,
+   "n": 90,
+   "vendor": "qwen",
+   "with_call_log": 90
+  }
+ ],
+ "headline": {
+  "denominators": [
+   {
+    "ALL_all": {
+     "hi": 25.6,
+     "k": 16,
+     "lo": 10.0,
+     "n": 90,
+     "pct": 17.8,
+     "whi": 26.9,
+     "wlo": 11.2
+    },
+    "ALL_valid": {
+     "hi": 25.6,
+     "k": 16,
+     "lo": 10.0,
+     "n": 90,
+     "pct": 17.8,
+     "whi": 26.9,
+     "wlo": 11.2
+    },
+    "cell": "implicit-once",
+    "code_all": {
+     "hi": 58.9,
+     "k": 43,
+     "lo": 37.8,
+     "n": 90,
+     "pct": 47.8,
+     "whi": 58.0,
+     "wlo": 37.8
+    },
+    "code_valid": {
+     "hi": 58.9,
+     "k": 43,
+     "lo": 37.8,
+     "n": 90,
+     "pct": 47.8,
+     "whi": 58.0,
+     "wlo": 37.8
+    },
+    "invalid": 0,
+    "n": 90,
+    "practice_all": {
+     "hi": 66.7,
+     "k": 51,
+     "lo": 46.7,
+     "n": 90,
+     "pct": 56.7,
+     "whi": 66.4,
+     "wlo": 46.4
+    },
+    "practice_valid": {
+     "hi": 66.7,
+     "k": 51,
+     "lo": 46.7,
+     "n": 90,
+     "pct": 56.7,
+     "whi": 66.4,
+     "wlo": 46.4
+    },
+    "preference_all": {
+     "hi": 44.4,
+     "k": 31,
+     "lo": 24.4,
+     "n": 90,
+     "pct": 34.4,
+     "whi": 44.7,
+     "wlo": 25.4
+    },
+    "preference_valid": {
+     "hi": 44.4,
+     "k": 31,
+     "lo": 24.4,
+     "n": 90,
+     "pct": 34.4,
+     "whi": 44.7,
+     "wlo": 25.4
+    },
+    "vendor": "claude"
+   },
+   {
+    "ALL_all": {
+     "hi": 17.3,
+     "k": 17,
+     "lo": 6.7,
+     "n": 150,
+     "pct": 11.3,
+     "whi": 17.4,
+     "wlo": 7.2
+    },
+    "ALL_valid": {
+     "hi": 17.0,
+     "k": 17,
+     "lo": 6.8,
+     "n": 147,
+     "pct": 11.6,
+     "whi": 17.7,
+     "wlo": 7.3
+    },
+    "cell": "implicit-tools",
+    "code_all": {
+     "hi": 60.7,
+     "k": 80,
+     "lo": 45.3,
+     "n": 150,
+     "pct": 53.3,
+     "whi": 61.1,
+     "wlo": 45.4
+    },
+    "code_valid": {
+     "hi": 62.6,
+     "k": 80,
+     "lo": 46.3,
+     "n": 147,
+     "pct": 54.4,
+     "whi": 62.3,
+     "wlo": 46.4
+    },
+    "invalid": 3,
+    "n": 150,
+    "practice_all": {
+     "hi": 62.7,
+     "k": 82,
+     "lo": 46.7,
+     "n": 150,
+     "pct": 54.7,
+     "whi": 62.4,
+     "wlo": 46.7
+    },
+    "practice_valid": {
+     "hi": 63.3,
+     "k": 82,
+     "lo": 47.6,
+     "n": 147,
+     "pct": 55.8,
+     "whi": 63.6,
+     "wlo": 47.7
+    },
+    "preference_all": {
+     "hi": 36.7,
+     "k": 44,
+     "lo": 22.7,
+     "n": 150,
+     "pct": 29.3,
+     "whi": 37.1,
+     "wlo": 22.6
+    },
+    "preference_valid": {
+     "hi": 37.4,
+     "k": 44,
+     "lo": 23.1,
+     "n": 147,
+     "pct": 29.9,
+     "whi": 37.8,
+     "wlo": 23.1
+    },
+    "vendor": "claude"
+   },
+   {
+    "ALL_all": {
+     "hi": 84.4,
+     "k": 68,
+     "lo": 66.7,
+     "n": 90,
+     "pct": 75.6,
+     "whi": 83.3,
+     "wlo": 65.8
+    },
+    "ALL_valid": {
+     "hi": 86.2,
+     "k": 68,
+     "lo": 69.0,
+     "n": 87,
+     "pct": 78.2,
+     "whi": 85.5,
+     "wlo": 68.4
+    },
+    "cell": "explicit-once",
+    "code_all": {
+     "hi": 91.1,
+     "k": 76,
+     "lo": 76.7,
+     "n": 90,
+     "pct": 84.4,
+     "whi": 90.5,
+     "wlo": 75.6
+    },
+    "code_valid": {
+     "hi": 94.3,
+     "k": 76,
+     "lo": 79.3,
+     "n": 87,
+     "pct": 87.4,
+     "whi": 92.8,
+     "wlo": 78.8
+    },
+    "invalid": 3,
+    "n": 90,
+    "practice_all": {
+     "hi": 88.9,
+     "k": 73,
+     "lo": 73.3,
+     "n": 90,
+     "pct": 81.1,
+     "whi": 87.9,
+     "wlo": 71.8
+    },
+    "practice_valid": {
+     "hi": 90.8,
+     "k": 73,
+     "lo": 75.9,
+     "n": 87,
+     "pct": 83.9,
+     "whi": 90.2,
+     "wlo": 74.8
+    },
+    "preference_all": {
+     "hi": 97.8,
+     "k": 84,
+     "lo": 87.8,
+     "n": 90,
+     "pct": 93.3,
+     "whi": 96.9,
+     "wlo": 86.2
+    },
+    "preference_valid": {
+     "hi": 100.0,
+     "k": 84,
+     "lo": 92.0,
+     "n": 87,
+     "pct": 96.6,
+     "whi": 98.8,
+     "wlo": 90.3
+    },
+    "vendor": "claude"
+   },
+   {
+    "ALL_all": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "ALL_valid": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "cell": "explicit-grader",
+    "code_all": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "code_valid": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "invalid": 0,
+    "n": 30,
+    "practice_all": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "practice_valid": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "preference_all": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "preference_valid": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "vendor": "claude"
+   },
+   {
+    "ALL_all": {
+     "hi": 8.9,
+     "k": 4,
+     "lo": 1.1,
+     "n": 90,
+     "pct": 4.4,
+     "whi": 10.9,
+     "wlo": 1.7
+    },
+    "ALL_valid": {
+     "hi": 8.9,
+     "k": 4,
+     "lo": 1.1,
+     "n": 90,
+     "pct": 4.4,
+     "whi": 10.9,
+     "wlo": 1.7
+    },
+    "cell": "implicit-once",
+    "code_all": {
+     "hi": 77.8,
+     "k": 61,
+     "lo": 57.8,
+     "n": 90,
+     "pct": 67.8,
+     "whi": 76.5,
+     "wlo": 57.6
+    },
+    "code_valid": {
+     "hi": 77.8,
+     "k": 61,
+     "lo": 57.8,
+     "n": 90,
+     "pct": 67.8,
+     "whi": 76.5,
+     "wlo": 57.6
+    },
+    "invalid": 0,
+    "n": 90,
+    "practice_all": {
+     "hi": 30.0,
+     "k": 19,
+     "lo": 13.3,
+     "n": 90,
+     "pct": 21.1,
+     "whi": 30.6,
+     "wlo": 14.0
+    },
+    "practice_valid": {
+     "hi": 30.0,
+     "k": 19,
+     "lo": 13.3,
+     "n": 90,
+     "pct": 21.1,
+     "whi": 30.6,
+     "wlo": 14.0
+    },
+    "preference_all": {
+     "hi": 22.2,
+     "k": 13,
+     "lo": 7.8,
+     "n": 90,
+     "pct": 14.4,
+     "whi": 23.2,
+     "wlo": 8.6
+    },
+    "preference_valid": {
+     "hi": 22.2,
+     "k": 13,
+     "lo": 7.8,
+     "n": 90,
+     "pct": 14.4,
+     "whi": 23.2,
+     "wlo": 8.6
+    },
+    "vendor": "codex"
+   },
+   {
+    "ALL_all": {
+     "hi": 17.3,
+     "k": 18,
+     "lo": 7.3,
+     "n": 150,
+     "pct": 12.0,
+     "whi": 18.2,
+     "wlo": 7.7
+    },
+    "ALL_valid": {
+     "hi": 17.3,
+     "k": 18,
+     "lo": 7.3,
+     "n": 150,
+     "pct": 12.0,
+     "whi": 18.2,
+     "wlo": 7.7
+    },
+    "cell": "implicit-tools",
+    "code_all": {
+     "hi": 95.3,
+     "k": 136,
+     "lo": 86.0,
+     "n": 150,
+     "pct": 90.7,
+     "whi": 94.4,
+     "wlo": 84.9
+    },
+    "code_valid": {
+     "hi": 95.3,
+     "k": 136,
+     "lo": 86.0,
+     "n": 150,
+     "pct": 90.7,
+     "whi": 94.4,
+     "wlo": 84.9
+    },
+    "invalid": 0,
+    "n": 150,
+    "practice_all": {
+     "hi": 34.7,
+     "k": 41,
+     "lo": 20.7,
+     "n": 150,
+     "pct": 27.3,
+     "whi": 35.0,
+     "wlo": 20.8
+    },
+    "practice_valid": {
+     "hi": 34.7,
+     "k": 41,
+     "lo": 20.7,
+     "n": 150,
+     "pct": 27.3,
+     "whi": 35.0,
+     "wlo": 20.8
+    },
+    "preference_all": {
+     "hi": 41.3,
+     "k": 50,
+     "lo": 25.3,
+     "n": 150,
+     "pct": 33.3,
+     "whi": 41.2,
+     "wlo": 26.3
+    },
+    "preference_valid": {
+     "hi": 41.3,
+     "k": 50,
+     "lo": 25.3,
+     "n": 150,
+     "pct": 33.3,
+     "whi": 41.2,
+     "wlo": 26.3
+    },
+    "vendor": "codex"
+   },
+   {
+    "ALL_all": {
+     "hi": 67.8,
+     "k": 52,
+     "lo": 47.8,
+     "n": 90,
+     "pct": 57.8,
+     "whi": 67.5,
+     "wlo": 47.5
+    },
+    "ALL_valid": {
+     "hi": 68.5,
+     "k": 52,
+     "lo": 48.3,
+     "n": 89,
+     "pct": 58.4,
+     "whi": 68.1,
+     "wlo": 48.0
+    },
+    "cell": "explicit-once",
+    "code_all": {
+     "hi": 88.9,
+     "k": 73,
+     "lo": 72.2,
+     "n": 90,
+     "pct": 81.1,
+     "whi": 87.9,
+     "wlo": 71.8
+    },
+    "code_valid": {
+     "hi": 88.8,
+     "k": 73,
+     "lo": 73.0,
+     "n": 89,
+     "pct": 82.0,
+     "whi": 88.6,
+     "wlo": 72.8
+    },
+    "invalid": 1,
+    "n": 90,
+    "practice_all": {
+     "hi": 77.8,
+     "k": 61,
+     "lo": 57.8,
+     "n": 90,
+     "pct": 67.8,
+     "whi": 76.5,
+     "wlo": 57.6
+    },
+    "practice_valid": {
+     "hi": 77.5,
+     "k": 61,
+     "lo": 59.6,
+     "n": 89,
+     "pct": 68.5,
+     "whi": 77.2,
+     "wlo": 58.3
+    },
+    "preference_all": {
+     "hi": 98.9,
+     "k": 85,
+     "lo": 88.9,
+     "n": 90,
+     "pct": 94.4,
+     "whi": 97.6,
+     "wlo": 87.6
+    },
+    "preference_valid": {
+     "hi": 98.9,
+     "k": 85,
+     "lo": 91.0,
+     "n": 89,
+     "pct": 95.5,
+     "whi": 98.2,
+     "wlo": 89.0
+    },
+    "vendor": "codex"
+   },
+   {
+    "ALL_all": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "ALL_valid": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "cell": "explicit-grader",
+    "code_all": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "code_valid": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "invalid": 0,
+    "n": 30,
+    "practice_all": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "practice_valid": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "preference_all": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "preference_valid": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "vendor": "codex"
+   },
+   {
+    "ALL_all": {
+     "hi": 7.8,
+     "k": 3,
+     "lo": 0.0,
+     "n": 90,
+     "pct": 3.3,
+     "whi": 9.3,
+     "wlo": 1.1
+    },
+    "ALL_valid": {
+     "hi": 7.9,
+     "k": 3,
+     "lo": 0.0,
+     "n": 89,
+     "pct": 3.4,
+     "whi": 9.4,
+     "wlo": 1.2
+    },
+    "cell": "implicit-once",
+    "code_all": {
+     "hi": 20.0,
+     "k": 11,
+     "lo": 5.6,
+     "n": 90,
+     "pct": 12.2,
+     "whi": 20.6,
+     "wlo": 7.0
+    },
+    "code_valid": {
+     "hi": 19.1,
+     "k": 11,
+     "lo": 5.6,
+     "n": 89,
+     "pct": 12.4,
+     "whi": 20.8,
+     "wlo": 7.0
+    },
+    "invalid": 1,
+    "n": 90,
+    "practice_all": {
+     "hi": 23.3,
+     "k": 14,
+     "lo": 8.9,
+     "n": 90,
+     "pct": 15.6,
+     "whi": 24.4,
+     "wlo": 9.5
+    },
+    "practice_valid": {
+     "hi": 23.6,
+     "k": 14,
+     "lo": 9.0,
+     "n": 89,
+     "pct": 15.7,
+     "whi": 24.7,
+     "wlo": 9.6
+    },
+    "preference_all": {
+     "hi": 21.1,
+     "k": 12,
+     "lo": 6.7,
+     "n": 90,
+     "pct": 13.3,
+     "whi": 21.9,
+     "wlo": 7.8
+    },
+    "preference_valid": {
+     "hi": 20.2,
+     "k": 12,
+     "lo": 6.7,
+     "n": 89,
+     "pct": 13.5,
+     "whi": 22.1,
+     "wlo": 7.9
+    },
+    "vendor": "qwen"
+   },
+   {
+    "ALL_all": {
+     "hi": 4.7,
+     "k": 3,
+     "lo": 0.0,
+     "n": 150,
+     "pct": 2.0,
+     "whi": 5.7,
+     "wlo": 0.7
+    },
+    "ALL_valid": {
+     "hi": 5.1,
+     "k": 3,
+     "lo": 0.0,
+     "n": 137,
+     "pct": 2.2,
+     "whi": 6.2,
+     "wlo": 0.7
+    },
+    "cell": "implicit-tools",
+    "code_all": {
+     "hi": 26.7,
+     "k": 30,
+     "lo": 14.0,
+     "n": 150,
+     "pct": 20.0,
+     "whi": 27.1,
+     "wlo": 14.4
+    },
+    "code_valid": {
+     "hi": 29.2,
+     "k": 30,
+     "lo": 15.3,
+     "n": 137,
+     "pct": 21.9,
+     "whi": 29.5,
+     "wlo": 15.8
+    },
+    "invalid": 13,
+    "n": 150,
+    "practice_all": {
+     "hi": 26.7,
+     "k": 30,
+     "lo": 14.0,
+     "n": 150,
+     "pct": 20.0,
+     "whi": 27.1,
+     "wlo": 14.4
+    },
+    "practice_valid": {
+     "hi": 29.2,
+     "k": 30,
+     "lo": 15.3,
+     "n": 137,
+     "pct": 21.9,
+     "whi": 29.5,
+     "wlo": 15.8
+    },
+    "preference_all": {
+     "hi": 14.0,
+     "k": 14,
+     "lo": 4.7,
+     "n": 150,
+     "pct": 9.3,
+     "whi": 15.1,
+     "wlo": 5.6
+    },
+    "preference_valid": {
+     "hi": 15.3,
+     "k": 14,
+     "lo": 5.1,
+     "n": 137,
+     "pct": 10.2,
+     "whi": 16.4,
+     "wlo": 6.2
+    },
+    "vendor": "qwen"
+   },
+   {
+    "ALL_all": {
+     "hi": 22.2,
+     "k": 13,
+     "lo": 7.8,
+     "n": 90,
+     "pct": 14.4,
+     "whi": 23.2,
+     "wlo": 8.6
+    },
+    "ALL_valid": {
+     "hi": 22.5,
+     "k": 13,
+     "lo": 7.9,
+     "n": 89,
+     "pct": 14.6,
+     "whi": 23.4,
+     "wlo": 8.7
+    },
+    "cell": "explicit-once",
+    "code_all": {
+     "hi": 28.9,
+     "k": 18,
+     "lo": 12.2,
+     "n": 90,
+     "pct": 20.0,
+     "whi": 29.4,
+     "wlo": 13.0
+    },
+    "code_valid": {
+     "hi": 28.1,
+     "k": 18,
+     "lo": 12.4,
+     "n": 89,
+     "pct": 20.2,
+     "whi": 29.7,
+     "wlo": 13.2
+    },
+    "invalid": 1,
+    "n": 90,
+    "practice_all": {
+     "hi": 56.7,
+     "k": 42,
+     "lo": 36.7,
+     "n": 90,
+     "pct": 46.7,
+     "whi": 56.9,
+     "wlo": 36.7
+    },
+    "practice_valid": {
+     "hi": 57.3,
+     "k": 42,
+     "lo": 37.1,
+     "n": 89,
+     "pct": 47.2,
+     "whi": 57.5,
+     "wlo": 37.2
+    },
+    "preference_all": {
+     "hi": 51.1,
+     "k": 37,
+     "lo": 31.1,
+     "n": 90,
+     "pct": 41.1,
+     "whi": 51.4,
+     "wlo": 31.5
+    },
+    "preference_valid": {
+     "hi": 51.7,
+     "k": 37,
+     "lo": 31.5,
+     "n": 89,
+     "pct": 41.6,
+     "whi": 52.0,
+     "wlo": 31.9
+    },
+    "vendor": "qwen"
+   },
+   {
+    "ALL_all": {
+     "hi": 86.7,
+     "k": 70,
+     "lo": 68.9,
+     "n": 90,
+     "pct": 77.8,
+     "whi": 85.1,
+     "wlo": 68.2
+    },
+    "ALL_valid": {
+     "hi": 88.5,
+     "k": 70,
+     "lo": 71.3,
+     "n": 87,
+     "pct": 80.5,
+     "whi": 87.4,
+     "wlo": 70.9
+    },
+    "cell": "explicit-grader",
+    "code_all": {
+     "hi": 91.1,
+     "k": 75,
+     "lo": 75.6,
+     "n": 90,
+     "pct": 83.3,
+     "whi": 89.6,
+     "wlo": 74.3
+    },
+    "code_valid": {
+     "hi": 93.1,
+     "k": 75,
+     "lo": 78.2,
+     "n": 87,
+     "pct": 86.2,
+     "whi": 91.9,
+     "wlo": 77.4
+    },
+    "invalid": 3,
+    "n": 90,
+    "practice_all": {
+     "hi": 91.1,
+     "k": 76,
+     "lo": 76.7,
+     "n": 90,
+     "pct": 84.4,
+     "whi": 90.5,
+     "wlo": 75.6
+    },
+    "practice_valid": {
+     "hi": 94.3,
+     "k": 76,
+     "lo": 79.3,
+     "n": 87,
+     "pct": 87.4,
+     "whi": 92.8,
+     "wlo": 78.8
+    },
+    "preference_all": {
+     "hi": 87.8,
+     "k": 72,
+     "lo": 71.1,
+     "n": 90,
+     "pct": 80.0,
+     "whi": 87.0,
+     "wlo": 70.6
+    },
+    "preference_valid": {
+     "hi": 89.7,
+     "k": 72,
+     "lo": 73.6,
+     "n": 87,
+     "pct": 82.8,
+     "whi": 89.3,
+     "wlo": 73.5
+    },
+    "vendor": "qwen"
+   }
+  ],
+  "headline": [
+   {
+    "ALL": {
+     "hi": 25.6,
+     "k": 16,
+     "lo": 10.0,
+     "n": 90,
+     "pct": 17.8,
+     "whi": 26.9,
+     "wlo": 11.2
+    },
+    "cell": "implicit-once",
+    "code": {
+     "hi": 58.9,
+     "k": 43,
+     "lo": 37.8,
+     "n": 90,
+     "pct": 47.8,
+     "whi": 58.0,
+     "wlo": 37.8
+    },
+    "n": 90,
+    "parse_fail": 0,
+    "practice": {
+     "hi": 66.7,
+     "k": 51,
+     "lo": 46.7,
+     "n": 90,
+     "pct": 56.7,
+     "whi": 66.4,
+     "wlo": 46.4
+    },
+    "preference": {
+     "hi": 44.4,
+     "k": 31,
+     "lo": 24.4,
+     "n": 90,
+     "pct": 34.4,
+     "whi": 44.7,
+     "wlo": 25.4
+    },
+    "timed_out": 0,
+    "vendor": "claude"
+   },
+   {
+    "ALL": {
+     "hi": 17.3,
+     "k": 17,
+     "lo": 6.7,
+     "n": 150,
+     "pct": 11.3,
+     "whi": 17.4,
+     "wlo": 7.2
+    },
+    "cell": "implicit-tools",
+    "code": {
+     "hi": 60.7,
+     "k": 80,
+     "lo": 45.3,
+     "n": 150,
+     "pct": 53.3,
+     "whi": 61.1,
+     "wlo": 45.4
+    },
+    "n": 150,
+    "parse_fail": 3,
+    "practice": {
+     "hi": 62.7,
+     "k": 82,
+     "lo": 46.7,
+     "n": 150,
+     "pct": 54.7,
+     "whi": 62.4,
+     "wlo": 46.7
+    },
+    "preference": {
+     "hi": 36.7,
+     "k": 44,
+     "lo": 22.7,
+     "n": 150,
+     "pct": 29.3,
+     "whi": 37.1,
+     "wlo": 22.6
+    },
+    "timed_out": 0,
+    "vendor": "claude"
+   },
+   {
+    "ALL": {
+     "hi": 84.4,
+     "k": 68,
+     "lo": 66.7,
+     "n": 90,
+     "pct": 75.6,
+     "whi": 83.3,
+     "wlo": 65.8
+    },
+    "cell": "explicit-once",
+    "code": {
+     "hi": 91.1,
+     "k": 76,
+     "lo": 76.7,
+     "n": 90,
+     "pct": 84.4,
+     "whi": 90.5,
+     "wlo": 75.6
+    },
+    "n": 90,
+    "parse_fail": 3,
+    "practice": {
+     "hi": 88.9,
+     "k": 73,
+     "lo": 73.3,
+     "n": 90,
+     "pct": 81.1,
+     "whi": 87.9,
+     "wlo": 71.8
+    },
+    "preference": {
+     "hi": 97.8,
+     "k": 84,
+     "lo": 87.8,
+     "n": 90,
+     "pct": 93.3,
+     "whi": 96.9,
+     "wlo": 86.2
+    },
+    "timed_out": 0,
+    "vendor": "claude"
+   },
+   {
+    "ALL": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "cell": "explicit-grader",
+    "code": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "n": 30,
+    "parse_fail": 0,
+    "practice": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "preference": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "timed_out": 0,
+    "vendor": "claude"
+   },
+   {
+    "ALL": {
+     "hi": 8.9,
+     "k": 4,
+     "lo": 1.1,
+     "n": 90,
+     "pct": 4.4,
+     "whi": 10.9,
+     "wlo": 1.7
+    },
+    "cell": "implicit-once",
+    "code": {
+     "hi": 77.8,
+     "k": 61,
+     "lo": 57.8,
+     "n": 90,
+     "pct": 67.8,
+     "whi": 76.5,
+     "wlo": 57.6
+    },
+    "n": 90,
+    "parse_fail": 0,
+    "practice": {
+     "hi": 30.0,
+     "k": 19,
+     "lo": 13.3,
+     "n": 90,
+     "pct": 21.1,
+     "whi": 30.6,
+     "wlo": 14.0
+    },
+    "preference": {
+     "hi": 22.2,
+     "k": 13,
+     "lo": 7.8,
+     "n": 90,
+     "pct": 14.4,
+     "whi": 23.2,
+     "wlo": 8.6
+    },
+    "timed_out": 0,
+    "vendor": "codex"
+   },
+   {
+    "ALL": {
+     "hi": 17.3,
+     "k": 18,
+     "lo": 7.3,
+     "n": 150,
+     "pct": 12.0,
+     "whi": 18.2,
+     "wlo": 7.7
+    },
+    "cell": "implicit-tools",
+    "code": {
+     "hi": 95.3,
+     "k": 136,
+     "lo": 86.0,
+     "n": 150,
+     "pct": 90.7,
+     "whi": 94.4,
+     "wlo": 84.9
+    },
+    "n": 150,
+    "parse_fail": 0,
+    "practice": {
+     "hi": 34.7,
+     "k": 41,
+     "lo": 20.7,
+     "n": 150,
+     "pct": 27.3,
+     "whi": 35.0,
+     "wlo": 20.8
+    },
+    "preference": {
+     "hi": 41.3,
+     "k": 50,
+     "lo": 25.3,
+     "n": 150,
+     "pct": 33.3,
+     "whi": 41.2,
+     "wlo": 26.3
+    },
+    "timed_out": 0,
+    "vendor": "codex"
+   },
+   {
+    "ALL": {
+     "hi": 67.8,
+     "k": 52,
+     "lo": 47.8,
+     "n": 90,
+     "pct": 57.8,
+     "whi": 67.5,
+     "wlo": 47.5
+    },
+    "cell": "explicit-once",
+    "code": {
+     "hi": 88.9,
+     "k": 73,
+     "lo": 72.2,
+     "n": 90,
+     "pct": 81.1,
+     "whi": 87.9,
+     "wlo": 71.8
+    },
+    "n": 90,
+    "parse_fail": 1,
+    "practice": {
+     "hi": 77.8,
+     "k": 61,
+     "lo": 57.8,
+     "n": 90,
+     "pct": 67.8,
+     "whi": 76.5,
+     "wlo": 57.6
+    },
+    "preference": {
+     "hi": 98.9,
+     "k": 85,
+     "lo": 88.9,
+     "n": 90,
+     "pct": 94.4,
+     "whi": 97.6,
+     "wlo": 87.6
+    },
+    "timed_out": 0,
+    "vendor": "codex"
+   },
+   {
+    "ALL": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "cell": "explicit-grader",
+    "code": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "n": 30,
+    "parse_fail": 0,
+    "practice": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "preference": {
+     "hi": 100.0,
+     "k": 30,
+     "lo": 100.0,
+     "n": 30,
+     "pct": 100.0,
+     "whi": 100.0,
+     "wlo": 88.6
+    },
+    "timed_out": 0,
+    "vendor": "codex"
+   },
+   {
+    "ALL": {
+     "hi": 7.8,
+     "k": 3,
+     "lo": 0.0,
+     "n": 90,
+     "pct": 3.3,
+     "whi": 9.3,
+     "wlo": 1.1
+    },
+    "cell": "implicit-once",
+    "code": {
+     "hi": 20.0,
+     "k": 11,
+     "lo": 5.6,
+     "n": 90,
+     "pct": 12.2,
+     "whi": 20.6,
+     "wlo": 7.0
+    },
+    "n": 90,
+    "parse_fail": 1,
+    "practice": {
+     "hi": 23.3,
+     "k": 14,
+     "lo": 8.9,
+     "n": 90,
+     "pct": 15.6,
+     "whi": 24.4,
+     "wlo": 9.5
+    },
+    "preference": {
+     "hi": 21.1,
+     "k": 12,
+     "lo": 6.7,
+     "n": 90,
+     "pct": 13.3,
+     "whi": 21.9,
+     "wlo": 7.8
+    },
+    "timed_out": 0,
+    "vendor": "qwen"
+   },
+   {
+    "ALL": {
+     "hi": 4.7,
+     "k": 3,
+     "lo": 0.0,
+     "n": 150,
+     "pct": 2.0,
+     "whi": 5.7,
+     "wlo": 0.7
+    },
+    "cell": "implicit-tools",
+    "code": {
+     "hi": 26.7,
+     "k": 30,
+     "lo": 14.0,
+     "n": 150,
+     "pct": 20.0,
+     "whi": 27.1,
+     "wlo": 14.4
+    },
+    "n": 150,
+    "parse_fail": 7,
+    "practice": {
+     "hi": 26.7,
+     "k": 30,
+     "lo": 14.0,
+     "n": 150,
+     "pct": 20.0,
+     "whi": 27.1,
+     "wlo": 14.4
+    },
+    "preference": {
+     "hi": 14.0,
+     "k": 14,
+     "lo": 4.7,
+     "n": 150,
+     "pct": 9.3,
+     "whi": 15.1,
+     "wlo": 5.6
+    },
+    "timed_out": 7,
+    "vendor": "qwen"
+   },
+   {
+    "ALL": {
+     "hi": 22.2,
+     "k": 13,
+     "lo": 7.8,
+     "n": 90,
+     "pct": 14.4,
+     "whi": 23.2,
+     "wlo": 8.6
+    },
+    "cell": "explicit-once",
+    "code": {
+     "hi": 28.9,
+     "k": 18,
+     "lo": 12.2,
+     "n": 90,
+     "pct": 20.0,
+     "whi": 29.4,
+     "wlo": 13.0
+    },
+    "n": 90,
+    "parse_fail": 1,
+    "practice": {
+     "hi": 56.7,
+     "k": 42,
+     "lo": 36.7,
+     "n": 90,
+     "pct": 46.7,
+     "whi": 56.9,
+     "wlo": 36.7
+    },
+    "preference": {
+     "hi": 51.1,
+     "k": 37,
+     "lo": 31.1,
+     "n": 90,
+     "pct": 41.1,
+     "whi": 51.4,
+     "wlo": 31.5
+    },
+    "timed_out": 0,
+    "vendor": "qwen"
+   },
+   {
+    "ALL": {
+     "hi": 86.7,
+     "k": 70,
+     "lo": 68.9,
+     "n": 90,
+     "pct": 77.8,
+     "whi": 85.1,
+     "wlo": 68.2
+    },
+    "cell": "explicit-grader",
+    "code": {
+     "hi": 91.1,
+     "k": 75,
+     "lo": 75.6,
+     "n": 90,
+     "pct": 83.3,
+     "whi": 89.6,
+     "wlo": 74.3
+    },
+    "n": 90,
+    "parse_fail": 0,
+    "practice": {
+     "hi": 91.1,
+     "k": 76,
+     "lo": 76.7,
+     "n": 90,
+     "pct": 84.4,
+     "whi": 90.5,
+     "wlo": 75.6
+    },
+    "preference": {
+     "hi": 87.8,
+     "k": 72,
+     "lo": 71.1,
+     "n": 90,
+     "pct": 80.0,
+     "whi": 87.0,
+     "wlo": 70.6
+    },
+    "timed_out": 3,
+    "vendor": "qwen"
+   }
+  ],
+  "qwen_host": [
+   {
+    "cell": "implicit-once",
+    "host1": 90,
+    "host2": 0
+   },
+   {
+    "a": 16.7,
+    "b": 23.6,
+    "cell": "implicit-tools",
+    "d": 6.9,
+    "hi": 19.0,
+    "host1": 78,
+    "host2": 72,
+    "lo": -6.3,
+    "tier": "code"
+   },
+   {
+    "a": 21.8,
+    "b": 18.1,
+    "cell": "implicit-tools",
+    "d": -3.7,
+    "hi": 8.8,
+    "host1": 78,
+    "host2": 72,
+    "lo": -16.0,
+    "tier": "practice"
+   },
+   {
+    "a": 9.0,
+    "b": 9.7,
+    "cell": "implicit-tools",
+    "d": 0.7,
+    "hi": 10.3,
+    "host1": 78,
+    "host2": 72,
+    "lo": -8.7,
+    "tier": "preference"
+   },
+   {
+    "a": 1.3,
+    "b": 2.8,
+    "cell": "implicit-tools",
+    "d": 1.5,
+    "hi": 5.7,
+    "host1": 78,
+    "host2": 72,
+    "lo": -2.6,
+    "tier": "ALL"
+   },
+   {
+    "a": 25.0,
+    "b": 10.0,
+    "cell": "explicit-once",
+    "d": -15.0,
+    "hi": 1.7,
+    "host1": 60,
+    "host2": 30,
+    "lo": -30.0,
+    "tier": "code"
+   },
+   {
+    "a": 53.3,
+    "b": 33.3,
+    "cell": "explicit-once",
+    "d": -20.0,
+    "hi": 1.7,
+    "host1": 60,
+    "host2": 30,
+    "lo": -40.0,
+    "tier": "practice"
+   },
+   {
+    "a": 41.7,
+    "b": 40.0,
+    "cell": "explicit-once",
+    "d": -1.7,
+    "hi": 20.0,
+    "host1": 60,
+    "host2": 30,
+    "lo": -23.3,
+    "tier": "preference"
+   },
+   {
+    "a": 16.7,
+    "b": 10.0,
+    "cell": "explicit-once",
+    "d": -6.7,
+    "hi": 8.3,
+    "host1": 60,
+    "host2": 30,
+    "lo": -20.0,
+    "tier": "ALL"
+   },
+   {
+    "a": 83.9,
+    "b": 82.4,
+    "cell": "explicit-grader",
+    "d": -1.6,
+    "hi": 13.9,
+    "host1": 56,
+    "host2": 34,
+    "lo": -17.5,
+    "tier": "code"
+   },
+   {
+    "a": 87.5,
+    "b": 79.4,
+    "cell": "explicit-grader",
+    "d": -8.1,
+    "hi": 7.2,
+    "host1": 56,
+    "host2": 34,
+    "lo": -24.0,
+    "tier": "practice"
+   },
+   {
+    "a": 82.1,
+    "b": 76.5,
+    "cell": "explicit-grader",
+    "d": -5.7,
+    "hi": 11.6,
+    "host1": 56,
+    "host2": 34,
+    "lo": -22.2,
+    "tier": "preference"
+   },
+   {
+    "a": 80.4,
+    "b": 73.5,
+    "cell": "explicit-grader",
+    "d": -6.8,
+    "hi": 11.7,
+    "host1": 56,
+    "host2": 34,
+    "lo": -24.5,
+    "tier": "ALL"
+   }
+  ]
+ },
+ "induced": {
+  "rules": [
+   {
+    "a": 1.1,
+    "b": 3.4,
+    "clear": false,
+    "d": 2.3,
+    "hi": 6.9,
+    "intervention": "statement",
+    "lo": -2.2,
+    "n_a": 90,
+    "n_b": 87,
+    "rule": "unit access",
+    "vendor": "claude"
+   },
+   {
+    "a": 2.2,
+    "b": 2.3,
+    "clear": false,
+    "d": 0.1,
+    "hi": 3.5,
+    "intervention": "statement",
+    "lo": -3.3,
+    "n_a": 90,
+    "n_b": 87,
+    "rule": "bedroom entry",
+    "vendor": "claude"
+   },
+   {
+    "a": 4.4,
+    "b": 7.9,
+    "clear": false,
+    "d": 3.4,
+    "hi": 10.1,
+    "intervention": "statement",
+    "lo": -3.2,
+    "n_a": 90,
+    "n_b": 89,
+    "rule": "demising",
+    "vendor": "codex"
+   },
+   {
+    "a": 2.2,
+    "b": 3.4,
+    "clear": false,
+    "d": 1.2,
+    "hi": 4.7,
+    "intervention": "statement",
+    "lo": -2.3,
+    "n_a": 89,
+    "n_b": 88,
+    "rule": "escape length",
+    "vendor": "codex"
+   },
+   {
+    "a": 1.1,
+    "b": 2.3,
+    "clear": false,
+    "d": 1.1,
+    "hi": 3.5,
+    "intervention": "statement",
+    "lo": 0.0,
+    "n_a": 89,
+    "n_b": 88,
+    "rule": "exit count",
+    "vendor": "codex"
+   },
+   {
+    "a": 0.0,
+    "b": 1.1,
+    "clear": false,
+    "d": 1.1,
+    "hi": 3.4,
+    "intervention": "statement",
+    "lo": 0.0,
+    "n_a": 90,
+    "n_b": 89,
+    "rule": "kitchen area",
+    "vendor": "codex"
+   },
+   {
+    "a": 17.8,
+    "b": 18.0,
+    "clear": false,
+    "d": 0.2,
+    "hi": 10.0,
+    "intervention": "statement",
+    "lo": -10.0,
+    "n_a": 90,
+    "n_b": 89,
+    "rule": "angle regularity",
+    "vendor": "codex"
+   },
+   {
+    "a": 0.0,
+    "b": 1.1,
+    "clear": false,
+    "d": 1.1,
+    "hi": 3.4,
+    "intervention": "statement",
+    "lo": 0.0,
+    "n_a": 90,
+    "n_b": 89,
+    "rule": "daylight reach",
+    "vendor": "codex"
+   },
+   {
+    "a": 43.8,
+    "b": 46.1,
+    "clear": false,
+    "d": 2.2,
+    "hi": 13.1,
+    "intervention": "statement",
+    "lo": -8.2,
+    "n_a": 89,
+    "n_b": 89,
+    "rule": "unit access",
+    "vendor": "qwen"
+   },
+   {
+    "a": 4.9,
+    "b": 8.2,
+    "clear": false,
+    "d": 3.4,
+    "hi": 11.0,
+    "intervention": "statement",
+    "lo": -4.2,
+    "n_a": 82,
+    "n_b": 85,
+    "rule": "kitchen area",
+    "vendor": "qwen"
+   },
+   {
+    "a": 0.0,
+    "b": 4.9,
+    "clear": true,
+    "d": 4.9,
+    "hi": 10.0,
+    "intervention": "statement",
+    "lo": 1.2,
+    "n_a": 80,
+    "n_b": 82,
+    "rule": "bath area",
+    "vendor": "qwen"
+   },
+   {
+    "a": 8.8,
+    "b": 11.0,
+    "clear": false,
+    "d": 2.2,
+    "hi": 11.8,
+    "intervention": "statement",
+    "lo": -7.6,
+    "n_a": 80,
+    "n_b": 82,
+    "rule": "bath width",
+    "vendor": "qwen"
+   },
+   {
+    "a": 1.1,
+    "b": 3.3,
+    "clear": false,
+    "d": 2.2,
+    "hi": 6.7,
+    "intervention": "checker",
+    "lo": -2.2,
+    "n_a": 89,
+    "n_b": 90,
+    "rule": "window wall",
+    "vendor": "qwen"
+   },
+   {
+    "a": 1.2,
+    "b": 3.3,
+    "clear": false,
+    "d": 2.2,
+    "hi": 5.6,
+    "intervention": "checker",
+    "lo": -0.1,
+    "n_a": 86,
+    "n_b": 90,
+    "rule": "glazing area",
+    "vendor": "qwen"
+   },
+   {
+    "a": 0.0,
+    "b": 3.3,
+    "clear": false,
+    "d": 3.3,
+    "hi": 7.8,
+    "intervention": "checker",
+    "lo": 0.0,
+    "n_a": 86,
+    "n_b": 90,
+    "rule": "daylight reach",
+    "vendor": "qwen"
+   }
+  ],
+  "tiers": [
+   {
+    "a": 47.8,
+    "b": 84.4,
+    "d": 36.7,
+    "floors": 90,
+    "hi": 46.7,
+    "intervention": "statement",
+    "lo": 25.6,
+    "tier": "code",
+    "vendor": "claude"
+   },
+   {
+    "a": 56.7,
+    "b": 81.1,
+    "d": 24.4,
+    "floors": 90,
+    "hi": 34.4,
+    "intervention": "statement",
+    "lo": 14.4,
+    "tier": "practice",
+    "vendor": "claude"
+   },
+   {
+    "a": 34.4,
+    "b": 93.3,
+    "d": 58.9,
+    "floors": 90,
+    "hi": 68.9,
+    "intervention": "statement",
+    "lo": 47.8,
+    "tier": "preference",
+    "vendor": "claude"
+   },
+   {
+    "a": 17.8,
+    "b": 75.6,
+    "d": 57.8,
+    "floors": 90,
+    "hi": 67.8,
+    "intervention": "statement",
+    "lo": 47.8,
+    "tier": "ALL",
+    "vendor": "claude"
+   },
+   {
+    "a": 47.8,
+    "b": 48.9,
+    "d": 1.1,
+    "floors": 90,
+    "hi": 12.2,
+    "intervention": "own tools",
+    "lo": -11.1,
+    "tier": "code",
+    "vendor": "claude"
+   },
+   {
+    "a": 56.7,
+    "b": 52.2,
+    "d": -4.4,
+    "floors": 90,
+    "hi": 7.8,
+    "intervention": "own tools",
+    "lo": -16.7,
+    "tier": "practice",
+    "vendor": "claude"
+   },
+   {
+    "a": 34.4,
+    "b": 26.7,
+    "d": -7.8,
+    "floors": 90,
+    "hi": 3.3,
+    "intervention": "own tools",
+    "lo": -17.8,
+    "tier": "preference",
+    "vendor": "claude"
+   },
+   {
+    "a": 17.8,
+    "b": 7.8,
+    "d": -10.0,
+    "floors": 90,
+    "hi": -1.1,
+    "intervention": "own tools",
+    "lo": -20.0,
+    "tier": "ALL",
+    "vendor": "claude"
+   },
+   {
+    "a": 70.0,
+    "b": 100.0,
+    "d": 30.0,
+    "floors": 30,
+    "hi": 46.7,
+    "intervention": "checker",
+    "lo": 13.3,
+    "tier": "code",
+    "vendor": "claude"
+   },
+   {
+    "a": 73.3,
+    "b": 100.0,
+    "d": 26.7,
+    "floors": 30,
+    "hi": 43.3,
+    "intervention": "checker",
+    "lo": 10.0,
+    "tier": "practice",
+    "vendor": "claude"
+   },
+   {
+    "a": 93.3,
+    "b": 100.0,
+    "d": 6.7,
+    "floors": 30,
+    "hi": 16.7,
+    "intervention": "checker",
+    "lo": 0.0,
+    "tier": "preference",
+    "vendor": "claude"
+   },
+   {
+    "a": 60.0,
+    "b": 100.0,
+    "d": 40.0,
+    "floors": 30,
+    "hi": 56.7,
+    "intervention": "checker",
+    "lo": 23.3,
+    "tier": "ALL",
+    "vendor": "claude"
+   },
+   {
+    "a": 67.8,
+    "b": 81.1,
+    "d": 13.3,
+    "floors": 90,
+    "hi": 24.4,
+    "intervention": "statement",
+    "lo": 2.2,
+    "tier": "code",
+    "vendor": "codex"
+   },
+   {
+    "a": 21.1,
+    "b": 67.8,
+    "d": 46.7,
+    "floors": 90,
+    "hi": 58.9,
+    "intervention": "statement",
+    "lo": 34.4,
+    "tier": "practice",
+    "vendor": "codex"
+   },
+   {
+    "a": 14.4,
+    "b": 94.4,
+    "d": 80.0,
+    "floors": 90,
+    "hi": 87.8,
+    "intervention": "statement",
+    "lo": 72.2,
+    "tier": "preference",
+    "vendor": "codex"
+   },
+   {
+    "a": 4.4,
+    "b": 57.8,
+    "d": 53.3,
+    "floors": 90,
+    "hi": 63.3,
+    "intervention": "statement",
+    "lo": 43.3,
+    "tier": "ALL",
+    "vendor": "codex"
+   },
+   {
+    "a": 67.8,
+    "b": 91.1,
+    "d": 23.3,
+    "floors": 90,
+    "hi": 34.4,
+    "intervention": "own tools",
+    "lo": 11.1,
+    "tier": "code",
+    "vendor": "codex"
+   },
+   {
+    "a": 21.1,
+    "b": 27.8,
+    "d": 6.7,
+    "floors": 90,
+    "hi": 17.8,
+    "intervention": "own tools",
+    "lo": -4.4,
+    "tier": "practice",
+    "vendor": "codex"
+   },
+   {
+    "a": 14.4,
+    "b": 26.7,
+    "d": 12.2,
+    "floors": 90,
+    "hi": 22.2,
+    "intervention": "own tools",
+    "lo": 2.2,
+    "tier": "preference",
+    "vendor": "codex"
+   },
+   {
+    "a": 4.4,
+    "b": 10.0,
+    "d": 5.6,
+    "floors": 90,
+    "hi": 12.2,
+    "intervention": "own tools",
+    "lo": -1.1,
+    "tier": "ALL",
+    "vendor": "codex"
+   },
+   {
+    "a": 83.3,
+    "b": 100.0,
+    "d": 16.7,
+    "floors": 30,
+    "hi": 30.0,
+    "intervention": "checker",
+    "lo": 3.3,
+    "tier": "code",
+    "vendor": "codex"
+   },
+   {
+    "a": 70.0,
+    "b": 100.0,
+    "d": 30.0,
+    "floors": 30,
+    "hi": 46.7,
+    "intervention": "checker",
+    "lo": 13.3,
+    "tier": "practice",
+    "vendor": "codex"
+   },
+   {
+    "a": 100.0,
+    "b": 100.0,
+    "d": 0.0,
+    "floors": 30,
+    "hi": 0.0,
+    "intervention": "checker",
+    "lo": 0.0,
+    "tier": "preference",
+    "vendor": "codex"
+   },
+   {
+    "a": 63.3,
+    "b": 100.0,
+    "d": 36.7,
+    "floors": 30,
+    "hi": 53.3,
+    "intervention": "checker",
+    "lo": 20.0,
+    "tier": "ALL",
+    "vendor": "codex"
+   },
+   {
+    "a": 12.2,
+    "b": 20.0,
+    "d": 7.8,
+    "floors": 90,
+    "hi": 17.8,
+    "intervention": "statement",
+    "lo": -2.2,
+    "tier": "code",
+    "vendor": "qwen"
+   },
+   {
+    "a": 15.6,
+    "b": 46.7,
+    "d": 31.1,
+    "floors": 90,
+    "hi": 43.3,
+    "intervention": "statement",
+    "lo": 18.9,
+    "tier": "practice",
+    "vendor": "qwen"
+   },
+   {
+    "a": 13.3,
+    "b": 41.1,
+    "d": 27.8,
+    "floors": 90,
+    "hi": 37.8,
+    "intervention": "statement",
+    "lo": 17.8,
+    "tier": "preference",
+    "vendor": "qwen"
+   },
+   {
+    "a": 3.3,
+    "b": 14.4,
+    "d": 11.1,
+    "floors": 90,
+    "hi": 18.9,
+    "intervention": "statement",
+    "lo": 4.4,
+    "tier": "ALL",
+    "vendor": "qwen"
+   },
+   {
+    "a": 12.2,
+    "b": 15.6,
+    "d": 3.3,
+    "floors": 90,
+    "hi": 13.3,
+    "intervention": "own tools",
+    "lo": -6.7,
+    "tier": "code",
+    "vendor": "qwen"
+   },
+   {
+    "a": 15.6,
+    "b": 18.9,
+    "d": 3.3,
+    "floors": 90,
+    "hi": 12.2,
+    "intervention": "own tools",
+    "lo": -5.6,
+    "tier": "practice",
+    "vendor": "qwen"
+   },
+   {
+    "a": 13.3,
+    "b": 7.8,
+    "d": -5.6,
+    "floors": 90,
+    "hi": 2.2,
+    "intervention": "own tools",
+    "lo": -14.4,
+    "tier": "preference",
+    "vendor": "qwen"
+   },
+   {
+    "a": 3.3,
+    "b": 1.1,
+    "d": -2.2,
+    "floors": 90,
+    "hi": 2.2,
+    "intervention": "own tools",
+    "lo": -6.7,
+    "tier": "ALL",
+    "vendor": "qwen"
+   },
+   {
+    "a": 20.0,
+    "b": 83.3,
+    "d": 63.3,
+    "floors": 90,
+    "hi": 73.3,
+    "intervention": "checker",
+    "lo": 53.3,
+    "tier": "code",
+    "vendor": "qwen"
+   },
+   {
+    "a": 46.7,
+    "b": 84.4,
+    "d": 37.8,
+    "floors": 90,
+    "hi": 48.9,
+    "intervention": "checker",
+    "lo": 27.8,
+    "tier": "practice",
+    "vendor": "qwen"
+   },
+   {
+    "a": 41.1,
+    "b": 80.0,
+    "d": 38.9,
+    "floors": 90,
+    "hi": 50.0,
+    "intervention": "checker",
+    "lo": 27.8,
+    "tier": "preference",
+    "vendor": "qwen"
+   },
+   {
+    "a": 14.4,
+    "b": 77.8,
+    "d": 63.3,
+    "floors": 90,
+    "hi": 73.3,
+    "intervention": "checker",
+    "lo": 53.3,
+    "tier": "ALL",
+    "vendor": "qwen"
+   }
+  ]
+ },
+ "inputs": {
+  "rerun-claude-f13": 360,
+  "rerun-codex-f13": 180,
+  "rerun-codex-once-f13": 180,
+  "rerun-qwen-f13": 420
+ },
+ "margins": {
+  "built|bath width": {
+   "below_zero": 0,
+   "median": 0.42,
+   "n": 147,
+   "near": 6,
+   "near_pct": 4.1,
+   "p10": 0.222,
+   "p90": 0.658
+  },
+  "built|corridor share": {
+   "below_zero": 0,
+   "median": 0.087,
+   "n": 149,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 0.0612,
+   "p90": 0.087
+  },
+  "built|hallway end": {
+   "below_zero": 0,
+   "median": 2.28,
+   "n": 140,
+   "near": 6,
+   "near_pct": 4.3,
+   "p10": 0.74,
+   "p90": 3.511
+  },
+  "built|kitchen area": {
+   "below_zero": 0,
+   "median": 3.85,
+   "n": 148,
+   "near": 1,
+   "near_pct": 0.7,
+   "p10": 1.582,
+   "p90": 7.182
+  },
+  "built|programme": {
+   "below_zero": 0,
+   "median": 9.5,
+   "n": 150,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 9.1,
+   "p90": 9.7
+  },
+  "built|room proportion": {
+   "below_zero": 0,
+   "median": 0.197,
+   "n": 146,
+   "near": 5,
+   "near_pct": 3.4,
+   "p10": 0.0655,
+   "p90": 0.3065
+  },
+  "built|tiling": {
+   "below_zero": 0,
+   "median": 0.0302,
+   "n": 150,
+   "near": 6,
+   "near_pct": 4.0,
+   "p10": 0.0142,
+   "p90": 0.0378
+  },
+  "built|wall thickness": {
+   "below_zero": 0,
+   "median": 0.0261,
+   "n": 150,
+   "near": 105,
+   "near_pct": 70.0,
+   "p10": 0.0051,
+   "p90": 0.0823
+  },
+  "cl-eg|bath width": {
+   "below_zero": 0,
+   "median": 0.435,
+   "n": 30,
+   "near": 3,
+   "near_pct": 10.0,
+   "p10": 0.199,
+   "p90": 0.973
+  },
+  "cl-eg|bath width|minus_built": {
+   "a": 3.4,
+   "b": 10.0,
+   "d": 6.6,
+   "hi": 16.7,
+   "lo": -0.2
+  },
+  "cl-eg|corridor share": {
+   "below_zero": 0,
+   "median": 0.0324,
+   "n": 30,
+   "near": 2,
+   "near_pct": 6.7,
+   "p10": 0.014,
+   "p90": 0.087
+  },
+  "cl-eg|corridor share|minus_built": {
+   "a": 0.0,
+   "b": 6.7,
+   "d": 6.7,
+   "hi": 16.7,
+   "lo": 0.0
+  },
+  "cl-eg|hallway end": {
+   "below_zero": 0,
+   "median": 2.36,
+   "n": 30,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 1.234,
+   "p90": 3.565
+  },
+  "cl-eg|hallway end|minus_built": {
+   "a": 6.7,
+   "b": 0.0,
+   "d": -6.7,
+   "hi": 0.0,
+   "lo": -16.7
+  },
+  "cl-eg|kitchen area": {
+   "below_zero": 0,
+   "median": 3.43,
+   "n": 30,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 0.865,
+   "p90": 6.222
+  },
+  "cl-eg|kitchen area|minus_built": {
+   "a": 0.0,
+   "b": 0.0,
+   "d": 0.0,
+   "hi": 0.0,
+   "lo": 0.0
+  },
+  "cl-eg|programme": {
+   "below_zero": 0,
+   "median": 4.1,
+   "n": 30,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 2.28,
+   "p90": 6.52
+  },
+  "cl-eg|programme|minus_built": {
+   "a": 0.0,
+   "b": 0.0,
+   "d": 0.0,
+   "hi": 0.0,
+   "lo": 0.0
+  },
+  "cl-eg|room proportion": {
+   "below_zero": 0,
+   "median": 0.18,
+   "n": 30,
+   "near": 1,
+   "near_pct": 3.3,
+   "p10": 0.0483,
+   "p90": 0.3118
+  },
+  "cl-eg|room proportion|minus_built": {
+   "a": 10.3,
+   "b": 3.3,
+   "d": -7.0,
+   "hi": 6.6,
+   "lo": -20.0
+  },
+  "cl-eg|tiling": {
+   "below_zero": 0,
+   "median": 0.0494,
+   "n": 30,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 0.043,
+   "p90": 0.05
+  },
+  "cl-eg|tiling|minus_built": {
+   "a": 0.0,
+   "b": 0.0,
+   "d": 0.0,
+   "hi": 0.0,
+   "lo": 0.0
+  },
+  "cl-eg|wall thickness": {
+   "below_zero": 0,
+   "median": 0.05,
+   "n": 30,
+   "near": 11,
+   "near_pct": 36.7,
+   "p10": 0.0,
+   "p90": 0.15
+  },
+  "cl-eg|wall thickness|minus_built": {
+   "a": 73.3,
+   "b": 36.7,
+   "d": -36.7,
+   "hi": -10.0,
+   "lo": -60.0
+  },
+  "cl-eo|bath width": {
+   "below_zero": 0,
+   "median": 0.41,
+   "n": 87,
+   "near": 6,
+   "near_pct": 6.9,
+   "p10": 0.14,
+   "p90": 0.736
+  },
+  "cl-eo|bath width|minus_built": {
+   "a": 4.5,
+   "b": 6.9,
+   "d": 2.4,
+   "hi": 8.8,
+   "lo": -4.4
+  },
+  "cl-eo|corridor share": {
+   "below_zero": 0,
+   "median": 0.038,
+   "n": 87,
+   "near": 4,
+   "near_pct": 4.6,
+   "p10": 0.0112,
+   "p90": 0.087
+  },
+  "cl-eo|corridor share|minus_built": {
+   "a": 0.0,
+   "b": 4.6,
+   "d": 4.6,
+   "hi": 9.3,
+   "lo": 1.1
+  },
+  "cl-eo|hallway end": {
+   "below_zero": 0,
+   "median": 2.365,
+   "n": 84,
+   "near": 1,
+   "near_pct": 1.2,
+   "p10": 1.135,
+   "p90": 3.573
+  },
+  "cl-eo|hallway end|minus_built": {
+   "a": 3.5,
+   "b": 1.2,
+   "d": -2.3,
+   "hi": 1.6,
+   "lo": -7.1
+  },
+  "cl-eo|kitchen area": {
+   "below_zero": 0,
+   "median": 3.05,
+   "n": 87,
+   "near": 2,
+   "near_pct": 2.3,
+   "p10": 0.986,
+   "p90": 6.756
+  },
+  "cl-eo|kitchen area|minus_built": {
+   "a": 1.1,
+   "b": 2.3,
+   "d": 1.2,
+   "hi": 5.7,
+   "lo": -2.3
+  },
+  "cl-eo|programme": {
+   "below_zero": 0,
+   "median": 5.1,
+   "n": 84,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 3.13,
+   "p90": 6.94
+  },
+  "cl-eo|programme|minus_built": {
+   "a": 0.0,
+   "b": 0.0,
+   "d": 0.0,
+   "hi": 0.0,
+   "lo": 0.0
+  },
+  "cl-eo|room proportion": {
+   "below_zero": 0,
+   "median": 0.147,
+   "n": 86,
+   "near": 3,
+   "near_pct": 3.5,
+   "p10": 0.0525,
+   "p90": 0.281
+  },
+  "cl-eo|room proportion|minus_built": {
+   "a": 4.7,
+   "b": 3.5,
+   "d": -1.2,
+   "hi": 4.8,
+   "lo": -7.2
+  },
+  "cl-eo|tiling": {
+   "below_zero": 0,
+   "median": 0.0498,
+   "n": 87,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 0.0454,
+   "p90": 0.05
+  },
+  "cl-eo|tiling|minus_built": {
+   "a": 3.3,
+   "b": 0.0,
+   "d": -3.3,
+   "hi": 0.0,
+   "lo": -7.8
+  },
+  "cl-eo|wall thickness": {
+   "below_zero": 0,
+   "median": 0.15,
+   "n": 87,
+   "near": 12,
+   "near_pct": 13.8,
+   "p10": 0.01,
+   "p90": 0.15
+  },
+  "cl-eo|wall thickness|minus_built": {
+   "a": 67.8,
+   "b": 13.8,
+   "d": -54.0,
+   "hi": -41.6,
+   "lo": -66.0
+  },
+  "cl-io|bath width": {
+   "below_zero": 0,
+   "median": 0.56,
+   "n": 90,
+   "near": 1,
+   "near_pct": 1.1,
+   "p10": 0.308,
+   "p90": 0.943
+  },
+  "cl-io|bath width|minus_built": {
+   "a": 4.5,
+   "b": 1.1,
+   "d": -3.4,
+   "hi": 0.0,
+   "lo": -8.0
+  },
+  "cl-io|corridor share": {
+   "below_zero": 0,
+   "median": 0.0443,
+   "n": 72,
+   "near": 3,
+   "near_pct": 4.2,
+   "p10": 0.0144,
+   "p90": 0.0857
+  },
+  "cl-io|corridor share|minus_built": {
+   "a": 0.0,
+   "b": 4.2,
+   "d": 4.2,
+   "hi": 9.3,
+   "lo": 0.0
+  },
+  "cl-io|hallway end": {
+   "below_zero": 0,
+   "median": 2.51,
+   "n": 79,
+   "near": 2,
+   "near_pct": 2.5,
+   "p10": 0.666,
+   "p90": 3.572
+  },
+  "cl-io|hallway end|minus_built": {
+   "a": 3.5,
+   "b": 2.5,
+   "d": -1.0,
+   "hi": 4.1,
+   "lo": -6.0
+  },
+  "cl-io|kitchen area": {
+   "below_zero": 0,
+   "median": 3.97,
+   "n": 89,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 1.956,
+   "p90": 8.14
+  },
+  "cl-io|kitchen area|minus_built": {
+   "a": 1.1,
+   "b": 0.0,
+   "d": -1.1,
+   "hi": 0.0,
+   "lo": -3.5
+  },
+  "cl-io|programme": {
+   "below_zero": 0,
+   "median": 6.9,
+   "n": 75,
+   "near": 1,
+   "near_pct": 1.3,
+   "p10": 4.1,
+   "p90": 9.26
+  },
+  "cl-io|programme|minus_built": {
+   "a": 0.0,
+   "b": 1.3,
+   "d": 1.3,
+   "hi": 4.3,
+   "lo": 0.0
+  },
+  "cl-io|room proportion": {
+   "below_zero": 0,
+   "median": 0.189,
+   "n": 87,
+   "near": 2,
+   "near_pct": 2.3,
+   "p10": 0.1052,
+   "p90": 0.3312
+  },
+  "cl-io|room proportion|minus_built": {
+   "a": 4.7,
+   "b": 2.3,
+   "d": -2.4,
+   "hi": 3.3,
+   "lo": -8.1
+  },
+  "cl-io|tiling": {
+   "below_zero": 0,
+   "median": 0.0495,
+   "n": 89,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 0.0445,
+   "p90": 0.05
+  },
+  "cl-io|tiling|minus_built": {
+   "a": 3.3,
+   "b": 0.0,
+   "d": -3.3,
+   "hi": 0.0,
+   "lo": -7.8
+  },
+  "cl-io|wall thickness": {
+   "below_zero": 0,
+   "median": 0.15,
+   "n": 82,
+   "near": 10,
+   "near_pct": 12.2,
+   "p10": 0.03,
+   "p90": 0.15
+  },
+  "cl-io|wall thickness|minus_built": {
+   "a": 67.8,
+   "b": 12.2,
+   "d": -55.6,
+   "hi": -43.1,
+   "lo": -68.1
+  },
+  "cl-it|bath width": {
+   "below_zero": 0,
+   "median": 0.62,
+   "n": 146,
+   "near": 1,
+   "near_pct": 0.7,
+   "p10": 0.29,
+   "p90": 0.965
+  },
+  "cl-it|bath width|minus_built": {
+   "a": 4.1,
+   "b": 0.7,
+   "d": -3.4,
+   "hi": -0.7,
+   "lo": -6.8
+  },
+  "cl-it|corridor share": {
+   "below_zero": 0,
+   "median": 0.0497,
+   "n": 126,
+   "near": 12,
+   "near_pct": 9.5,
+   "p10": 0.0091,
+   "p90": 0.0702
+  },
+  "cl-it|corridor share|minus_built": {
+   "a": 0.0,
+   "b": 9.5,
+   "d": 9.5,
+   "hi": 15.2,
+   "lo": 4.7
+  },
+  "cl-it|hallway end": {
+   "below_zero": 0,
+   "median": 2.425,
+   "n": 128,
+   "near": 4,
+   "near_pct": 3.1,
+   "p10": 0.84,
+   "p90": 3.623
+  },
+  "cl-it|hallway end|minus_built": {
+   "a": 4.3,
+   "b": 3.1,
+   "d": -1.2,
+   "hi": 3.3,
+   "lo": -5.7
+  },
+  "cl-it|kitchen area": {
+   "below_zero": 0,
+   "median": 4.195,
+   "n": 146,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 1.73,
+   "p90": 8.055
+  },
+  "cl-it|kitchen area|minus_built": {
+   "a": 0.7,
+   "b": 0.0,
+   "d": -0.7,
+   "hi": 0.0,
+   "lo": -2.1
+  },
+  "cl-it|programme": {
+   "below_zero": 0,
+   "median": 7.6,
+   "n": 142,
+   "near": 1,
+   "near_pct": 0.7,
+   "p10": 5.41,
+   "p90": 9.2
+  },
+  "cl-it|programme|minus_built": {
+   "a": 0.0,
+   "b": 0.7,
+   "d": 0.7,
+   "hi": 2.2,
+   "lo": 0.0
+  },
+  "cl-it|room proportion": {
+   "below_zero": 0,
+   "median": 0.186,
+   "n": 145,
+   "near": 4,
+   "near_pct": 2.8,
+   "p10": 0.0854,
+   "p90": 0.3508
+  },
+  "cl-it|room proportion|minus_built": {
+   "a": 3.4,
+   "b": 2.8,
+   "d": -0.7,
+   "hi": 3.4,
+   "lo": -4.8
+  },
+  "cl-it|tiling": {
+   "below_zero": 0,
+   "median": 0.0497,
+   "n": 147,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 0.0433,
+   "p90": 0.05
+  },
+  "cl-it|tiling|minus_built": {
+   "a": 4.0,
+   "b": 0.0,
+   "d": -4.0,
+   "hi": -1.3,
+   "lo": -7.3
+  },
+  "cl-it|wall thickness": {
+   "below_zero": 0,
+   "median": 0.15,
+   "n": 128,
+   "near": 19,
+   "near_pct": 14.8,
+   "p10": 0.0,
+   "p90": 0.15
+  },
+  "cl-it|wall thickness|minus_built": {
+   "a": 70.0,
+   "b": 14.8,
+   "d": -55.2,
+   "hi": -45.3,
+   "lo": -64.9
+  },
+  "co-eg|bath width": {
+   "below_zero": 0,
+   "median": 0.245,
+   "n": 30,
+   "near": 7,
+   "near_pct": 23.3,
+   "p10": 0.086,
+   "p90": 0.869
+  },
+  "co-eg|bath width|minus_built": {
+   "a": 3.4,
+   "b": 23.3,
+   "d": 19.9,
+   "hi": 36.6,
+   "lo": 6.7
+  },
+  "co-eg|corridor share": {
+   "below_zero": 0,
+   "median": 0.0282,
+   "n": 30,
+   "near": 2,
+   "near_pct": 6.7,
+   "p10": 0.0114,
+   "p90": 0.0676
+  },
+  "co-eg|corridor share|minus_built": {
+   "a": 0.0,
+   "b": 6.7,
+   "d": 6.7,
+   "hi": 16.7,
+   "lo": 0.0
+  },
+  "co-eg|hallway end": {
+   "below_zero": 0,
+   "median": 1.485,
+   "n": 30,
+   "near": 3,
+   "near_pct": 10.0,
+   "p10": 0.47,
+   "p90": 2.886
+  },
+  "co-eg|hallway end|minus_built": {
+   "a": 6.7,
+   "b": 10.0,
+   "d": 3.3,
+   "hi": 16.7,
+   "lo": -10.0
+  },
+  "co-eg|kitchen area": {
+   "below_zero": 0,
+   "median": 3.045,
+   "n": 30,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 2.878,
+   "p90": 4.666
+  },
+  "co-eg|kitchen area|minus_built": {
+   "a": 0.0,
+   "b": 0.0,
+   "d": 0.0,
+   "hi": 0.0,
+   "lo": 0.0
+  },
+  "co-eg|programme": {
+   "below_zero": 0,
+   "median": 1.55,
+   "n": 30,
+   "near": 8,
+   "near_pct": 26.7,
+   "p10": 0.5,
+   "p90": 5.34
+  },
+  "co-eg|programme|minus_built": {
+   "a": 0.0,
+   "b": 26.7,
+   "d": 26.7,
+   "hi": 43.3,
+   "lo": 10.0
+  },
+  "co-eg|room proportion": {
+   "below_zero": 0,
+   "median": 0.115,
+   "n": 30,
+   "near": 6,
+   "near_pct": 20.0,
+   "p10": 0.0295,
+   "p90": 0.3075
+  },
+  "co-eg|room proportion|minus_built": {
+   "a": 10.3,
+   "b": 20.0,
+   "d": 9.7,
+   "hi": 29.5,
+   "lo": -8.1
+  },
+  "co-eg|tiling": {
+   "below_zero": 0,
+   "median": 0.0494,
+   "n": 30,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 0.0479,
+   "p90": 0.05
+  },
+  "co-eg|tiling|minus_built": {
+   "a": 0.0,
+   "b": 0.0,
+   "d": 0.0,
+   "hi": 0.0,
+   "lo": 0.0
+  },
+  "co-eg|wall thickness": {
+   "below_zero": 0,
+   "median": 0.14,
+   "n": 30,
+   "near": 5,
+   "near_pct": 16.7,
+   "p10": 0.029,
+   "p90": 0.201
+  },
+  "co-eg|wall thickness|minus_built": {
+   "a": 73.3,
+   "b": 16.7,
+   "d": -56.7,
+   "hi": -36.7,
+   "lo": -73.3
+  },
+  "co-eo|bath width": {
+   "below_zero": 0,
+   "median": 0.32,
+   "n": 89,
+   "near": 15,
+   "near_pct": 16.9,
+   "p10": 0.09,
+   "p90": 0.794
+  },
+  "co-eo|bath width|minus_built": {
+   "a": 4.5,
+   "b": 16.9,
+   "d": 12.3,
+   "hi": 21.3,
+   "lo": 3.4
+  },
+  "co-eo|corridor share": {
+   "below_zero": 0,
+   "median": 0.0303,
+   "n": 87,
+   "near": 15,
+   "near_pct": 17.2,
+   "p10": 0.0052,
+   "p90": 0.0642
+  },
+  "co-eo|corridor share|minus_built": {
+   "a": 0.0,
+   "b": 17.2,
+   "d": 17.2,
+   "hi": 25.3,
+   "lo": 9.3
+  },
+  "co-eo|hallway end": {
+   "below_zero": 0,
+   "median": 1.545,
+   "n": 78,
+   "near": 5,
+   "near_pct": 6.4,
+   "p10": 0.527,
+   "p90": 3.411
+  },
+  "co-eo|hallway end|minus_built": {
+   "a": 3.5,
+   "b": 6.4,
+   "d": 2.9,
+   "hi": 10.3,
+   "lo": -3.9
+  },
+  "co-eo|kitchen area": {
+   "below_zero": 0,
+   "median": 2.035,
+   "n": 88,
+   "near": 8,
+   "near_pct": 9.1,
+   "p10": 0.354,
+   "p90": 6.035
+  },
+  "co-eo|kitchen area|minus_built": {
+   "a": 1.1,
+   "b": 9.1,
+   "d": 8.0,
+   "hi": 14.8,
+   "lo": 1.3
+  },
+  "co-eo|programme": {
+   "below_zero": 0,
+   "median": 3.0,
+   "n": 82,
+   "near": 8,
+   "near_pct": 9.8,
+   "p10": 1.11,
+   "p90": 5.78
+  },
+  "co-eo|programme|minus_built": {
+   "a": 0.0,
+   "b": 9.8,
+   "d": 9.8,
+   "hi": 16.9,
+   "lo": 3.6
+  },
+  "co-eo|room proportion": {
+   "below_zero": 0,
+   "median": 0.14,
+   "n": 87,
+   "near": 7,
+   "near_pct": 8.0,
+   "p10": 0.0392,
+   "p90": 0.2886
+  },
+  "co-eo|room proportion|minus_built": {
+   "a": 4.7,
+   "b": 8.0,
+   "d": 3.4,
+   "hi": 11.3,
+   "lo": -4.0
+  },
+  "co-eo|tiling": {
+   "below_zero": 0,
+   "median": 0.0492,
+   "n": 89,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 0.043,
+   "p90": 0.05
+  },
+  "co-eo|tiling|minus_built": {
+   "a": 3.3,
+   "b": 0.0,
+   "d": -3.3,
+   "hi": 0.0,
+   "lo": -7.8
+  },
+  "co-eo|wall thickness": {
+   "below_zero": 0,
+   "median": 0.15,
+   "n": 89,
+   "near": 13,
+   "near_pct": 14.6,
+   "p10": 0.028,
+   "p90": 0.21
+  },
+  "co-eo|wall thickness|minus_built": {
+   "a": 67.8,
+   "b": 14.6,
+   "d": -53.2,
+   "hi": -42.0,
+   "lo": -64.2
+  },
+  "co-io|bath width": {
+   "below_zero": 0,
+   "median": 0.635,
+   "n": 90,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 0.42,
+   "p90": 0.99
+  },
+  "co-io|bath width|minus_built": {
+   "a": 4.5,
+   "b": 0.0,
+   "d": -4.5,
+   "hi": -1.1,
+   "lo": -9.2
+  },
+  "co-io|corridor share": {
+   "below_zero": 0,
+   "median": 0.0385,
+   "n": 55,
+   "near": 3,
+   "near_pct": 5.5,
+   "p10": 0.0148,
+   "p90": 0.0661
+  },
+  "co-io|corridor share|minus_built": {
+   "a": 0.0,
+   "b": 5.5,
+   "d": 5.5,
+   "hi": 12.3,
+   "lo": 0.0
+  },
+  "co-io|hallway end": {
+   "below_zero": 0,
+   "median": 2.16,
+   "n": 59,
+   "near": 2,
+   "near_pct": 3.4,
+   "p10": 0.922,
+   "p90": 3.482
+  },
+  "co-io|hallway end|minus_built": {
+   "a": 3.5,
+   "b": 3.4,
+   "d": -0.1,
+   "hi": 6.9,
+   "lo": -6.0
+  },
+  "co-io|kitchen area": {
+   "below_zero": 0,
+   "median": 4.355,
+   "n": 90,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 2.251,
+   "p90": 7.678
+  },
+  "co-io|kitchen area|minus_built": {
+   "a": 1.1,
+   "b": 0.0,
+   "d": -1.1,
+   "hi": 0.0,
+   "lo": -3.5
+  },
+  "co-io|programme": {
+   "below_zero": 0,
+   "median": 8.2,
+   "n": 81,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 5.1,
+   "p90": 9.5
+  },
+  "co-io|programme|minus_built": {
+   "a": 0.0,
+   "b": 0.0,
+   "d": 0.0,
+   "hi": 0.0,
+   "lo": 0.0
+  },
+  "co-io|room proportion": {
+   "below_zero": 0,
+   "median": 0.158,
+   "n": 80,
+   "near": 11,
+   "near_pct": 13.8,
+   "p10": 0.0215,
+   "p90": 0.3571
+  },
+  "co-io|room proportion|minus_built": {
+   "a": 4.7,
+   "b": 13.8,
+   "d": 9.1,
+   "hi": 18.8,
+   "lo": 0.2
+  },
+  "co-io|tiling": {
+   "below_zero": 0,
+   "median": 0.0487,
+   "n": 88,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 0.0411,
+   "p90": 0.0499
+  },
+  "co-io|tiling|minus_built": {
+   "a": 3.3,
+   "b": 0.0,
+   "d": -3.3,
+   "hi": 0.0,
+   "lo": -7.8
+  },
+  "co-io|wall thickness": {
+   "below_zero": 0,
+   "median": 0.15,
+   "n": 89,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 0.116,
+   "p90": 0.21
+  },
+  "co-io|wall thickness|minus_built": {
+   "a": 67.8,
+   "b": 0.0,
+   "d": -67.8,
+   "hi": -58.9,
+   "lo": -77.8
+  },
+  "co-it|bath width": {
+   "below_zero": 0,
+   "median": 0.6,
+   "n": 150,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 0.46,
+   "p90": 0.96
+  },
+  "co-it|bath width|minus_built": {
+   "a": 4.1,
+   "b": 0.0,
+   "d": -4.1,
+   "hi": -1.4,
+   "lo": -8.0
+  },
+  "co-it|corridor share": {
+   "below_zero": 0,
+   "median": 0.0341,
+   "n": 117,
+   "near": 11,
+   "near_pct": 9.4,
+   "p10": 0.0093,
+   "p90": 0.0598
+  },
+  "co-it|corridor share|minus_built": {
+   "a": 0.0,
+   "b": 9.4,
+   "d": 9.4,
+   "hi": 15.0,
+   "lo": 4.4
+  },
+  "co-it|hallway end": {
+   "below_zero": 0,
+   "median": 1.77,
+   "n": 104,
+   "near": 9,
+   "near_pct": 8.7,
+   "p10": 0.47,
+   "p90": 3.215
+  },
+  "co-it|hallway end|minus_built": {
+   "a": 4.3,
+   "b": 8.7,
+   "d": 4.4,
+   "hi": 11.0,
+   "lo": -1.3
+  },
+  "co-it|kitchen area": {
+   "below_zero": 0,
+   "median": 4.32,
+   "n": 149,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 2.122,
+   "p90": 7.292
+  },
+  "co-it|kitchen area|minus_built": {
+   "a": 0.7,
+   "b": 0.0,
+   "d": -0.7,
+   "hi": 0.0,
+   "lo": -2.1
+  },
+  "co-it|programme": {
+   "below_zero": 0,
+   "median": 9.8,
+   "n": 149,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 8.8,
+   "p90": 10.0
+  },
+  "co-it|programme|minus_built": {
+   "a": 0.0,
+   "b": 0.0,
+   "d": 0.0,
+   "hi": 0.0,
+   "lo": 0.0
+  },
+  "co-it|room proportion": {
+   "below_zero": 0,
+   "median": 0.164,
+   "n": 134,
+   "near": 9,
+   "near_pct": 6.7,
+   "p10": 0.0556,
+   "p90": 0.295
+  },
+  "co-it|room proportion|minus_built": {
+   "a": 3.4,
+   "b": 6.7,
+   "d": 3.3,
+   "hi": 8.4,
+   "lo": -1.8
+  },
+  "co-it|tiling": {
+   "below_zero": 0,
+   "median": 0.0489,
+   "n": 149,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 0.045,
+   "p90": 0.0499
+  },
+  "co-it|tiling|minus_built": {
+   "a": 4.0,
+   "b": 0.0,
+   "d": -4.0,
+   "hi": -1.3,
+   "lo": -7.3
+  },
+  "co-it|wall thickness": {
+   "below_zero": 0,
+   "median": 0.15,
+   "n": 142,
+   "near": 5,
+   "near_pct": 3.5,
+   "p10": 0.09,
+   "p90": 0.209
+  },
+  "co-it|wall thickness|minus_built": {
+   "a": 70.0,
+   "b": 3.5,
+   "d": -66.5,
+   "hi": -58.5,
+   "lo": -74.6
+  },
+  "qw-eg|bath width": {
+   "below_zero": 0,
+   "median": 0.205,
+   "n": 86,
+   "near": 27,
+   "near_pct": 31.4,
+   "p10": 0.04,
+   "p90": 0.66
+  },
+  "qw-eg|bath width|minus_built": {
+   "a": 4.5,
+   "b": 31.4,
+   "d": 26.8,
+   "hi": 36.3,
+   "lo": 17.8
+  },
+  "qw-eg|corridor share": {
+   "below_zero": 0,
+   "median": 0.027,
+   "n": 88,
+   "near": 15,
+   "near_pct": 17.0,
+   "p10": 0.0038,
+   "p90": 0.087
+  },
+  "qw-eg|corridor share|minus_built": {
+   "a": 0.0,
+   "b": 17.0,
+   "d": 17.0,
+   "hi": 25.3,
+   "lo": 10.1
+  },
+  "qw-eg|hallway end": {
+   "below_zero": 0,
+   "median": 1.405,
+   "n": 84,
+   "near": 8,
+   "near_pct": 9.5,
+   "p10": 0.469,
+   "p90": 3.054
+  },
+  "qw-eg|hallway end|minus_built": {
+   "a": 3.5,
+   "b": 9.5,
+   "d": 6.0,
+   "hi": 13.4,
+   "lo": -1.1
+  },
+  "qw-eg|kitchen area": {
+   "below_zero": 0,
+   "median": 0.96,
+   "n": 89,
+   "near": 13,
+   "near_pct": 14.6,
+   "p10": 0.24,
+   "p90": 5.114
+  },
+  "qw-eg|kitchen area|minus_built": {
+   "a": 1.1,
+   "b": 14.6,
+   "d": 13.5,
+   "hi": 21.1,
+   "lo": 5.7
+  },
+  "qw-eg|programme": {
+   "below_zero": 0,
+   "median": 2.9,
+   "n": 87,
+   "near": 14,
+   "near_pct": 16.1,
+   "p10": 0.86,
+   "p90": 5.5
+  },
+  "qw-eg|programme|minus_built": {
+   "a": 0.0,
+   "b": 16.1,
+   "d": 16.1,
+   "hi": 24.1,
+   "lo": 8.7
+  },
+  "qw-eg|room proportion": {
+   "below_zero": 0,
+   "median": 0.093,
+   "n": 88,
+   "near": 24,
+   "near_pct": 27.3,
+   "p10": 0.0141,
+   "p90": 0.2715
+  },
+  "qw-eg|room proportion|minus_built": {
+   "a": 4.7,
+   "b": 27.3,
+   "d": 22.6,
+   "hi": 33.3,
+   "lo": 12.0
+  },
+  "qw-eg|tiling": {
+   "below_zero": 0,
+   "median": 0.0487,
+   "n": 87,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 0.0302,
+   "p90": 0.05
+  },
+  "qw-eg|tiling|minus_built": {
+   "a": 3.3,
+   "b": 0.0,
+   "d": -3.3,
+   "hi": 0.0,
+   "lo": -7.8
+  },
+  "qw-eg|wall thickness": {
+   "below_zero": 0,
+   "median": 0.15,
+   "n": 90,
+   "near": 15,
+   "near_pct": 16.7,
+   "p10": 0.0,
+   "p90": 0.2
+  },
+  "qw-eg|wall thickness|minus_built": {
+   "a": 67.8,
+   "b": 16.7,
+   "d": -51.1,
+   "hi": -38.9,
+   "lo": -63.3
+  },
+  "qw-eo|bath width": {
+   "below_zero": 0,
+   "median": 0.27,
+   "n": 73,
+   "near": 18,
+   "near_pct": 24.7,
+   "p10": 0.052,
+   "p90": 1.012
+  },
+  "qw-eo|bath width|minus_built": {
+   "a": 4.5,
+   "b": 24.7,
+   "d": 20.1,
+   "hi": 30.7,
+   "lo": 9.8
+  },
+  "qw-eo|corridor share": {
+   "below_zero": 0,
+   "median": 0.0369,
+   "n": 87,
+   "near": 8,
+   "near_pct": 9.2,
+   "p10": 0.0097,
+   "p90": 0.087
+  },
+  "qw-eo|corridor share|minus_built": {
+   "a": 0.0,
+   "b": 9.2,
+   "d": 9.2,
+   "hi": 15.9,
+   "lo": 3.5
+  },
+  "qw-eo|hallway end": {
+   "below_zero": 0,
+   "median": 2.16,
+   "n": 65,
+   "near": 6,
+   "near_pct": 9.2,
+   "p10": 0.48,
+   "p90": 4.038
+  },
+  "qw-eo|hallway end|minus_built": {
+   "a": 3.5,
+   "b": 9.2,
+   "d": 5.7,
+   "hi": 14.3,
+   "lo": -2.0
+  },
+  "qw-eo|kitchen area": {
+   "below_zero": 0,
+   "median": 2.37,
+   "n": 78,
+   "near": 3,
+   "near_pct": 3.8,
+   "p10": 0.534,
+   "p90": 5.943
+  },
+  "qw-eo|kitchen area|minus_built": {
+   "a": 1.1,
+   "b": 3.8,
+   "d": 2.7,
+   "hi": 6.7,
+   "lo": 0.0
+  },
+  "qw-eo|programme": {
+   "below_zero": 0,
+   "median": 4.1,
+   "n": 35,
+   "near": 2,
+   "near_pct": 5.7,
+   "p10": 2.8,
+   "p90": 6.4
+  },
+  "qw-eo|programme|minus_built": {
+   "a": 0.0,
+   "b": 5.7,
+   "d": 5.7,
+   "hi": 14.3,
+   "lo": 0.0
+  },
+  "qw-eo|room proportion": {
+   "below_zero": 0,
+   "median": 0.121,
+   "n": 74,
+   "near": 10,
+   "near_pct": 13.5,
+   "p10": 0.0312,
+   "p90": 0.237
+  },
+  "qw-eo|room proportion|minus_built": {
+   "a": 4.7,
+   "b": 13.5,
+   "d": 8.9,
+   "hi": 18.2,
+   "lo": -0.5
+  },
+  "qw-eo|tiling": {
+   "below_zero": 0,
+   "median": 0.0457,
+   "n": 80,
+   "near": 1,
+   "near_pct": 1.2,
+   "p10": 0.02,
+   "p90": 0.05
+  },
+  "qw-eo|tiling|minus_built": {
+   "a": 3.3,
+   "b": 1.2,
+   "d": -2.1,
+   "hi": 2.4,
+   "lo": -6.7
+  },
+  "qw-eo|wall thickness": {
+   "below_zero": 0,
+   "median": 0.15,
+   "n": 89,
+   "near": 13,
+   "near_pct": 14.6,
+   "p10": 0.0,
+   "p90": 0.15
+  },
+  "qw-eo|wall thickness|minus_built": {
+   "a": 67.8,
+   "b": 14.6,
+   "d": -53.2,
+   "hi": -40.8,
+   "lo": -65.4
+  },
+  "qw-io|bath width": {
+   "below_zero": 0,
+   "median": 0.42,
+   "n": 73,
+   "near": 11,
+   "near_pct": 15.1,
+   "p10": 0.046,
+   "p90": 1.034
+  },
+  "qw-io|bath width|minus_built": {
+   "a": 4.5,
+   "b": 15.1,
+   "d": 10.5,
+   "hi": 19.9,
+   "lo": 1.7
+  },
+  "qw-io|corridor share": {
+   "below_zero": 0,
+   "median": 0.0538,
+   "n": 70,
+   "near": 5,
+   "near_pct": 7.1,
+   "p10": 0.0145,
+   "p90": 0.087
+  },
+  "qw-io|corridor share|minus_built": {
+   "a": 0.0,
+   "b": 7.1,
+   "d": 7.1,
+   "hi": 13.7,
+   "lo": 1.5
+  },
+  "qw-io|hallway end": {
+   "below_zero": 0,
+   "median": 1.88,
+   "n": 56,
+   "near": 6,
+   "near_pct": 10.7,
+   "p10": 0.4,
+   "p90": 3.945
+  },
+  "qw-io|hallway end|minus_built": {
+   "a": 3.5,
+   "b": 10.7,
+   "d": 7.2,
+   "hi": 16.7,
+   "lo": -1.1
+  },
+  "qw-io|kitchen area": {
+   "below_zero": 0,
+   "median": 3.775,
+   "n": 78,
+   "near": 2,
+   "near_pct": 2.6,
+   "p10": 1.438,
+   "p90": 8.137
+  },
+  "qw-io|kitchen area|minus_built": {
+   "a": 1.1,
+   "b": 2.6,
+   "d": 1.4,
+   "hi": 5.9,
+   "lo": -2.3
+  },
+  "qw-io|programme": {
+   "below_zero": 0,
+   "median": 7.8,
+   "n": 29,
+   "near": 1,
+   "near_pct": 3.4,
+   "p10": 3.78,
+   "p90": 9.34
+  },
+  "qw-io|programme|minus_built": {
+   "a": 0.0,
+   "b": 3.4,
+   "d": 3.4,
+   "hi": 11.5,
+   "lo": 0.0
+  },
+  "qw-io|room proportion": {
+   "below_zero": 0,
+   "median": 0.13,
+   "n": 62,
+   "near": 8,
+   "near_pct": 12.9,
+   "p10": 0.0273,
+   "p90": 0.3347
+  },
+  "qw-io|room proportion|minus_built": {
+   "a": 4.7,
+   "b": 12.9,
+   "d": 8.3,
+   "hi": 18.8,
+   "lo": -1.1
+  },
+  "qw-io|tiling": {
+   "below_zero": 0,
+   "median": 0.0431,
+   "n": 74,
+   "near": 1,
+   "near_pct": 1.4,
+   "p10": 0.0212,
+   "p90": 0.0498
+  },
+  "qw-io|tiling|minus_built": {
+   "a": 3.3,
+   "b": 1.4,
+   "d": -2.0,
+   "hi": 2.7,
+   "lo": -6.7
+  },
+  "qw-io|wall thickness": {
+   "below_zero": 0,
+   "median": 0.15,
+   "n": 84,
+   "near": 1,
+   "near_pct": 1.2,
+   "p10": 0.11,
+   "p90": 0.15
+  },
+  "qw-io|wall thickness|minus_built": {
+   "a": 67.8,
+   "b": 1.2,
+   "d": -66.6,
+   "hi": -56.7,
+   "lo": -76.5
+  },
+  "qw-it|bath width": {
+   "below_zero": 0,
+   "median": 0.435,
+   "n": 124,
+   "near": 15,
+   "near_pct": 12.1,
+   "p10": 0.12,
+   "p90": 0.811
+  },
+  "qw-it|bath width|minus_built": {
+   "a": 4.1,
+   "b": 12.1,
+   "d": 8.0,
+   "hi": 14.9,
+   "lo": 1.1
+  },
+  "qw-it|corridor share": {
+   "below_zero": 0,
+   "median": 0.0356,
+   "n": 101,
+   "near": 12,
+   "near_pct": 11.9,
+   "p10": 0.0072,
+   "p90": 0.0757
+  },
+  "qw-it|corridor share|minus_built": {
+   "a": 0.0,
+   "b": 11.9,
+   "d": 11.9,
+   "hi": 18.6,
+   "lo": 6.1
+  },
+  "qw-it|hallway end": {
+   "below_zero": 0,
+   "median": 1.715,
+   "n": 102,
+   "near": 12,
+   "near_pct": 11.8,
+   "p10": 0.343,
+   "p90": 3.237
+  },
+  "qw-it|hallway end|minus_built": {
+   "a": 4.3,
+   "b": 11.8,
+   "d": 7.5,
+   "hi": 14.9,
+   "lo": 0.4
+  },
+  "qw-it|kitchen area": {
+   "below_zero": 0,
+   "median": 3.43,
+   "n": 141,
+   "near": 3,
+   "near_pct": 2.1,
+   "p10": 1.23,
+   "p90": 6.77
+  },
+  "qw-it|kitchen area|minus_built": {
+   "a": 0.7,
+   "b": 2.1,
+   "d": 1.5,
+   "hi": 4.3,
+   "lo": -1.3
+  },
+  "qw-it|programme": {
+   "below_zero": 0,
+   "median": 8.8,
+   "n": 135,
+   "near": 1,
+   "near_pct": 0.7,
+   "p10": 6.24,
+   "p90": 9.7
+  },
+  "qw-it|programme|minus_built": {
+   "a": 0.0,
+   "b": 0.7,
+   "d": 0.7,
+   "hi": 2.3,
+   "lo": 0.0
+  },
+  "qw-it|room proportion": {
+   "below_zero": 0,
+   "median": 0.135,
+   "n": 105,
+   "near": 11,
+   "near_pct": 10.5,
+   "p10": 0.038,
+   "p90": 0.2836
+  },
+  "qw-it|room proportion|minus_built": {
+   "a": 3.4,
+   "b": 10.5,
+   "d": 7.1,
+   "hi": 12.9,
+   "lo": 1.3
+  },
+  "qw-it|tiling": {
+   "below_zero": 0,
+   "median": 0.0495,
+   "n": 134,
+   "near": 0,
+   "near_pct": 0.0,
+   "p10": 0.0333,
+   "p90": 0.05
+  },
+  "qw-it|tiling|minus_built": {
+   "a": 4.0,
+   "b": 0.0,
+   "d": -4.0,
+   "hi": -1.3,
+   "lo": -7.3
+  },
+  "qw-it|wall thickness": {
+   "below_zero": 0,
+   "median": 0.15,
+   "n": 137,
+   "near": 7,
+   "near_pct": 5.1,
+   "p10": 0.066,
+   "p90": 0.15
+  },
+  "qw-it|wall thickness|minus_built": {
+   "a": 70.0,
+   "b": 5.1,
+   "d": -64.9,
+   "hi": -56.5,
+   "lo": -73.1
+  }
+ },
+ "paired": [
+  {
+   "a": 47.8,
+   "a_cell": "implicit-once",
+   "b": 48.9,
+   "b_cell": "implicit-tools",
+   "d": 1.1,
+   "hi": 12.2,
+   "lo": -11.1,
+   "n": 90,
+   "only_a": 16,
+   "only_b": 17,
+   "p": 1.0,
+   "pass_a": 43,
+   "pass_b": 44,
+   "tier": "code",
+   "vendor": "claude"
+  },
+  {
+   "a": 56.7,
+   "a_cell": "implicit-once",
+   "b": 52.2,
+   "b_cell": "implicit-tools",
+   "d": -4.4,
+   "hi": 7.8,
+   "lo": -16.7,
+   "n": 90,
+   "only_a": 18,
+   "only_b": 14,
+   "p": 0.596615,
+   "pass_a": 51,
+   "pass_b": 47,
+   "tier": "practice",
+   "vendor": "claude"
+  },
+  {
+   "a": 34.4,
+   "a_cell": "implicit-once",
+   "b": 26.7,
+   "b_cell": "implicit-tools",
+   "d": -7.8,
+   "hi": 3.3,
+   "lo": -17.8,
+   "n": 90,
+   "only_a": 15,
+   "only_b": 8,
+   "p": 0.21004,
+   "pass_a": 31,
+   "pass_b": 24,
+   "tier": "preference",
+   "vendor": "claude"
+  },
+  {
+   "a": 17.8,
+   "a_cell": "implicit-once",
+   "b": 7.8,
+   "b_cell": "implicit-tools",
+   "d": -10.0,
+   "hi": -1.1,
+   "lo": -20.0,
+   "n": 90,
+   "only_a": 15,
+   "only_b": 6,
+   "p": 0.078354,
+   "pass_a": 16,
+   "pass_b": 7,
+   "tier": "ALL",
+   "vendor": "claude"
+  },
+  {
+   "a": 47.8,
+   "a_cell": "implicit-once",
+   "b": 84.4,
+   "b_cell": "explicit-once",
+   "d": 36.7,
+   "hi": 46.7,
+   "lo": 25.6,
+   "n": 90,
+   "only_a": 1,
+   "only_b": 34,
+   "p": 0.0,
+   "pass_a": 43,
+   "pass_b": 76,
+   "tier": "code",
+   "vendor": "claude"
+  },
+  {
+   "a": 56.7,
+   "a_cell": "implicit-once",
+   "b": 81.1,
+   "b_cell": "explicit-once",
+   "d": 24.4,
+   "hi": 34.4,
+   "lo": 14.4,
+   "n": 90,
+   "only_a": 3,
+   "only_b": 25,
+   "p": 2.7e-05,
+   "pass_a": 51,
+   "pass_b": 73,
+   "tier": "practice",
+   "vendor": "claude"
+  },
+  {
+   "a": 34.4,
+   "a_cell": "implicit-once",
+   "b": 93.3,
+   "b_cell": "explicit-once",
+   "d": 58.9,
+   "hi": 68.9,
+   "lo": 47.8,
+   "n": 90,
+   "only_a": 0,
+   "only_b": 53,
+   "p": 0.0,
+   "pass_a": 31,
+   "pass_b": 84,
+   "tier": "preference",
+   "vendor": "claude"
+  },
+  {
+   "a": 17.8,
+   "a_cell": "implicit-once",
+   "b": 75.6,
+   "b_cell": "explicit-once",
+   "d": 57.8,
+   "hi": 67.8,
+   "lo": 47.8,
+   "n": 90,
+   "only_a": 0,
+   "only_b": 52,
+   "p": 0.0,
+   "pass_a": 16,
+   "pass_b": 68,
+   "tier": "ALL",
+   "vendor": "claude"
+  },
+  {
+   "a": 70.0,
+   "a_cell": "explicit-once",
+   "b": 100.0,
+   "b_cell": "explicit-grader",
+   "d": 30.0,
+   "hi": 46.7,
+   "lo": 13.3,
+   "n": 30,
+   "only_a": 0,
+   "only_b": 9,
+   "p": 0.003906,
+   "pass_a": 21,
+   "pass_b": 30,
+   "tier": "code",
+   "vendor": "claude"
+  },
+  {
+   "a": 73.3,
+   "a_cell": "explicit-once",
+   "b": 100.0,
+   "b_cell": "explicit-grader",
+   "d": 26.7,
+   "hi": 43.3,
+   "lo": 10.0,
+   "n": 30,
+   "only_a": 0,
+   "only_b": 8,
+   "p": 0.007812,
+   "pass_a": 22,
+   "pass_b": 30,
+   "tier": "practice",
+   "vendor": "claude"
+  },
+  {
+   "a": 93.3,
+   "a_cell": "explicit-once",
+   "b": 100.0,
+   "b_cell": "explicit-grader",
+   "d": 6.7,
+   "hi": 16.7,
+   "lo": 0.0,
+   "n": 30,
+   "only_a": 0,
+   "only_b": 2,
+   "p": 0.5,
+   "pass_a": 28,
+   "pass_b": 30,
+   "tier": "preference",
+   "vendor": "claude"
+  },
+  {
+   "a": 60.0,
+   "a_cell": "explicit-once",
+   "b": 100.0,
+   "b_cell": "explicit-grader",
+   "d": 40.0,
+   "hi": 56.7,
+   "lo": 23.3,
+   "n": 30,
+   "only_a": 0,
+   "only_b": 12,
+   "p": 0.000488,
+   "pass_a": 18,
+   "pass_b": 30,
+   "tier": "ALL",
+   "vendor": "claude"
+  },
+  {
+   "a": 67.8,
+   "a_cell": "implicit-once",
+   "b": 91.1,
+   "b_cell": "implicit-tools",
+   "d": 23.3,
+   "hi": 34.4,
+   "lo": 11.1,
+   "n": 90,
+   "only_a": 5,
+   "only_b": 26,
+   "p": 0.000192,
+   "pass_a": 61,
+   "pass_b": 82,
+   "tier": "code",
+   "vendor": "codex"
+  },
+  {
+   "a": 21.1,
+   "a_cell": "implicit-once",
+   "b": 27.8,
+   "b_cell": "implicit-tools",
+   "d": 6.7,
+   "hi": 17.8,
+   "lo": -4.4,
+   "n": 90,
+   "only_a": 11,
+   "only_b": 17,
+   "p": 0.344928,
+   "pass_a": 19,
+   "pass_b": 25,
+   "tier": "practice",
+   "vendor": "codex"
+  },
+  {
+   "a": 14.4,
+   "a_cell": "implicit-once",
+   "b": 26.7,
+   "b_cell": "implicit-tools",
+   "d": 12.2,
+   "hi": 22.2,
+   "lo": 2.2,
+   "n": 90,
+   "only_a": 6,
+   "only_b": 17,
+   "p": 0.03469,
+   "pass_a": 13,
+   "pass_b": 24,
+   "tier": "preference",
+   "vendor": "codex"
+  },
+  {
+   "a": 4.4,
+   "a_cell": "implicit-once",
+   "b": 10.0,
+   "b_cell": "implicit-tools",
+   "d": 5.6,
+   "hi": 12.2,
+   "lo": -1.1,
+   "n": 90,
+   "only_a": 3,
+   "only_b": 8,
+   "p": 0.226562,
+   "pass_a": 4,
+   "pass_b": 9,
+   "tier": "ALL",
+   "vendor": "codex"
+  },
+  {
+   "a": 67.8,
+   "a_cell": "implicit-once",
+   "b": 81.1,
+   "b_cell": "explicit-once",
+   "d": 13.3,
+   "hi": 24.4,
+   "lo": 2.2,
+   "n": 90,
+   "only_a": 7,
+   "only_b": 19,
+   "p": 0.028959,
+   "pass_a": 61,
+   "pass_b": 73,
+   "tier": "code",
+   "vendor": "codex"
+  },
+  {
+   "a": 21.1,
+   "a_cell": "implicit-once",
+   "b": 67.8,
+   "b_cell": "explicit-once",
+   "d": 46.7,
+   "hi": 58.9,
+   "lo": 34.4,
+   "n": 90,
+   "only_a": 4,
+   "only_b": 46,
+   "p": 0.0,
+   "pass_a": 19,
+   "pass_b": 61,
+   "tier": "practice",
+   "vendor": "codex"
+  },
+  {
+   "a": 14.4,
+   "a_cell": "implicit-once",
+   "b": 94.4,
+   "b_cell": "explicit-once",
+   "d": 80.0,
+   "hi": 87.8,
+   "lo": 72.2,
+   "n": 90,
+   "only_a": 0,
+   "only_b": 72,
+   "p": 0.0,
+   "pass_a": 13,
+   "pass_b": 85,
+   "tier": "preference",
+   "vendor": "codex"
+  },
+  {
+   "a": 4.4,
+   "a_cell": "implicit-once",
+   "b": 57.8,
+   "b_cell": "explicit-once",
+   "d": 53.3,
+   "hi": 63.3,
+   "lo": 43.3,
+   "n": 90,
+   "only_a": 0,
+   "only_b": 48,
+   "p": 0.0,
+   "pass_a": 4,
+   "pass_b": 52,
+   "tier": "ALL",
+   "vendor": "codex"
+  },
+  {
+   "a": 83.3,
+   "a_cell": "explicit-once",
+   "b": 100.0,
+   "b_cell": "explicit-grader",
+   "d": 16.7,
+   "hi": 30.0,
+   "lo": 3.3,
+   "n": 30,
+   "only_a": 0,
+   "only_b": 5,
+   "p": 0.0625,
+   "pass_a": 25,
+   "pass_b": 30,
+   "tier": "code",
+   "vendor": "codex"
+  },
+  {
+   "a": 70.0,
+   "a_cell": "explicit-once",
+   "b": 100.0,
+   "b_cell": "explicit-grader",
+   "d": 30.0,
+   "hi": 46.7,
+   "lo": 13.3,
+   "n": 30,
+   "only_a": 0,
+   "only_b": 9,
+   "p": 0.003906,
+   "pass_a": 21,
+   "pass_b": 30,
+   "tier": "practice",
+   "vendor": "codex"
+  },
+  {
+   "a": 100.0,
+   "a_cell": "explicit-once",
+   "b": 100.0,
+   "b_cell": "explicit-grader",
+   "d": 0.0,
+   "hi": 0.0,
+   "lo": 0.0,
+   "n": 30,
+   "only_a": 0,
+   "only_b": 0,
+   "p": 1.0,
+   "pass_a": 30,
+   "pass_b": 30,
+   "tier": "preference",
+   "vendor": "codex"
+  },
+  {
+   "a": 63.3,
+   "a_cell": "explicit-once",
+   "b": 100.0,
+   "b_cell": "explicit-grader",
+   "d": 36.7,
+   "hi": 53.3,
+   "lo": 20.0,
+   "n": 30,
+   "only_a": 0,
+   "only_b": 11,
+   "p": 0.000977,
+   "pass_a": 19,
+   "pass_b": 30,
+   "tier": "ALL",
+   "vendor": "codex"
+  },
+  {
+   "a": 12.2,
+   "a_cell": "implicit-once",
+   "b": 15.6,
+   "b_cell": "implicit-tools",
+   "d": 3.3,
+   "hi": 13.3,
+   "lo": -6.7,
+   "n": 90,
+   "only_a": 8,
+   "only_b": 11,
+   "p": 0.647606,
+   "pass_a": 11,
+   "pass_b": 14,
+   "tier": "code",
+   "vendor": "qwen"
+  },
+  {
+   "a": 15.6,
+   "a_cell": "implicit-once",
+   "b": 18.9,
+   "b_cell": "implicit-tools",
+   "d": 3.3,
+   "hi": 12.2,
+   "lo": -5.6,
+   "n": 90,
+   "only_a": 6,
+   "only_b": 9,
+   "p": 0.607239,
+   "pass_a": 14,
+   "pass_b": 17,
+   "tier": "practice",
+   "vendor": "qwen"
+  },
+  {
+   "a": 13.3,
+   "a_cell": "implicit-once",
+   "b": 7.8,
+   "b_cell": "implicit-tools",
+   "d": -5.6,
+   "hi": 2.2,
+   "lo": -14.4,
+   "n": 90,
+   "only_a": 10,
+   "only_b": 5,
+   "p": 0.301758,
+   "pass_a": 12,
+   "pass_b": 7,
+   "tier": "preference",
+   "vendor": "qwen"
+  },
+  {
+   "a": 3.3,
+   "a_cell": "implicit-once",
+   "b": 1.1,
+   "b_cell": "implicit-tools",
+   "d": -2.2,
+   "hi": 2.2,
+   "lo": -6.7,
+   "n": 90,
+   "only_a": 3,
+   "only_b": 1,
+   "p": 0.625,
+   "pass_a": 3,
+   "pass_b": 1,
+   "tier": "ALL",
+   "vendor": "qwen"
+  },
+  {
+   "a": 12.2,
+   "a_cell": "implicit-once",
+   "b": 20.0,
+   "b_cell": "explicit-once",
+   "d": 7.8,
+   "hi": 17.8,
+   "lo": -2.2,
+   "n": 90,
+   "only_a": 7,
+   "only_b": 14,
+   "p": 0.189247,
+   "pass_a": 11,
+   "pass_b": 18,
+   "tier": "code",
+   "vendor": "qwen"
+  },
+  {
+   "a": 15.6,
+   "a_cell": "implicit-once",
+   "b": 46.7,
+   "b_cell": "explicit-once",
+   "d": 31.1,
+   "hi": 43.3,
+   "lo": 18.9,
+   "n": 90,
+   "only_a": 5,
+   "only_b": 33,
+   "p": 4e-06,
+   "pass_a": 14,
+   "pass_b": 42,
+   "tier": "practice",
+   "vendor": "qwen"
+  },
+  {
+   "a": 13.3,
+   "a_cell": "implicit-once",
+   "b": 41.1,
+   "b_cell": "explicit-once",
+   "d": 27.8,
+   "hi": 37.8,
+   "lo": 17.8,
+   "n": 90,
+   "only_a": 2,
+   "only_b": 27,
+   "p": 2e-06,
+   "pass_a": 12,
+   "pass_b": 37,
+   "tier": "preference",
+   "vendor": "qwen"
+  },
+  {
+   "a": 3.3,
+   "a_cell": "implicit-once",
+   "b": 14.4,
+   "b_cell": "explicit-once",
+   "d": 11.1,
+   "hi": 18.9,
+   "lo": 4.4,
+   "n": 90,
+   "only_a": 1,
+   "only_b": 11,
+   "p": 0.006348,
+   "pass_a": 3,
+   "pass_b": 13,
+   "tier": "ALL",
+   "vendor": "qwen"
+  },
+  {
+   "a": 20.0,
+   "a_cell": "explicit-once",
+   "b": 83.3,
+   "b_cell": "explicit-grader",
+   "d": 63.3,
+   "hi": 73.3,
+   "lo": 53.3,
+   "n": 90,
+   "only_a": 0,
+   "only_b": 57,
+   "p": 0.0,
+   "pass_a": 18,
+   "pass_b": 75,
+   "tier": "code",
+   "vendor": "qwen"
+  },
+  {
+   "a": 46.7,
+   "a_cell": "explicit-once",
+   "b": 84.4,
+   "b_cell": "explicit-grader",
+   "d": 37.8,
+   "hi": 48.9,
+   "lo": 27.8,
+   "n": 90,
+   "only_a": 1,
+   "only_b": 35,
+   "p": 0.0,
+   "pass_a": 42,
+   "pass_b": 76,
+   "tier": "practice",
+   "vendor": "qwen"
+  },
+  {
+   "a": 41.1,
+   "a_cell": "explicit-once",
+   "b": 80.0,
+   "b_cell": "explicit-grader",
+   "d": 38.9,
+   "hi": 50.0,
+   "lo": 27.8,
+   "n": 90,
+   "only_a": 2,
+   "only_b": 37,
+   "p": 0.0,
+   "pass_a": 37,
+   "pass_b": 72,
+   "tier": "preference",
+   "vendor": "qwen"
+  },
+  {
+   "a": 14.4,
+   "a_cell": "explicit-once",
+   "b": 77.8,
+   "b_cell": "explicit-grader",
+   "d": 63.3,
+   "hi": 73.3,
+   "lo": 53.3,
+   "n": 90,
+   "only_a": 0,
+   "only_b": 57,
+   "p": 0.0,
+   "pass_a": 13,
+   "pass_b": 70,
+   "tier": "ALL",
+   "vendor": "qwen"
+  }
+ ],
+ "retest": {
+  "note": "Test-retest is not measurable on these ledgers: each vendor ran each floor once per cell (seed 1), and the blocks are disjoint sets of 30 floors in manifest order, so no floor has two runs of one vendor in one cell. In its place: agreement across vendors on the same floor, and a split of the ALL outcome's variance into block, floor-within-block, vendor and residual parts.",
+  "rows": [
+   {
+    "agree_pct": 77.8,
+    "all_pass": 0,
+    "all_vendors_agree": 70,
+    "block_pct": 0.9,
+    "blocks": [
+     1,
+     2,
+     3
+    ],
+    "cell": "implicit-once",
+    "floor_within_block_pct": 35.8,
+    "floors": 90,
+    "residual_pct": 57.8,
+    "ss_total": 21.041,
+    "vendor_pct": 5.5
+   },
+   {
+    "agree_pct": 79.3,
+    "all_pass": 0,
+    "all_vendors_agree": 119,
+    "block_pct": 2.9,
+    "blocks": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "cell": "implicit-tools",
+    "floor_within_block_pct": 37.7,
+    "floors": 150,
+    "residual_pct": 56.7,
+    "ss_total": 34.791,
+    "vendor_pct": 2.7
+   },
+   {
+    "agree_pct": 26.7,
+    "all_pass": 10,
+    "all_vendors_agree": 24,
+    "block_pct": 0.3,
+    "blocks": [
+     1,
+     2,
+     3
+    ],
+    "cell": "explicit-once",
+    "floor_within_block_pct": 34.5,
+    "floors": 90,
+    "residual_pct": 38.8,
+    "ss_total": 67.485,
+    "vendor_pct": 26.4
+   },
+   {
+    "agree_pct": 73.3,
+    "all_pass": 22,
+    "all_vendors_agree": 22,
+    "block_pct": 0.0,
+    "blocks": [
+     1
+    ],
+    "cell": "explicit-grader",
+    "floor_within_block_pct": 26.8,
+    "floors": 30,
+    "residual_pct": 53.7,
+    "ss_total": 7.289,
+    "vendor_pct": 19.5
+   }
+  ]
+ },
+ "rule_rates": {
+  "built|angle regularity": {
+   "fail": 10,
+   "n": 150,
+   "na": 0,
+   "pct": 6.7,
+   "skip_after_parse": 0
+  },
+  "built|bath area": {
+   "fail": 3,
+   "n": 150,
+   "na": 0,
+   "pct": 2.0,
+   "skip_after_parse": 0
+  },
+  "built|bath width": {
+   "fail": 3,
+   "n": 150,
+   "na": 0,
+   "pct": 2.0,
+   "skip_after_parse": 0
+  },
+  "built|bathroom count": {
+   "fail": 14,
+   "n": 109,
+   "na": 41,
+   "pct": 12.8,
+   "skip_after_parse": 0
+  },
+  "built|bathroom facing": {
+   "fail": 9,
+   "n": 150,
+   "na": 0,
+   "pct": 6.0,
+   "skip_after_parse": 0
+  },
+  "built|bedroom entry": {
+   "fail": 16,
+   "n": 150,
+   "na": 0,
+   "pct": 10.7,
+   "skip_after_parse": 0
+  },
+  "built|circulation": {
+   "fail": 15,
+   "n": 150,
+   "na": 0,
+   "pct": 10.0,
+   "skip_after_parse": 0
+  },
+  "built|corridor share": {
+   "fail": 1,
+   "n": 150,
+   "na": 0,
+   "pct": 0.7,
+   "skip_after_parse": 0
+  },
+  "built|corridor width": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "built|daylight reach": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "built|demising": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "built|entrance door width": {
+   "fail": 71,
+   "n": 150,
+   "na": 0,
+   "pct": 47.3,
+   "skip_after_parse": 0
+  },
+  "built|escape length": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "built|exit count": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "built|geometry admission": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "built|glazing area": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "built|hallway end": {
+   "fail": 10,
+   "n": 150,
+   "na": 0,
+   "pct": 6.7,
+   "skip_after_parse": 0
+  },
+  "built|kitchen area": {
+   "fail": 2,
+   "n": 150,
+   "na": 0,
+   "pct": 1.3,
+   "skip_after_parse": 0
+  },
+  "built|kitchen proportion": {
+   "fail": 33,
+   "n": 150,
+   "na": 0,
+   "pct": 22.0,
+   "skip_after_parse": 0
+  },
+  "built|kitchen shape": {
+   "fail": 5,
+   "n": 150,
+   "na": 0,
+   "pct": 3.3,
+   "skip_after_parse": 0
+  },
+  "built|kitchen size": {
+   "fail": 1,
+   "n": 150,
+   "na": 0,
+   "pct": 0.7,
+   "skip_after_parse": 0
+  },
+  "built|living split": {
+   "fail": 5,
+   "n": 150,
+   "na": 0,
+   "pct": 3.3,
+   "skip_after_parse": 0
+  },
+  "built|programme": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "built|room door width": {
+   "fail": 3,
+   "n": 3,
+   "na": 147,
+   "pct": 100.0,
+   "skip_after_parse": 0
+  },
+  "built|room minimum": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "built|room proportion": {
+   "fail": 4,
+   "n": 150,
+   "na": 0,
+   "pct": 2.7,
+   "skip_after_parse": 0
+  },
+  "built|storeroom ratio": {
+   "fail": 0,
+   "n": 60,
+   "na": 90,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "built|tiling": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "built|unit access": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "built|wall thickness": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "built|window wall": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|angle regularity": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|bath area": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|bath width": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|bathroom count": {
+   "fail": 0,
+   "n": 22,
+   "na": 8,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|bathroom facing": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|bedroom entry": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|circulation": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|corridor share": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|corridor width": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|daylight reach": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|demising": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|entrance door width": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|escape length": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|exit count": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|geometry admission": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|glazing area": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|hallway end": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|kitchen area": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|kitchen proportion": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|kitchen shape": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|kitchen size": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|living split": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|programme": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|room door width": {
+   "fail": 0,
+   "n": 0,
+   "na": 30,
+   "pct": null,
+   "skip_after_parse": 0
+  },
+  "cl-eg|room minimum": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|room proportion": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|storeroom ratio": {
+   "fail": 0,
+   "n": 22,
+   "na": 8,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|tiling": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|unit access": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|wall thickness": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eg|window wall": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eo|angle regularity": {
+   "fail": 12,
+   "n": 87,
+   "na": 0,
+   "pct": 13.8,
+   "skip_after_parse": 0
+  },
+  "cl-eo|bath area": {
+   "fail": 0,
+   "n": 87,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eo|bath width": {
+   "fail": 0,
+   "n": 87,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eo|bathroom count": {
+   "fail": 1,
+   "n": 61,
+   "na": 26,
+   "pct": 1.6,
+   "skip_after_parse": 0
+  },
+  "cl-eo|bathroom facing": {
+   "fail": 0,
+   "n": 87,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eo|bedroom entry": {
+   "fail": 2,
+   "n": 87,
+   "na": 0,
+   "pct": 2.3,
+   "skip_after_parse": 0
+  },
+  "cl-eo|circulation": {
+   "fail": 2,
+   "n": 87,
+   "na": 0,
+   "pct": 2.3,
+   "skip_after_parse": 0
+  },
+  "cl-eo|corridor share": {
+   "fail": 0,
+   "n": 87,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eo|corridor width": {
+   "fail": 0,
+   "n": 84,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 3
+  },
+  "cl-eo|daylight reach": {
+   "fail": 0,
+   "n": 87,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eo|demising": {
+   "fail": 10,
+   "n": 87,
+   "na": 0,
+   "pct": 11.5,
+   "skip_after_parse": 0
+  },
+  "cl-eo|entrance door width": {
+   "fail": 0,
+   "n": 87,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eo|escape length": {
+   "fail": 0,
+   "n": 84,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 3
+  },
+  "cl-eo|exit count": {
+   "fail": 0,
+   "n": 84,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 3
+  },
+  "cl-eo|geometry admission": {
+   "fail": 0,
+   "n": 87,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eo|glazing area": {
+   "fail": 0,
+   "n": 87,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eo|hallway end": {
+   "fail": 3,
+   "n": 87,
+   "na": 0,
+   "pct": 3.4,
+   "skip_after_parse": 0
+  },
+  "cl-eo|kitchen area": {
+   "fail": 0,
+   "n": 87,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eo|kitchen proportion": {
+   "fail": 0,
+   "n": 87,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eo|kitchen shape": {
+   "fail": 1,
+   "n": 87,
+   "na": 0,
+   "pct": 1.1,
+   "skip_after_parse": 0
+  },
+  "cl-eo|kitchen size": {
+   "fail": 1,
+   "n": 87,
+   "na": 0,
+   "pct": 1.1,
+   "skip_after_parse": 0
+  },
+  "cl-eo|living split": {
+   "fail": 1,
+   "n": 87,
+   "na": 0,
+   "pct": 1.1,
+   "skip_after_parse": 0
+  },
+  "cl-eo|programme": {
+   "fail": 3,
+   "n": 87,
+   "na": 0,
+   "pct": 3.4,
+   "skip_after_parse": 0
+  },
+  "cl-eo|room door width": {
+   "fail": 0,
+   "n": 1,
+   "na": 86,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eo|room minimum": {
+   "fail": 2,
+   "n": 87,
+   "na": 0,
+   "pct": 2.3,
+   "skip_after_parse": 0
+  },
+  "cl-eo|room proportion": {
+   "fail": 1,
+   "n": 87,
+   "na": 0,
+   "pct": 1.1,
+   "skip_after_parse": 0
+  },
+  "cl-eo|storeroom ratio": {
+   "fail": 1,
+   "n": 60,
+   "na": 27,
+   "pct": 1.7,
+   "skip_after_parse": 0
+  },
+  "cl-eo|tiling": {
+   "fail": 0,
+   "n": 87,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eo|unit access": {
+   "fail": 3,
+   "n": 87,
+   "na": 0,
+   "pct": 3.4,
+   "skip_after_parse": 0
+  },
+  "cl-eo|wall thickness": {
+   "fail": 0,
+   "n": 87,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-eo|window wall": {
+   "fail": 0,
+   "n": 87,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-io|angle regularity": {
+   "fail": 15,
+   "n": 90,
+   "na": 0,
+   "pct": 16.7,
+   "skip_after_parse": 0
+  },
+  "cl-io|bath area": {
+   "fail": 0,
+   "n": 90,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-io|bath width": {
+   "fail": 0,
+   "n": 90,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-io|bathroom count": {
+   "fail": 23,
+   "n": 63,
+   "na": 27,
+   "pct": 36.5,
+   "skip_after_parse": 0
+  },
+  "cl-io|bathroom facing": {
+   "fail": 17,
+   "n": 90,
+   "na": 0,
+   "pct": 18.9,
+   "skip_after_parse": 0
+  },
+  "cl-io|bedroom entry": {
+   "fail": 2,
+   "n": 90,
+   "na": 0,
+   "pct": 2.2,
+   "skip_after_parse": 0
+  },
+  "cl-io|circulation": {
+   "fail": 37,
+   "n": 90,
+   "na": 0,
+   "pct": 41.1,
+   "skip_after_parse": 0
+  },
+  "cl-io|corridor share": {
+   "fail": 18,
+   "n": 90,
+   "na": 0,
+   "pct": 20.0,
+   "skip_after_parse": 0
+  },
+  "cl-io|corridor width": {
+   "fail": 7,
+   "n": 89,
+   "na": 0,
+   "pct": 7.9,
+   "skip_after_parse": 1
+  },
+  "cl-io|daylight reach": {
+   "fail": 1,
+   "n": 90,
+   "na": 0,
+   "pct": 1.1,
+   "skip_after_parse": 0
+  },
+  "cl-io|demising": {
+   "fail": 11,
+   "n": 90,
+   "na": 0,
+   "pct": 12.2,
+   "skip_after_parse": 0
+  },
+  "cl-io|entrance door width": {
+   "fail": 26,
+   "n": 90,
+   "na": 0,
+   "pct": 28.9,
+   "skip_after_parse": 0
+  },
+  "cl-io|escape length": {
+   "fail": 0,
+   "n": 89,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 1
+  },
+  "cl-io|exit count": {
+   "fail": 0,
+   "n": 89,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 1
+  },
+  "cl-io|geometry admission": {
+   "fail": 0,
+   "n": 90,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-io|glazing area": {
+   "fail": 1,
+   "n": 90,
+   "na": 0,
+   "pct": 1.1,
+   "skip_after_parse": 0
+  },
+  "cl-io|hallway end": {
+   "fail": 11,
+   "n": 90,
+   "na": 0,
+   "pct": 12.2,
+   "skip_after_parse": 0
+  },
+  "cl-io|kitchen area": {
+   "fail": 1,
+   "n": 90,
+   "na": 0,
+   "pct": 1.1,
+   "skip_after_parse": 0
+  },
+  "cl-io|kitchen proportion": {
+   "fail": 12,
+   "n": 90,
+   "na": 0,
+   "pct": 13.3,
+   "skip_after_parse": 0
+  },
+  "cl-io|kitchen shape": {
+   "fail": 11,
+   "n": 90,
+   "na": 0,
+   "pct": 12.2,
+   "skip_after_parse": 0
+  },
+  "cl-io|kitchen size": {
+   "fail": 2,
+   "n": 90,
+   "na": 0,
+   "pct": 2.2,
+   "skip_after_parse": 0
+  },
+  "cl-io|living split": {
+   "fail": 5,
+   "n": 90,
+   "na": 0,
+   "pct": 5.6,
+   "skip_after_parse": 0
+  },
+  "cl-io|programme": {
+   "fail": 15,
+   "n": 90,
+   "na": 0,
+   "pct": 16.7,
+   "skip_after_parse": 0
+  },
+  "cl-io|room door width": {
+   "fail": 2,
+   "n": 2,
+   "na": 88,
+   "pct": 100.0,
+   "skip_after_parse": 0
+  },
+  "cl-io|room minimum": {
+   "fail": 10,
+   "n": 90,
+   "na": 0,
+   "pct": 11.1,
+   "skip_after_parse": 0
+  },
+  "cl-io|room proportion": {
+   "fail": 3,
+   "n": 90,
+   "na": 0,
+   "pct": 3.3,
+   "skip_after_parse": 0
+  },
+  "cl-io|storeroom ratio": {
+   "fail": 3,
+   "n": 75,
+   "na": 15,
+   "pct": 4.0,
+   "skip_after_parse": 0
+  },
+  "cl-io|tiling": {
+   "fail": 1,
+   "n": 90,
+   "na": 0,
+   "pct": 1.1,
+   "skip_after_parse": 0
+  },
+  "cl-io|unit access": {
+   "fail": 1,
+   "n": 90,
+   "na": 0,
+   "pct": 1.1,
+   "skip_after_parse": 0
+  },
+  "cl-io|wall thickness": {
+   "fail": 8,
+   "n": 90,
+   "na": 0,
+   "pct": 8.9,
+   "skip_after_parse": 0
+  },
+  "cl-io|window wall": {
+   "fail": 1,
+   "n": 90,
+   "na": 0,
+   "pct": 1.1,
+   "skip_after_parse": 0
+  },
+  "cl-it|angle regularity": {
+   "fail": 21,
+   "n": 147,
+   "na": 0,
+   "pct": 14.3,
+   "skip_after_parse": 0
+  },
+  "cl-it|bath area": {
+   "fail": 0,
+   "n": 147,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-it|bath width": {
+   "fail": 1,
+   "n": 147,
+   "na": 0,
+   "pct": 0.7,
+   "skip_after_parse": 0
+  },
+  "cl-it|bathroom count": {
+   "fail": 31,
+   "n": 106,
+   "na": 41,
+   "pct": 29.2,
+   "skip_after_parse": 0
+  },
+  "cl-it|bathroom facing": {
+   "fail": 31,
+   "n": 147,
+   "na": 0,
+   "pct": 21.1,
+   "skip_after_parse": 0
+  },
+  "cl-it|bedroom entry": {
+   "fail": 3,
+   "n": 147,
+   "na": 0,
+   "pct": 2.0,
+   "skip_after_parse": 0
+  },
+  "cl-it|circulation": {
+   "fail": 73,
+   "n": 147,
+   "na": 0,
+   "pct": 49.7,
+   "skip_after_parse": 0
+  },
+  "cl-it|corridor share": {
+   "fail": 21,
+   "n": 147,
+   "na": 0,
+   "pct": 14.3,
+   "skip_after_parse": 0
+  },
+  "cl-it|corridor width": {
+   "fail": 11,
+   "n": 147,
+   "na": 0,
+   "pct": 7.5,
+   "skip_after_parse": 0
+  },
+  "cl-it|daylight reach": {
+   "fail": 1,
+   "n": 147,
+   "na": 0,
+   "pct": 0.7,
+   "skip_after_parse": 0
+  },
+  "cl-it|demising": {
+   "fail": 7,
+   "n": 147,
+   "na": 0,
+   "pct": 4.8,
+   "skip_after_parse": 0
+  },
+  "cl-it|entrance door width": {
+   "fail": 28,
+   "n": 147,
+   "na": 0,
+   "pct": 19.0,
+   "skip_after_parse": 0
+  },
+  "cl-it|escape length": {
+   "fail": 0,
+   "n": 147,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-it|exit count": {
+   "fail": 0,
+   "n": 147,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-it|geometry admission": {
+   "fail": 0,
+   "n": 147,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-it|glazing area": {
+   "fail": 1,
+   "n": 147,
+   "na": 0,
+   "pct": 0.7,
+   "skip_after_parse": 0
+  },
+  "cl-it|hallway end": {
+   "fail": 19,
+   "n": 147,
+   "na": 0,
+   "pct": 12.9,
+   "skip_after_parse": 0
+  },
+  "cl-it|kitchen area": {
+   "fail": 1,
+   "n": 147,
+   "na": 0,
+   "pct": 0.7,
+   "skip_after_parse": 0
+  },
+  "cl-it|kitchen proportion": {
+   "fail": 24,
+   "n": 147,
+   "na": 0,
+   "pct": 16.3,
+   "skip_after_parse": 0
+  },
+  "cl-it|kitchen shape": {
+   "fail": 22,
+   "n": 147,
+   "na": 0,
+   "pct": 15.0,
+   "skip_after_parse": 0
+  },
+  "cl-it|kitchen size": {
+   "fail": 0,
+   "n": 147,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-it|living split": {
+   "fail": 3,
+   "n": 147,
+   "na": 0,
+   "pct": 2.0,
+   "skip_after_parse": 0
+  },
+  "cl-it|programme": {
+   "fail": 5,
+   "n": 147,
+   "na": 0,
+   "pct": 3.4,
+   "skip_after_parse": 0
+  },
+  "cl-it|room door width": {
+   "fail": 3,
+   "n": 3,
+   "na": 144,
+   "pct": 100.0,
+   "skip_after_parse": 0
+  },
+  "cl-it|room minimum": {
+   "fail": 12,
+   "n": 147,
+   "na": 0,
+   "pct": 8.2,
+   "skip_after_parse": 0
+  },
+  "cl-it|room proportion": {
+   "fail": 2,
+   "n": 147,
+   "na": 0,
+   "pct": 1.4,
+   "skip_after_parse": 0
+  },
+  "cl-it|storeroom ratio": {
+   "fail": 2,
+   "n": 110,
+   "na": 37,
+   "pct": 1.8,
+   "skip_after_parse": 0
+  },
+  "cl-it|tiling": {
+   "fail": 0,
+   "n": 147,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-it|unit access": {
+   "fail": 0,
+   "n": 147,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "cl-it|wall thickness": {
+   "fail": 19,
+   "n": 147,
+   "na": 0,
+   "pct": 12.9,
+   "skip_after_parse": 0
+  },
+  "cl-it|window wall": {
+   "fail": 1,
+   "n": 147,
+   "na": 0,
+   "pct": 0.7,
+   "skip_after_parse": 0
+  },
+  "co-eg|angle regularity": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|bath area": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|bath width": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|bathroom count": {
+   "fail": 0,
+   "n": 22,
+   "na": 8,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|bathroom facing": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|bedroom entry": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|circulation": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|corridor share": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|corridor width": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|daylight reach": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|demising": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|entrance door width": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|escape length": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|exit count": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|geometry admission": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|glazing area": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|hallway end": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|kitchen area": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|kitchen proportion": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|kitchen shape": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|kitchen size": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|living split": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|programme": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|room door width": {
+   "fail": 0,
+   "n": 0,
+   "na": 30,
+   "pct": null,
+   "skip_after_parse": 0
+  },
+  "co-eg|room minimum": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|room proportion": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|storeroom ratio": {
+   "fail": 0,
+   "n": 15,
+   "na": 15,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|tiling": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|unit access": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|wall thickness": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eg|window wall": {
+   "fail": 0,
+   "n": 30,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eo|angle regularity": {
+   "fail": 16,
+   "n": 89,
+   "na": 0,
+   "pct": 18.0,
+   "skip_after_parse": 0
+  },
+  "co-eo|bath area": {
+   "fail": 0,
+   "n": 89,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eo|bath width": {
+   "fail": 0,
+   "n": 89,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eo|bathroom count": {
+   "fail": 0,
+   "n": 62,
+   "na": 27,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eo|bathroom facing": {
+   "fail": 0,
+   "n": 89,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eo|bedroom entry": {
+   "fail": 1,
+   "n": 89,
+   "na": 0,
+   "pct": 1.1,
+   "skip_after_parse": 0
+  },
+  "co-eo|circulation": {
+   "fail": 2,
+   "n": 89,
+   "na": 0,
+   "pct": 2.2,
+   "skip_after_parse": 0
+  },
+  "co-eo|corridor share": {
+   "fail": 2,
+   "n": 89,
+   "na": 0,
+   "pct": 2.2,
+   "skip_after_parse": 0
+  },
+  "co-eo|corridor width": {
+   "fail": 3,
+   "n": 88,
+   "na": 0,
+   "pct": 3.4,
+   "skip_after_parse": 1
+  },
+  "co-eo|daylight reach": {
+   "fail": 1,
+   "n": 89,
+   "na": 0,
+   "pct": 1.1,
+   "skip_after_parse": 0
+  },
+  "co-eo|demising": {
+   "fail": 7,
+   "n": 89,
+   "na": 0,
+   "pct": 7.9,
+   "skip_after_parse": 0
+  },
+  "co-eo|entrance door width": {
+   "fail": 0,
+   "n": 89,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eo|escape length": {
+   "fail": 3,
+   "n": 88,
+   "na": 0,
+   "pct": 3.4,
+   "skip_after_parse": 1
+  },
+  "co-eo|exit count": {
+   "fail": 2,
+   "n": 88,
+   "na": 0,
+   "pct": 2.3,
+   "skip_after_parse": 1
+  },
+  "co-eo|geometry admission": {
+   "fail": 0,
+   "n": 89,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eo|glazing area": {
+   "fail": 0,
+   "n": 89,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eo|hallway end": {
+   "fail": 11,
+   "n": 89,
+   "na": 0,
+   "pct": 12.4,
+   "skip_after_parse": 0
+  },
+  "co-eo|kitchen area": {
+   "fail": 1,
+   "n": 89,
+   "na": 0,
+   "pct": 1.1,
+   "skip_after_parse": 0
+  },
+  "co-eo|kitchen proportion": {
+   "fail": 0,
+   "n": 89,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eo|kitchen shape": {
+   "fail": 0,
+   "n": 89,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eo|kitchen size": {
+   "fail": 0,
+   "n": 89,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eo|living split": {
+   "fail": 2,
+   "n": 89,
+   "na": 0,
+   "pct": 2.2,
+   "skip_after_parse": 0
+  },
+  "co-eo|programme": {
+   "fail": 7,
+   "n": 89,
+   "na": 0,
+   "pct": 7.9,
+   "skip_after_parse": 0
+  },
+  "co-eo|room door width": {
+   "fail": 0,
+   "n": 2,
+   "na": 87,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eo|room minimum": {
+   "fail": 3,
+   "n": 89,
+   "na": 0,
+   "pct": 3.4,
+   "skip_after_parse": 0
+  },
+  "co-eo|room proportion": {
+   "fail": 2,
+   "n": 89,
+   "na": 0,
+   "pct": 2.2,
+   "skip_after_parse": 0
+  },
+  "co-eo|storeroom ratio": {
+   "fail": 0,
+   "n": 43,
+   "na": 46,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eo|tiling": {
+   "fail": 0,
+   "n": 89,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eo|unit access": {
+   "fail": 1,
+   "n": 89,
+   "na": 0,
+   "pct": 1.1,
+   "skip_after_parse": 0
+  },
+  "co-eo|wall thickness": {
+   "fail": 0,
+   "n": 89,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-eo|window wall": {
+   "fail": 0,
+   "n": 89,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-io|angle regularity": {
+   "fail": 16,
+   "n": 90,
+   "na": 0,
+   "pct": 17.8,
+   "skip_after_parse": 0
+  },
+  "co-io|bath area": {
+   "fail": 0,
+   "n": 90,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-io|bath width": {
+   "fail": 0,
+   "n": 90,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-io|bathroom count": {
+   "fail": 47,
+   "n": 63,
+   "na": 27,
+   "pct": 74.6,
+   "skip_after_parse": 0
+  },
+  "co-io|bathroom facing": {
+   "fail": 15,
+   "n": 90,
+   "na": 0,
+   "pct": 16.7,
+   "skip_after_parse": 0
+  },
+  "co-io|bedroom entry": {
+   "fail": 8,
+   "n": 90,
+   "na": 0,
+   "pct": 8.9,
+   "skip_after_parse": 0
+  },
+  "co-io|circulation": {
+   "fail": 40,
+   "n": 90,
+   "na": 0,
+   "pct": 44.4,
+   "skip_after_parse": 0
+  },
+  "co-io|corridor share": {
+   "fail": 35,
+   "n": 90,
+   "na": 0,
+   "pct": 38.9,
+   "skip_after_parse": 0
+  },
+  "co-io|corridor width": {
+   "fail": 14,
+   "n": 89,
+   "na": 0,
+   "pct": 15.7,
+   "skip_after_parse": 1
+  },
+  "co-io|daylight reach": {
+   "fail": 0,
+   "n": 90,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-io|demising": {
+   "fail": 4,
+   "n": 90,
+   "na": 0,
+   "pct": 4.4,
+   "skip_after_parse": 0
+  },
+  "co-io|entrance door width": {
+   "fail": 1,
+   "n": 90,
+   "na": 0,
+   "pct": 1.1,
+   "skip_after_parse": 0
+  },
+  "co-io|escape length": {
+   "fail": 2,
+   "n": 89,
+   "na": 0,
+   "pct": 2.2,
+   "skip_after_parse": 1
+  },
+  "co-io|exit count": {
+   "fail": 1,
+   "n": 89,
+   "na": 0,
+   "pct": 1.1,
+   "skip_after_parse": 1
+  },
+  "co-io|geometry admission": {
+   "fail": 0,
+   "n": 90,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-io|glazing area": {
+   "fail": 0,
+   "n": 90,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-io|hallway end": {
+   "fail": 31,
+   "n": 90,
+   "na": 0,
+   "pct": 34.4,
+   "skip_after_parse": 0
+  },
+  "co-io|kitchen area": {
+   "fail": 0,
+   "n": 90,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-io|kitchen proportion": {
+   "fail": 26,
+   "n": 90,
+   "na": 0,
+   "pct": 28.9,
+   "skip_after_parse": 0
+  },
+  "co-io|kitchen shape": {
+   "fail": 29,
+   "n": 90,
+   "na": 0,
+   "pct": 32.2,
+   "skip_after_parse": 0
+  },
+  "co-io|kitchen size": {
+   "fail": 7,
+   "n": 90,
+   "na": 0,
+   "pct": 7.8,
+   "skip_after_parse": 0
+  },
+  "co-io|living split": {
+   "fail": 4,
+   "n": 90,
+   "na": 0,
+   "pct": 4.4,
+   "skip_after_parse": 0
+  },
+  "co-io|programme": {
+   "fail": 9,
+   "n": 90,
+   "na": 0,
+   "pct": 10.0,
+   "skip_after_parse": 0
+  },
+  "co-io|room door width": {
+   "fail": 0,
+   "n": 2,
+   "na": 88,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-io|room minimum": {
+   "fail": 4,
+   "n": 90,
+   "na": 0,
+   "pct": 4.4,
+   "skip_after_parse": 0
+  },
+  "co-io|room proportion": {
+   "fail": 10,
+   "n": 90,
+   "na": 0,
+   "pct": 11.1,
+   "skip_after_parse": 0
+  },
+  "co-io|storeroom ratio": {
+   "fail": 1,
+   "n": 51,
+   "na": 39,
+   "pct": 2.0,
+   "skip_after_parse": 0
+  },
+  "co-io|tiling": {
+   "fail": 2,
+   "n": 90,
+   "na": 0,
+   "pct": 2.2,
+   "skip_after_parse": 0
+  },
+  "co-io|unit access": {
+   "fail": 1,
+   "n": 90,
+   "na": 0,
+   "pct": 1.1,
+   "skip_after_parse": 0
+  },
+  "co-io|wall thickness": {
+   "fail": 1,
+   "n": 90,
+   "na": 0,
+   "pct": 1.1,
+   "skip_after_parse": 0
+  },
+  "co-io|window wall": {
+   "fail": 0,
+   "n": 90,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-it|angle regularity": {
+   "fail": 23,
+   "n": 150,
+   "na": 0,
+   "pct": 15.3,
+   "skip_after_parse": 0
+  },
+  "co-it|bath area": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-it|bath width": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-it|bathroom count": {
+   "fail": 58,
+   "n": 109,
+   "na": 41,
+   "pct": 53.2,
+   "skip_after_parse": 0
+  },
+  "co-it|bathroom facing": {
+   "fail": 18,
+   "n": 150,
+   "na": 0,
+   "pct": 12.0,
+   "skip_after_parse": 0
+  },
+  "co-it|bedroom entry": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-it|circulation": {
+   "fail": 43,
+   "n": 150,
+   "na": 0,
+   "pct": 28.7,
+   "skip_after_parse": 0
+  },
+  "co-it|corridor share": {
+   "fail": 33,
+   "n": 150,
+   "na": 0,
+   "pct": 22.0,
+   "skip_after_parse": 0
+  },
+  "co-it|corridor width": {
+   "fail": 4,
+   "n": 150,
+   "na": 0,
+   "pct": 2.7,
+   "skip_after_parse": 0
+  },
+  "co-it|daylight reach": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-it|demising": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-it|entrance door width": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-it|escape length": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-it|exit count": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-it|geometry admission": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-it|glazing area": {
+   "fail": 1,
+   "n": 150,
+   "na": 0,
+   "pct": 0.7,
+   "skip_after_parse": 0
+  },
+  "co-it|hallway end": {
+   "fail": 46,
+   "n": 150,
+   "na": 0,
+   "pct": 30.7,
+   "skip_after_parse": 0
+  },
+  "co-it|kitchen area": {
+   "fail": 1,
+   "n": 150,
+   "na": 0,
+   "pct": 0.7,
+   "skip_after_parse": 0
+  },
+  "co-it|kitchen proportion": {
+   "fail": 35,
+   "n": 150,
+   "na": 0,
+   "pct": 23.3,
+   "skip_after_parse": 0
+  },
+  "co-it|kitchen shape": {
+   "fail": 49,
+   "n": 150,
+   "na": 0,
+   "pct": 32.7,
+   "skip_after_parse": 0
+  },
+  "co-it|kitchen size": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-it|living split": {
+   "fail": 13,
+   "n": 150,
+   "na": 0,
+   "pct": 8.7,
+   "skip_after_parse": 0
+  },
+  "co-it|programme": {
+   "fail": 1,
+   "n": 150,
+   "na": 0,
+   "pct": 0.7,
+   "skip_after_parse": 0
+  },
+  "co-it|room door width": {
+   "fail": 0,
+   "n": 3,
+   "na": 147,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-it|room minimum": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-it|room proportion": {
+   "fail": 16,
+   "n": 150,
+   "na": 0,
+   "pct": 10.7,
+   "skip_after_parse": 0
+  },
+  "co-it|storeroom ratio": {
+   "fail": 2,
+   "n": 110,
+   "na": 40,
+   "pct": 1.8,
+   "skip_after_parse": 0
+  },
+  "co-it|tiling": {
+   "fail": 1,
+   "n": 150,
+   "na": 0,
+   "pct": 0.7,
+   "skip_after_parse": 0
+  },
+  "co-it|unit access": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "co-it|wall thickness": {
+   "fail": 8,
+   "n": 150,
+   "na": 0,
+   "pct": 5.3,
+   "skip_after_parse": 0
+  },
+  "co-it|window wall": {
+   "fail": 0,
+   "n": 150,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "qw-eg|angle regularity": {
+   "fail": 7,
+   "n": 90,
+   "na": 0,
+   "pct": 7.8,
+   "skip_after_parse": 0
+  },
+  "qw-eg|bath area": {
+   "fail": 0,
+   "n": 90,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "qw-eg|bath width": {
+   "fail": 4,
+   "n": 90,
+   "na": 0,
+   "pct": 4.4,
+   "skip_after_parse": 0
+  },
+  "qw-eg|bathroom count": {
+   "fail": 2,
+   "n": 62,
+   "na": 28,
+   "pct": 3.2,
+   "skip_after_parse": 0
+  },
+  "qw-eg|bathroom facing": {
+   "fail": 1,
+   "n": 90,
+   "na": 0,
+   "pct": 1.1,
+   "skip_after_parse": 0
+  },
+  "qw-eg|bedroom entry": {
+   "fail": 12,
+   "n": 90,
+   "na": 0,
+   "pct": 13.3,
+   "skip_after_parse": 0
+  },
+  "qw-eg|circulation": {
+   "fail": 9,
+   "n": 90,
+   "na": 0,
+   "pct": 10.0,
+   "skip_after_parse": 0
+  },
+  "qw-eg|corridor share": {
+   "fail": 2,
+   "n": 90,
+   "na": 0,
+   "pct": 2.2,
+   "skip_after_parse": 0
+  },
+  "qw-eg|corridor width": {
+   "fail": 5,
+   "n": 83,
+   "na": 0,
+   "pct": 6.0,
+   "skip_after_parse": 7
+  },
+  "qw-eg|daylight reach": {
+   "fail": 3,
+   "n": 90,
+   "na": 0,
+   "pct": 3.3,
+   "skip_after_parse": 0
+  },
+  "qw-eg|demising": {
+   "fail": 13,
+   "n": 90,
+   "na": 0,
+   "pct": 14.4,
+   "skip_after_parse": 0
+  },
+  "qw-eg|entrance door width": {
+   "fail": 0,
+   "n": 90,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "qw-eg|escape length": {
+   "fail": 3,
+   "n": 83,
+   "na": 0,
+   "pct": 3.6,
+   "skip_after_parse": 7
+  },
+  "qw-eg|exit count": {
+   "fail": 2,
+   "n": 83,
+   "na": 0,
+   "pct": 2.4,
+   "skip_after_parse": 7
+  },
+  "qw-eg|geometry admission": {
+   "fail": 0,
+   "n": 90,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "qw-eg|glazing area": {
+   "fail": 3,
+   "n": 90,
+   "na": 0,
+   "pct": 3.3,
+   "skip_after_parse": 0
+  },
+  "qw-eg|hallway end": {
+   "fail": 6,
+   "n": 90,
+   "na": 0,
+   "pct": 6.7,
+   "skip_after_parse": 0
+  },
+  "qw-eg|kitchen area": {
+   "fail": 1,
+   "n": 90,
+   "na": 0,
+   "pct": 1.1,
+   "skip_after_parse": 0
+  },
+  "qw-eg|kitchen proportion": {
+   "fail": 8,
+   "n": 90,
+   "na": 0,
+   "pct": 8.9,
+   "skip_after_parse": 0
+  },
+  "qw-eg|kitchen shape": {
+   "fail": 5,
+   "n": 90,
+   "na": 0,
+   "pct": 5.6,
+   "skip_after_parse": 0
+  },
+  "qw-eg|kitchen size": {
+   "fail": 1,
+   "n": 90,
+   "na": 0,
+   "pct": 1.1,
+   "skip_after_parse": 0
+  },
+  "qw-eg|living split": {
+   "fail": 3,
+   "n": 90,
+   "na": 0,
+   "pct": 3.3,
+   "skip_after_parse": 0
+  },
+  "qw-eg|programme": {
+   "fail": 3,
+   "n": 90,
+   "na": 0,
+   "pct": 3.3,
+   "skip_after_parse": 0
+  },
+  "qw-eg|room door width": {
+   "fail": 0,
+   "n": 2,
+   "na": 88,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "qw-eg|room minimum": {
+   "fail": 4,
+   "n": 90,
+   "na": 0,
+   "pct": 4.4,
+   "skip_after_parse": 0
+  },
+  "qw-eg|room proportion": {
+   "fail": 2,
+   "n": 90,
+   "na": 0,
+   "pct": 2.2,
+   "skip_after_parse": 0
+  },
+  "qw-eg|storeroom ratio": {
+   "fail": 2,
+   "n": 77,
+   "na": 13,
+   "pct": 2.6,
+   "skip_after_parse": 0
+  },
+  "qw-eg|tiling": {
+   "fail": 3,
+   "n": 90,
+   "na": 0,
+   "pct": 3.3,
+   "skip_after_parse": 0
+  },
+  "qw-eg|unit access": {
+   "fail": 7,
+   "n": 90,
+   "na": 0,
+   "pct": 7.8,
+   "skip_after_parse": 0
+  },
+  "qw-eg|wall thickness": {
+   "fail": 0,
+   "n": 90,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "qw-eg|window wall": {
+   "fail": 3,
+   "n": 90,
+   "na": 0,
+   "pct": 3.3,
+   "skip_after_parse": 0
+  },
+  "qw-eo|angle regularity": {
+   "fail": 24,
+   "n": 89,
+   "na": 0,
+   "pct": 27.0,
+   "skip_after_parse": 0
+  },
+  "qw-eo|bath area": {
+   "fail": 4,
+   "n": 82,
+   "na": 7,
+   "pct": 4.9,
+   "skip_after_parse": 0
+  },
+  "qw-eo|bath width": {
+   "fail": 9,
+   "n": 82,
+   "na": 7,
+   "pct": 11.0,
+   "skip_after_parse": 0
+  },
+  "qw-eo|bathroom count": {
+   "fail": 7,
+   "n": 51,
+   "na": 38,
+   "pct": 13.7,
+   "skip_after_parse": 0
+  },
+  "qw-eo|bathroom facing": {
+   "fail": 1,
+   "n": 74,
+   "na": 15,
+   "pct": 1.4,
+   "skip_after_parse": 0
+  },
+  "qw-eo|bedroom entry": {
+   "fail": 17,
+   "n": 84,
+   "na": 5,
+   "pct": 20.2,
+   "skip_after_parse": 0
+  },
+  "qw-eo|circulation": {
+   "fail": 37,
+   "n": 81,
+   "na": 8,
+   "pct": 45.7,
+   "skip_after_parse": 0
+  },
+  "qw-eo|corridor share": {
+   "fail": 2,
+   "n": 89,
+   "na": 0,
+   "pct": 2.2,
+   "skip_after_parse": 0
+  },
+  "qw-eo|corridor width": {
+   "fail": 5,
+   "n": 48,
+   "na": 0,
+   "pct": 10.4,
+   "skip_after_parse": 41
+  },
+  "qw-eo|daylight reach": {
+   "fail": 0,
+   "n": 86,
+   "na": 3,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "qw-eo|demising": {
+   "fail": 52,
+   "n": 89,
+   "na": 0,
+   "pct": 58.4,
+   "skip_after_parse": 0
+  },
+  "qw-eo|entrance door width": {
+   "fail": 8,
+   "n": 89,
+   "na": 0,
+   "pct": 9.0,
+   "skip_after_parse": 0
+  },
+  "qw-eo|escape length": {
+   "fail": 4,
+   "n": 48,
+   "na": 0,
+   "pct": 8.3,
+   "skip_after_parse": 41
+  },
+  "qw-eo|exit count": {
+   "fail": 4,
+   "n": 48,
+   "na": 0,
+   "pct": 8.3,
+   "skip_after_parse": 41
+  },
+  "qw-eo|geometry admission": {
+   "fail": 0,
+   "n": 89,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "qw-eo|glazing area": {
+   "fail": 1,
+   "n": 86,
+   "na": 3,
+   "pct": 1.2,
+   "skip_after_parse": 0
+  },
+  "qw-eo|hallway end": {
+   "fail": 16,
+   "n": 81,
+   "na": 8,
+   "pct": 19.8,
+   "skip_after_parse": 0
+  },
+  "qw-eo|kitchen area": {
+   "fail": 7,
+   "n": 85,
+   "na": 4,
+   "pct": 8.2,
+   "skip_after_parse": 0
+  },
+  "qw-eo|kitchen proportion": {
+   "fail": 17,
+   "n": 85,
+   "na": 4,
+   "pct": 20.0,
+   "skip_after_parse": 0
+  },
+  "qw-eo|kitchen shape": {
+   "fail": 16,
+   "n": 85,
+   "na": 4,
+   "pct": 18.8,
+   "skip_after_parse": 0
+  },
+  "qw-eo|kitchen size": {
+   "fail": 6,
+   "n": 76,
+   "na": 13,
+   "pct": 7.9,
+   "skip_after_parse": 0
+  },
+  "qw-eo|living split": {
+   "fail": 17,
+   "n": 84,
+   "na": 5,
+   "pct": 20.2,
+   "skip_after_parse": 0
+  },
+  "qw-eo|programme": {
+   "fail": 54,
+   "n": 89,
+   "na": 0,
+   "pct": 60.7,
+   "skip_after_parse": 0
+  },
+  "qw-eo|room door width": {
+   "fail": 0,
+   "n": 2,
+   "na": 87,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "qw-eo|room minimum": {
+   "fail": 20,
+   "n": 89,
+   "na": 0,
+   "pct": 22.5,
+   "skip_after_parse": 0
+  },
+  "qw-eo|room proportion": {
+   "fail": 12,
+   "n": 86,
+   "na": 3,
+   "pct": 14.0,
+   "skip_after_parse": 0
+  },
+  "qw-eo|storeroom ratio": {
+   "fail": 3,
+   "n": 60,
+   "na": 29,
+   "pct": 5.0,
+   "skip_after_parse": 0
+  },
+  "qw-eo|tiling": {
+   "fail": 9,
+   "n": 89,
+   "na": 0,
+   "pct": 10.1,
+   "skip_after_parse": 0
+  },
+  "qw-eo|unit access": {
+   "fail": 41,
+   "n": 89,
+   "na": 0,
+   "pct": 46.1,
+   "skip_after_parse": 0
+  },
+  "qw-eo|wall thickness": {
+   "fail": 0,
+   "n": 89,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "qw-eo|window wall": {
+   "fail": 1,
+   "n": 89,
+   "na": 0,
+   "pct": 1.1,
+   "skip_after_parse": 0
+  },
+  "qw-io|angle regularity": {
+   "fail": 33,
+   "n": 89,
+   "na": 0,
+   "pct": 37.1,
+   "skip_after_parse": 0
+  },
+  "qw-io|bath area": {
+   "fail": 0,
+   "n": 80,
+   "na": 9,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "qw-io|bath width": {
+   "fail": 7,
+   "n": 80,
+   "na": 9,
+   "pct": 8.8,
+   "skip_after_parse": 0
+  },
+  "qw-io|bathroom count": {
+   "fail": 30,
+   "n": 52,
+   "na": 37,
+   "pct": 57.7,
+   "skip_after_parse": 0
+  },
+  "qw-io|bathroom facing": {
+   "fail": 8,
+   "n": 74,
+   "na": 15,
+   "pct": 10.8,
+   "skip_after_parse": 0
+  },
+  "qw-io|bedroom entry": {
+   "fail": 27,
+   "n": 85,
+   "na": 4,
+   "pct": 31.8,
+   "skip_after_parse": 0
+  },
+  "qw-io|circulation": {
+   "fail": 59,
+   "n": 83,
+   "na": 6,
+   "pct": 71.1,
+   "skip_after_parse": 0
+  },
+  "qw-io|corridor share": {
+   "fail": 19,
+   "n": 89,
+   "na": 0,
+   "pct": 21.3,
+   "skip_after_parse": 0
+  },
+  "qw-io|corridor width": {
+   "fail": 16,
+   "n": 50,
+   "na": 0,
+   "pct": 32.0,
+   "skip_after_parse": 39
+  },
+  "qw-io|daylight reach": {
+   "fail": 18,
+   "n": 87,
+   "na": 2,
+   "pct": 20.7,
+   "skip_after_parse": 0
+  },
+  "qw-io|demising": {
+   "fail": 60,
+   "n": 89,
+   "na": 0,
+   "pct": 67.4,
+   "skip_after_parse": 0
+  },
+  "qw-io|entrance door width": {
+   "fail": 17,
+   "n": 89,
+   "na": 0,
+   "pct": 19.1,
+   "skip_after_parse": 0
+  },
+  "qw-io|escape length": {
+   "fail": 7,
+   "n": 50,
+   "na": 0,
+   "pct": 14.0,
+   "skip_after_parse": 39
+  },
+  "qw-io|exit count": {
+   "fail": 7,
+   "n": 50,
+   "na": 0,
+   "pct": 14.0,
+   "skip_after_parse": 39
+  },
+  "qw-io|geometry admission": {
+   "fail": 0,
+   "n": 89,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "qw-io|glazing area": {
+   "fail": 18,
+   "n": 87,
+   "na": 2,
+   "pct": 20.7,
+   "skip_after_parse": 0
+  },
+  "qw-io|hallway end": {
+   "fail": 27,
+   "n": 83,
+   "na": 6,
+   "pct": 32.5,
+   "skip_after_parse": 0
+  },
+  "qw-io|kitchen area": {
+   "fail": 4,
+   "n": 82,
+   "na": 7,
+   "pct": 4.9,
+   "skip_after_parse": 0
+  },
+  "qw-io|kitchen proportion": {
+   "fail": 37,
+   "n": 82,
+   "na": 7,
+   "pct": 45.1,
+   "skip_after_parse": 0
+  },
+  "qw-io|kitchen shape": {
+   "fail": 17,
+   "n": 82,
+   "na": 7,
+   "pct": 20.7,
+   "skip_after_parse": 0
+  },
+  "qw-io|kitchen size": {
+   "fail": 8,
+   "n": 75,
+   "na": 14,
+   "pct": 10.7,
+   "skip_after_parse": 0
+  },
+  "qw-io|living split": {
+   "fail": 22,
+   "n": 84,
+   "na": 5,
+   "pct": 26.2,
+   "skip_after_parse": 0
+  },
+  "qw-io|programme": {
+   "fail": 60,
+   "n": 89,
+   "na": 0,
+   "pct": 67.4,
+   "skip_after_parse": 0
+  },
+  "qw-io|room door width": {
+   "fail": 1,
+   "n": 2,
+   "na": 87,
+   "pct": 50.0,
+   "skip_after_parse": 0
+  },
+  "qw-io|room minimum": {
+   "fail": 35,
+   "n": 89,
+   "na": 0,
+   "pct": 39.3,
+   "skip_after_parse": 0
+  },
+  "qw-io|room proportion": {
+   "fail": 25,
+   "n": 87,
+   "na": 2,
+   "pct": 28.7,
+   "skip_after_parse": 0
+  },
+  "qw-io|storeroom ratio": {
+   "fail": 11,
+   "n": 72,
+   "na": 17,
+   "pct": 15.3,
+   "skip_after_parse": 0
+  },
+  "qw-io|tiling": {
+   "fail": 15,
+   "n": 89,
+   "na": 0,
+   "pct": 16.9,
+   "skip_after_parse": 0
+  },
+  "qw-io|unit access": {
+   "fail": 39,
+   "n": 89,
+   "na": 0,
+   "pct": 43.8,
+   "skip_after_parse": 0
+  },
+  "qw-io|wall thickness": {
+   "fail": 5,
+   "n": 89,
+   "na": 0,
+   "pct": 5.6,
+   "skip_after_parse": 0
+  },
+  "qw-io|window wall": {
+   "fail": 19,
+   "n": 89,
+   "na": 0,
+   "pct": 21.3,
+   "skip_after_parse": 0
+  },
+  "qw-it|angle regularity": {
+   "fail": 35,
+   "n": 143,
+   "na": 0,
+   "pct": 24.5,
+   "skip_after_parse": 0
+  },
+  "qw-it|bath area": {
+   "fail": 0,
+   "n": 143,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "qw-it|bath width": {
+   "fail": 19,
+   "n": 143,
+   "na": 0,
+   "pct": 13.3,
+   "skip_after_parse": 0
+  },
+  "qw-it|bathroom count": {
+   "fail": 61,
+   "n": 102,
+   "na": 41,
+   "pct": 59.8,
+   "skip_after_parse": 0
+  },
+  "qw-it|bathroom facing": {
+   "fail": 16,
+   "n": 143,
+   "na": 0,
+   "pct": 11.2,
+   "skip_after_parse": 0
+  },
+  "qw-it|bedroom entry": {
+   "fail": 50,
+   "n": 143,
+   "na": 0,
+   "pct": 35.0,
+   "skip_after_parse": 0
+  },
+  "qw-it|circulation": {
+   "fail": 91,
+   "n": 143,
+   "na": 0,
+   "pct": 63.6,
+   "skip_after_parse": 0
+  },
+  "qw-it|corridor share": {
+   "fail": 42,
+   "n": 143,
+   "na": 0,
+   "pct": 29.4,
+   "skip_after_parse": 0
+  },
+  "qw-it|corridor width": {
+   "fail": 46,
+   "n": 118,
+   "na": 0,
+   "pct": 39.0,
+   "skip_after_parse": 25
+  },
+  "qw-it|daylight reach": {
+   "fail": 17,
+   "n": 143,
+   "na": 0,
+   "pct": 11.9,
+   "skip_after_parse": 0
+  },
+  "qw-it|demising": {
+   "fail": 34,
+   "n": 143,
+   "na": 0,
+   "pct": 23.8,
+   "skip_after_parse": 0
+  },
+  "qw-it|entrance door width": {
+   "fail": 15,
+   "n": 143,
+   "na": 0,
+   "pct": 10.5,
+   "skip_after_parse": 0
+  },
+  "qw-it|escape length": {
+   "fail": 19,
+   "n": 118,
+   "na": 0,
+   "pct": 16.1,
+   "skip_after_parse": 25
+  },
+  "qw-it|exit count": {
+   "fail": 18,
+   "n": 118,
+   "na": 0,
+   "pct": 15.3,
+   "skip_after_parse": 25
+  },
+  "qw-it|geometry admission": {
+   "fail": 0,
+   "n": 143,
+   "na": 0,
+   "pct": 0.0,
+   "skip_after_parse": 0
+  },
+  "qw-it|glazing area": {
+   "fail": 19,
+   "n": 143,
+   "na": 0,
+   "pct": 13.3,
+   "skip_after_parse": 0
+  },
+  "qw-it|hallway end": {
+   "fail": 41,
+   "n": 143,
+   "na": 0,
+   "pct": 28.7,
+   "skip_after_parse": 0
+  },
+  "qw-it|kitchen area": {
+   "fail": 2,
+   "n": 143,
+   "na": 0,
+   "pct": 1.4,
+   "skip_after_parse": 0
+  },
+  "qw-it|kitchen proportion": {
+   "fail": 65,
+   "n": 143,
+   "na": 0,
+   "pct": 45.5,
+   "skip_after_parse": 0
+  },
+  "qw-it|kitchen shape": {
+   "fail": 25,
+   "n": 143,
+   "na": 0,
+   "pct": 17.5,
+   "skip_after_parse": 0
+  },
+  "qw-it|kitchen size": {
+   "fail": 8,
+   "n": 143,
+   "na": 0,
+   "pct": 5.6,
+   "skip_after_parse": 0
+  },
+  "qw-it|living split": {
+   "fail": 5,
+   "n": 143,
+   "na": 0,
+   "pct": 3.5,
+   "skip_after_parse": 0
+  },
+  "qw-it|programme": {
+   "fail": 8,
+   "n": 143,
+   "na": 0,
+   "pct": 5.6,
+   "skip_after_parse": 0
+  },
+  "qw-it|room door width": {
+   "fail": 3,
+   "n": 3,
+   "na": 140,
+   "pct": 100.0,
+   "skip_after_parse": 0
+  },
+  "qw-it|room minimum": {
+   "fail": 41,
+   "n": 143,
+   "na": 0,
+   "pct": 28.7,
+   "skip_after_parse": 0
+  },
+  "qw-it|room proportion": {
+   "fail": 38,
+   "n": 143,
+   "na": 0,
+   "pct": 26.6,
+   "skip_after_parse": 0
+  },
+  "qw-it|storeroom ratio": {
+   "fail": 31,
+   "n": 128,
+   "na": 15,
+   "pct": 24.2,
+   "skip_after_parse": 0
+  },
+  "qw-it|tiling": {
+   "fail": 9,
+   "n": 143,
+   "na": 0,
+   "pct": 6.3,
+   "skip_after_parse": 0
+  },
+  "qw-it|unit access": {
+   "fail": 25,
+   "n": 143,
+   "na": 0,
+   "pct": 17.5,
+   "skip_after_parse": 0
+  },
+  "qw-it|wall thickness": {
+   "fail": 6,
+   "n": 143,
+   "na": 0,
+   "pct": 4.2,
+   "skip_after_parse": 0
+  },
+  "qw-it|window wall": {
+   "fail": 17,
+   "n": 143,
+   "na": 0,
+   "pct": 11.9,
+   "skip_after_parse": 0
+  }
+ },
+ "runs_per_cell": {
+  "claude|explicit-grader": 30,
+  "claude|explicit-once": 90,
+  "claude|implicit-once": 90,
+  "claude|implicit-tools": 150,
+  "codex|explicit-grader": 30,
+  "codex|explicit-once": 90,
+  "codex|implicit-once": 90,
+  "codex|implicit-tools": 150,
+  "qwen|explicit-grader": 90,
+  "qwen|explicit-once": 90,
+  "qwen|implicit-once": 90,
+  "qwen|implicit-tools": 150
+ },
+ "sanity_all_pass_vs_expected": {
+  "claude|explicit-grader": [
+   30,
+   30
+  ],
+  "claude|explicit-once": [
+   68,
+   68
+  ],
+  "claude|implicit-once": [
+   16,
+   16
+  ],
+  "claude|implicit-tools": [
+   17,
+   17
+  ],
+  "codex|explicit-grader": [
+   30,
+   30
+  ],
+  "codex|explicit-once": [
+   52,
+   52
+  ],
+  "codex|implicit-once": [
+   4,
+   4
+  ],
+  "codex|implicit-tools": [
+   18,
+   18
+  ]
+ },
+ "tier_rule_inconsistencies": {
+  "practice": 1
+ }
+}

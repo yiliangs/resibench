@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="950">
+<polygon points="204.2,590.2 188.4,558.4 179.8,562.6 176.4,564.2 150.8,499.4 131.2,450.0 130.2,448.0 69.6,295.0 68.8,293.0 20.0,170.4 23.0,169.2 121.8,130.6 127.6,144.8 336.0,64.0 336.0,63.8 336.6,63.8 339.2,62.8 339.4,63.4 431.8,51.6 437.0,50.2 437.2,51.0 437.6,51.0 438.0,54.0 449.8,97.0 483.0,219.6 485.0,218.8 487.0,224.2 486.0,224.4 487.8,229.4 490.4,236.0 502.2,266.2 505.6,274.8 550.6,390.0 557.4,386.8 578.8,377.4 581.0,382.4 580.0,382.8 620.0,462.8 625.0,473.2 630.8,484.4 633.2,489.0 633.2,489.2 658.6,540.4 671.6,534.0 699.4,520.2 700.6,522.2 701.6,524.4 701.2,524.6 732.8,588.0 771.0,664.6 771.2,665.0 717.6,691.8 666.4,717.2 671.8,727.8 685.0,754.4 684.8,754.4 685.2,755.0 528.6,833.2 475.4,859.6 483.0,874.8 372.2,930.0 320.0,824.6 315.8,816.0 315.6,815.4 314.2,813.0 313.6,811.6 239.8,662.0 239.0,660.6" fill="#eee" stroke="black" stroke-width="2"/>
+<polygon points="655.4,542.0 558.8,590.2 560.0,592.6 559.8,592.8 572.2,617.6 544.6,631.2 527.8,597.4 525.2,592.2 511.2,564.0 511.0,563.8 511.2,563.6 505.8,552.8 629.8,490.8" fill="red" opacity="0.6"/>
+<polygon points="584.8,547.4 583.2,544.2 550.4,560.6 552.0,563.8" fill="#eee"/>
+<polygon points="476.0,581.6 506.4,566.4 520.6,594.6 490.2,609.8" fill="blue" opacity="0.6"/>
+<polygon points="380.8,265.6 482.6,225.8 503.4,279.0 373.2,329.8 341.2,247.6 369.6,236.6 378.8,260.2" fill="red" opacity="0.6"/>
+<polygon points="432.2,277.4 430.8,274.0 395.6,288.0 397.0,291.2" fill="#eee"/>
+<polygon points="319.8,303.4 352.0,290.8 363.4,320.4 331.4,333.0" fill="blue" opacity="0.6"/>
+<line x1="20.0" y1="930.0" x2="20.0" y2="30.0" stroke="#ccc"/>
+<text x="20.0" y="945.0" font-size="12">0</text>
+<line x1="120.0" y1="930.0" x2="120.0" y2="30.0" stroke="#ccc"/>
+<text x="120.0" y="945.0" font-size="12">5</text>
+<line x1="220.0" y1="930.0" x2="220.0" y2="30.0" stroke="#ccc"/>
+<text x="220.0" y="945.0" font-size="12">10</text>
+<line x1="320.0" y1="930.0" x2="320.0" y2="30.0" stroke="#ccc"/>
+<text x="320.0" y="945.0" font-size="12">15</text>
+<line x1="420.0" y1="930.0" x2="420.0" y2="30.0" stroke="#ccc"/>
+<text x="420.0" y="945.0" font-size="12">20</text>
+<line x1="520.0" y1="930.0" x2="520.0" y2="30.0" stroke="#ccc"/>
+<text x="520.0" y="945.0" font-size="12">25</text>
+<line x1="620.0" y1="930.0" x2="620.0" y2="30.0" stroke="#ccc"/>
+<text x="620.0" y="945.0" font-size="12">30</text>
+<line x1="720.0" y1="930.0" x2="720.0" y2="30.0" stroke="#ccc"/>
+<text x="720.0" y="945.0" font-size="12">35</text>
+<line x1="20.0" y1="930.0" x2="820.0" y2="930.0" stroke="#ccc"/>
+<text x="2" y="930.0" font-size="12">0</text>
+<line x1="20.0" y1="830.0" x2="820.0" y2="830.0" stroke="#ccc"/>
+<text x="2" y="830.0" font-size="12">5</text>
+<line x1="20.0" y1="730.0" x2="820.0" y2="730.0" stroke="#ccc"/>
+<text x="2" y="730.0" font-size="12">10</text>
+<line x1="20.0" y1="630.0" x2="820.0" y2="630.0" stroke="#ccc"/>
+<text x="2" y="630.0" font-size="12">15</text>
+<line x1="20.0" y1="530.0" x2="820.0" y2="530.0" stroke="#ccc"/>
+<text x="2" y="530.0" font-size="12">20</text>
+<line x1="20.0" y1="430.0" x2="820.0" y2="430.0" stroke="#ccc"/>
+<text x="2" y="430.0" font-size="12">25</text>
+<line x1="20.0" y1="330.0" x2="820.0" y2="330.0" stroke="#ccc"/>
+<text x="2" y="330.0" font-size="12">30</text>
+<line x1="20.0" y1="230.0" x2="820.0" y2="230.0" stroke="#ccc"/>
+<text x="2" y="230.0" font-size="12">35</text>
+<line x1="20.0" y1="130.0" x2="820.0" y2="130.0" stroke="#ccc"/>
+<text x="2" y="130.0" font-size="12">40</text>
+<text x="204.2" y="590.2" font-size="9" fill="green">0</text>
+<text x="188.4" y="558.4" font-size="9" fill="green">1</text>
+<text x="179.8" y="562.6" font-size="9" fill="green">2</text>
+<text x="176.4" y="564.2" font-size="9" fill="green">3</text>
+<text x="150.8" y="499.4" font-size="9" fill="green">4</text>
+<text x="131.2" y="450.0" font-size="9" fill="green">5</text>
+<text x="130.2" y="448.0" font-size="9" fill="green">6</text>
+<text x="69.6" y="295.0" font-size="9" fill="green">7</text>
+<text x="68.8" y="293.0" font-size="9" fill="green">8</text>
+<text x="20.0" y="170.4" font-size="9" fill="green">9</text>
+<text x="23.0" y="169.2" font-size="9" fill="green">10</text>
+<text x="121.8" y="130.6" font-size="9" fill="green">11</text>
+<text x="127.6" y="144.8" font-size="9" fill="green">12</text>
+<text x="336.0" y="64.0" font-size="9" fill="green">13</text>
+<text x="336.0" y="63.8" font-size="9" fill="green">14</text>
+<text x="336.6" y="63.8" font-size="9" fill="green">15</text>
+<text x="339.2" y="62.8" font-size="9" fill="green">16</text>
+<text x="339.4" y="63.4" font-size="9" fill="green">17</text>
+<text x="431.8" y="51.6" font-size="9" fill="green">18</text>
+<text x="437.0" y="50.2" font-size="9" fill="green">19</text>
+<text x="437.2" y="51.0" font-size="9" fill="green">20</text>
+<text x="437.6" y="51.0" font-size="9" fill="green">21</text>
+<text x="438.0" y="54.0" font-size="9" fill="green">22</text>
+<text x="449.8" y="97.0" font-size="9" fill="green">23</text>
+<text x="483.0" y="219.6" font-size="9" fill="green">24</text>
+<text x="485.0" y="218.8" font-size="9" fill="green">25</text>
+<text x="487.0" y="224.2" font-size="9" fill="green">26</text>
+<text x="486.0" y="224.4" font-size="9" fill="green">27</text>
+<text x="487.8" y="229.4" font-size="9" fill="green">28</text>
+<text x="490.4" y="236.0" font-size="9" fill="green">29</text>
+<text x="502.2" y="266.2" font-size="9" fill="green">30</text>
+<text x="505.6" y="274.8" font-size="9" fill="green">31</text>
+<text x="550.6" y="390.0" font-size="9" fill="green">32</text>
+<text x="557.4" y="386.8" font-size="9" fill="green">33</text>
+<text x="578.8" y="377.4" font-size="9" fill="green">34</text>
+<text x="581.0" y="382.4" font-size="9" fill="green">35</text>
+<text x="580.0" y="382.8" font-size="9" fill="green">36</text>
+<text x="620.0" y="462.8" font-size="9" fill="green">37</text>
+<text x="625.0" y="473.2" font-size="9" fill="green">38</text>
+<text x="630.8" y="484.4" font-size="9" fill="green">39</text>
+<text x="633.2" y="489.0" font-size="9" fill="green">40</text>
+<text x="633.2" y="489.2" font-size="9" fill="green">41</text>
+<text x="658.6" y="540.4" font-size="9" fill="green">42</text>
+<text x="671.6" y="534.0" font-size="9" fill="green">43</text>
+<text x="699.4" y="520.2" font-size="9" fill="green">44</text>
+<text x="700.6" y="522.2" font-size="9" fill="green">45</text>
+<text x="701.6" y="524.4" font-size="9" fill="green">46</text>
+<text x="701.2" y="524.6" font-size="9" fill="green">47</text>
+<text x="732.8" y="588.0" font-size="9" fill="green">48</text>
+<text x="771.0" y="664.6" font-size="9" fill="green">49</text>
+<text x="771.2" y="665.0" font-size="9" fill="green">50</text>
+<text x="717.6" y="691.8" font-size="9" fill="green">51</text>
+<text x="666.4" y="717.2" font-size="9" fill="green">52</text>
+<text x="671.8" y="727.8" font-size="9" fill="green">53</text>
+<text x="685.0" y="754.4" font-size="9" fill="green">54</text>
+<text x="684.8" y="754.4" font-size="9" fill="green">55</text>
+<text x="685.2" y="755.0" font-size="9" fill="green">56</text>
+<text x="528.6" y="833.2" font-size="9" fill="green">57</text>
+<text x="475.4" y="859.6" font-size="9" fill="green">58</text>
+<text x="483.0" y="874.8" font-size="9" fill="green">59</text>
+<text x="372.2" y="930.0" font-size="9" fill="green">60</text>
+<text x="320.0" y="824.6" font-size="9" fill="green">61</text>
+<text x="315.8" y="816.0" font-size="9" fill="green">62</text>
+<text x="315.6" y="815.4" font-size="9" fill="green">63</text>
+<text x="314.2" y="813.0" font-size="9" fill="green">64</text>
+<text x="313.6" y="811.6" font-size="9" fill="green">65</text>
+<text x="239.8" y="662.0" font-size="9" fill="green">66</text>
+<text x="239.0" y="660.6" font-size="9" fill="green">67</text>
+</svg>

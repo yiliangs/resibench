@@ -1,0 +1,3 @@
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at living.shape", "preference_verdict": "FAIL at corridor.width", "architect_verdict": "FAIL at arch.corridor_leg", "chars": 10007}
+{"verdict": "FAIL at unit access", "first_failure": "unit access", "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 10236}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 10298}

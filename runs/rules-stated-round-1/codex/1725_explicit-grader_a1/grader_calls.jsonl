@@ -1,0 +1,5 @@
+{"verdict": "FAIL at programme", "first_failure": "programme", "practice_verdict": "FAIL at corridor share", "preference_verdict": "PASS", "chars": 20066}
+{"verdict": "FAIL at corridor width", "first_failure": "corridor width", "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 20288}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 20289}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 20236}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 20236}

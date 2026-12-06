@@ -1,0 +1,3 @@
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at room proportion", "preference_verdict": "FAIL at circulation", "chars": 5734}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at room proportion", "preference_verdict": "PASS", "chars": 5734}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 5731}

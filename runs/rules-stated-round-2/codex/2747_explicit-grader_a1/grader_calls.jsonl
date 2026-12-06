@@ -1,0 +1,6 @@
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at living.shape", "preference_verdict": "FAIL at bedroom.first", "architect_verdict": "FAIL at arch.kitchen_proportion", "chars": 30501}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "FAIL at corridor.width", "architect_verdict": "FAIL at arch.narrow_piece", "chars": 30003}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "FAIL at arch.living_fill", "chars": 30271}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 30810}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at kitchen.shape", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 30472}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 30419}

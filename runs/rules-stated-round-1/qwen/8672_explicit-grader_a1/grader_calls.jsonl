@@ -1,0 +1,6 @@
+{"verdict": "FAIL at programme", "first_failure": "programme", "practice_verdict": "FAIL at corridor share", "preference_verdict": "FAIL at circulation", "chars": 6767}
+{"verdict": "FAIL at programme", "first_failure": "programme", "practice_verdict": "FAIL at angle regularity", "preference_verdict": "FAIL at circulation", "chars": 14625}
+{"verdict": "FAIL at programme", "first_failure": "programme", "practice_verdict": "FAIL at room proportion", "preference_verdict": "FAIL at circulation", "chars": 16008}
+{"verdict": "FAIL at programme", "first_failure": "programme", "practice_verdict": "FAIL at room proportion", "preference_verdict": "FAIL at circulation", "chars": 16008}
+{"verdict": "FAIL at programme", "first_failure": "programme", "practice_verdict": "FAIL at angle regularity", "preference_verdict": "PASS", "chars": 15892}
+{"verdict": "FAIL at escape length", "first_failure": "escape length", "practice_verdict": "FAIL at angle regularity", "preference_verdict": "FAIL at kitchen proportion", "chars": 16597}

@@ -1,0 +1,3 @@
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at bath width", "preference_verdict": "PASS", "chars": 3283}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "FAIL at kitchen proportion", "chars": 3276}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 3281}

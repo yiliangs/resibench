@@ -1,0 +1,6 @@
+{"verdict": "FAIL at programme", "first_failure": "programme", "practice_verdict": "FAIL at hallway end", "preference_verdict": "FAIL at circulation", "chars": 12302}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at angle regularity", "preference_verdict": "PASS", "chars": 12466}
+{"verdict": "FAIL at corridor width", "first_failure": "corridor width", "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 12623}
+{"verdict": "FAIL at corridor width", "first_failure": "corridor width", "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 12749}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at hallway end", "preference_verdict": "FAIL at circulation", "chars": 12748}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 12745}

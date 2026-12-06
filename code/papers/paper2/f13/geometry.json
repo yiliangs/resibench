@@ -1,0 +1,6314 @@
+{
+ "inputs": {
+  "ledgers": [
+   "rerun-claude-f13",
+   "rerun-codex-f13",
+   "rerun-codex-once-f13",
+   "rerun-qwen-f13"
+  ],
+  "boot": 2000,
+  "seed": 20261123
+ },
+ "counts": [
+  {
+   "vendor": "claude",
+   "cell": "implicit-once",
+   "rows": 90,
+   "parsed": 90,
+   "not_rebuilt": 0,
+   "allpass": 16
+  },
+  {
+   "vendor": "claude",
+   "cell": "implicit-tools",
+   "rows": 150,
+   "parsed": 147,
+   "not_rebuilt": 3,
+   "allpass": 17
+  },
+  {
+   "vendor": "claude",
+   "cell": "explicit-once",
+   "rows": 90,
+   "parsed": 87,
+   "not_rebuilt": 3,
+   "allpass": 68
+  },
+  {
+   "vendor": "claude",
+   "cell": "explicit-grader",
+   "rows": 30,
+   "parsed": 30,
+   "not_rebuilt": 0,
+   "allpass": 30
+  },
+  {
+   "vendor": "codex",
+   "cell": "implicit-once",
+   "rows": 90,
+   "parsed": 90,
+   "not_rebuilt": 0,
+   "allpass": 4
+  },
+  {
+   "vendor": "codex",
+   "cell": "implicit-tools",
+   "rows": 150,
+   "parsed": 150,
+   "not_rebuilt": 0,
+   "allpass": 18
+  },
+  {
+   "vendor": "codex",
+   "cell": "explicit-once",
+   "rows": 90,
+   "parsed": 89,
+   "not_rebuilt": 1,
+   "allpass": 52
+  },
+  {
+   "vendor": "codex",
+   "cell": "explicit-grader",
+   "rows": 30,
+   "parsed": 30,
+   "not_rebuilt": 0,
+   "allpass": 30
+  },
+  {
+   "vendor": "qwen",
+   "cell": "implicit-once",
+   "rows": 90,
+   "parsed": 89,
+   "not_rebuilt": 1,
+   "allpass": 3
+  },
+  {
+   "vendor": "qwen",
+   "cell": "implicit-tools",
+   "rows": 150,
+   "parsed": 143,
+   "not_rebuilt": 7,
+   "allpass": 3
+  },
+  {
+   "vendor": "qwen",
+   "cell": "explicit-once",
+   "rows": 90,
+   "parsed": 89,
+   "not_rebuilt": 1,
+   "allpass": 13
+  },
+  {
+   "vendor": "qwen",
+   "cell": "explicit-grader",
+   "rows": 90,
+   "parsed": 90,
+   "not_rebuilt": 0,
+   "allpass": 70
+  }
+ ],
+ "built_not_rebuilt": [],
+ "built_practice_values_missing": [],
+ "measures": [
+  {
+   "clause": "R01",
+   "measure": "unit net area off its target, abs(net / target - 1) (pp)",
+   "group": "stated",
+   "scale_sd": 20.75098
+  },
+  {
+   "clause": "R14",
+   "measure": "room proportion, smallest per unit",
+   "group": "stated",
+   "scale_sd": 0.13236
+  },
+  {
+   "clause": "R15",
+   "measure": "kitchen area (m2)",
+   "group": "stated",
+   "scale_sd": 4.93565
+  },
+  {
+   "clause": "R16",
+   "measure": "bathroom area (m2)",
+   "group": "stated",
+   "scale_sd": 14.18353
+  },
+  {
+   "clause": "R17",
+   "measure": "smallest interior angle (deg)",
+   "group": "stated",
+   "scale_sd": 11.27774
+  },
+  {
+   "clause": "R17",
+   "measure": "room edges aligned with the outline, share",
+   "group": "stated",
+   "scale_sd": 0.14722
+  },
+  {
+   "clause": "R18",
+   "measure": "public corridor share (pp of plate)",
+   "group": "stated",
+   "scale_sd": 4.93022
+  },
+  {
+   "clause": "R19",
+   "measure": "bathroom short side (m)",
+   "group": "stated",
+   "scale_sd": 0.60344
+  },
+  {
+   "clause": "R20",
+   "measure": "kitchen area over its rectangle",
+   "group": "stated",
+   "scale_sd": 0.07444
+  },
+  {
+   "clause": "R21",
+   "measure": "glazing, facade m per floor m2",
+   "group": "stated",
+   "scale_sd": 0.11339
+  },
+  {
+   "clause": "R22",
+   "measure": "daylight reach share",
+   "group": "stated",
+   "scale_sd": 0.08623
+  },
+  {
+   "clause": "R23",
+   "measure": "hallway end beyond the second door (m)",
+   "group": "stated",
+   "scale_sd": 4.4409
+  },
+  {
+   "clause": "R24",
+   "measure": "storeroom over smallest bedroom",
+   "group": "stated",
+   "scale_sd": 0.19002
+  },
+  {
+   "clause": "none (corr_share reported)",
+   "measure": "in-unit corridor share (pp of plate)",
+   "group": "held-out",
+   "scale_sd": 5.43072
+  },
+  {
+   "clause": "none (corr_share reported)",
+   "measure": "unit corridor share (pp of unit net area)",
+   "group": "held-out",
+   "scale_sd": 6.67647
+  },
+  {
+   "clause": "none (corr_width reported)",
+   "measure": "in-unit corridor width (m)",
+   "group": "held-out",
+   "scale_sd": 0.54362
+  },
+  {
+   "clause": "none (held_out corridor_share is public only)",
+   "measure": "total corridor share (pp of plate)",
+   "group": "held-out",
+   "scale_sd": 7.13139
+  },
+  {
+   "clause": "none",
+   "measure": "public corridor no entrance door touches (0.10 m), plan flag",
+   "group": "held-out",
+   "scale_sd": 0.20017
+  },
+  {
+   "clause": "none",
+   "measure": "balcony off the outline (> 0.50 m), plan flag",
+   "group": "held-out",
+   "scale_sd": 0.07287
+  },
+  {
+   "clause": "none",
+   "measure": "kitchen reached from the living room only through an in-unit corridor, unit share",
+   "group": "held-out",
+   "scale_sd": 0.54353
+  },
+  {
+   "clause": "M-KITCHEN-ATTACHED",
+   "measure": "kitchen not attached to the living room, unit share",
+   "group": "held-out",
+   "scale_sd": 0.58064
+  },
+  {
+   "clause": "M-LIVING-CORNER",
+   "measure": "living room holds no exposed corner, unit share",
+   "group": "held-out",
+   "scale_sd": 0.33231
+  },
+  {
+   "clause": "M-LIVING-R1",
+   "measure": "living room area over its rectangle",
+   "group": "held-out",
+   "scale_sd": 0.14979
+  },
+  {
+   "clause": "M-STORAGE",
+   "measure": "no storeroom with two or more bedrooms, unit share",
+   "group": "held-out",
+   "scale_sd": 0.55227
+  },
+  {
+   "clause": "M-BED-BATH-WALK",
+   "measure": "bedroom to bathroom walk (m)",
+   "group": "held-out",
+   "scale_sd": 2.10691
+  },
+  {
+   "clause": "M-HALL-OVERWIDTH",
+   "measure": "hallway area beyond 0.75 m of its centreline (m2)",
+   "group": "held-out",
+   "scale_sd": 4.02179
+  },
+  {
+   "clause": "held_out net_to_gross",
+   "measure": "net floor area over plate (pp)",
+   "group": "held-out",
+   "scale_sd": 4.38911
+  }
+ ],
+ "measure_changes": [
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "stated",
+   "clause": "R01",
+   "measure": "unit net area off its target, abs(net / target - 1) (pp)",
+   "n": 264,
+   "at_start": 7.841488138394452,
+   "change": [
+    4.728365310413979,
+    0.43276023636245275,
+    9.297671551204138
+   ],
+   "per_vendor": {
+    "claude": 0.43101511149322375,
+    "codex": 3.1251341081858888,
+    "qwen": 10.598331722964046
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "stated",
+   "clause": "R14",
+   "measure": "room proportion, smallest per unit",
+   "n": 259,
+   "at_start": -0.02832654489276626,
+   "change": [
+    0.02543115462401176,
+    0.010292195505155187,
+    0.04075808827449897
+   ],
+   "per_vendor": {
+    "claude": 0.035992629082284254,
+    "codex": 0.013525717852684143,
+    "qwen": 0.027126764199655765
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "stated",
+   "clause": "R15",
+   "measure": "kitchen area (m2)",
+   "n": 253,
+   "at_start": -1.9755894324007164,
+   "change": [
+    2.396189440993788,
+    1.5514943118816307,
+    3.451999760795907
+   ],
+   "per_vendor": {
+    "claude": 1.053795657726692,
+    "codex": 2.4283475120385236,
+    "qwen": 3.875750360750361
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "stated",
+   "clause": "R16",
+   "measure": "bathroom area (m2)",
+   "n": 249,
+   "at_start": -3.432269063180828,
+   "change": [
+    0.8131378529992985,
+    -2.585131093055595,
+    5.251641258030985
+   ],
+   "per_vendor": {
+    "claude": 0.3264747308885239,
+    "codex": 1.093491795969324,
+    "qwen": 1.0513322461404653
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "stated",
+   "clause": "R17",
+   "measure": "smallest interior angle (deg)",
+   "n": 264,
+   "at_start": 2.5362575156325144,
+   "change": [
+    0.3731018518518521,
+    -1.2977243092183193,
+    2.088656792209984
+   ],
+   "per_vendor": {
+    "claude": 0.4184592227695678,
+    "codex": 1.2076288567861602,
+    "qwen": -0.5157503607503601
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "stated",
+   "clause": "R17",
+   "measure": "room edges aligned with the outline, share",
+   "n": 264,
+   "at_start": 0.048856060606060604,
+   "change": [
+    -0.04898863636363637,
+    -0.07885890473127496,
+    -0.023282738095238113
+   ],
+   "per_vendor": {
+    "claude": -0.025632183908045978,
+    "codex": -0.03534831460674158,
+    "qwen": -0.085875
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "stated",
+   "clause": "R18",
+   "measure": "public corridor share (pp of plate)",
+   "n": 264,
+   "at_start": 6.54438476805137,
+   "change": [
+    -2.3709890775606595,
+    -3.493570325668931,
+    -1.433835763058145
+   ],
+   "per_vendor": {
+    "claude": -1.152645896377746,
+    "codex": -2.6729728065615497,
+    "qwen": -3.2700720875815055
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "stated",
+   "clause": "R19",
+   "measure": "bathroom short side (m)",
+   "n": 249,
+   "at_start": -0.2916242141300965,
+   "change": [
+    0.14868139223560917,
+    0.017862837036204463,
+    0.2976490151080509
+   ],
+   "per_vendor": {
+    "claude": 0.11626473271300858,
+    "codex": 0.2357040306759408,
+    "qwen": 0.08121885192433141
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "stated",
+   "clause": "R20",
+   "measure": "kitchen area over its rectangle",
+   "n": 253,
+   "at_start": 0.025896442468037795,
+   "change": [
+    -0.03242547211242862,
+    -0.044110428097529485,
+    -0.021054177706953312
+   ],
+   "per_vendor": {
+    "claude": -0.021687401933953663,
+    "codex": -0.05970457463884429,
+    "qwen": -0.013027705627705626
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "stated",
+   "clause": "R21",
+   "measure": "glazing, facade m per floor m2",
+   "n": 259,
+   "at_start": -0.04916726978068581,
+   "change": [
+    0.010749788564074271,
+    -0.010550228768095181,
+    0.03419426029754746
+   ],
+   "per_vendor": {
+    "claude": 0.00660900383141762,
+    "codex": 3.742286427679843e-05,
+    "qwen": 0.026576882769171938
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "stated",
+   "clause": "R22",
+   "measure": "daylight reach share",
+   "n": 259,
+   "at_start": 0.02636151702411244,
+   "change": [
+    -0.024946043083900225,
+    -0.03788766286181139,
+    -0.013720273367416049
+   ],
+   "per_vendor": {
+    "claude": 0.0029455984309432596,
+    "codex": -0.00864371410736579,
+    "qwen": -0.07166267068273093
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "stated",
+   "clause": "R23",
+   "measure": "hallway end beyond the second door (m)",
+   "n": 252,
+   "at_start": 0.5123812446167098,
+   "change": [
+    0.1905164241622574,
+    -0.5397543040880453,
+    1.4526512884781717
+   ],
+   "per_vendor": {
+    "claude": -0.11385039226418536,
+    "codex": -0.24238505439629038,
+    "qwen": 1.0458867481203007
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "stated",
+   "clause": "R24",
+   "measure": "storeroom over smallest bedroom",
+   "n": 50,
+   "at_start": 0.12194444444444444,
+   "change": [
+    0.007878333333333334,
+    -0.051623486742424236,
+    0.0647766630002094
+   ],
+   "per_vendor": {
+    "claude": 0.0188125,
+    "codex": -0.012858974358974352,
+    "qwen": 0.01087254901960784
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "held-out",
+   "clause": "none (corr_share reported)",
+   "measure": "in-unit corridor share (pp of plate)",
+   "n": 264,
+   "at_start": 2.040319293145096,
+   "change": [
+    -0.47696337404721656,
+    -1.4449864164830335,
+    0.511466599372145
+   ],
+   "per_vendor": {
+    "claude": -0.57187717699134,
+    "codex": 0.4249595094261989,
+    "qwen": -1.2953001441948897
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "held-out",
+   "clause": "none (corr_share reported)",
+   "measure": "unit corridor share (pp of unit net area)",
+   "n": 264,
+   "at_start": 2.688525646344396,
+   "change": [
+    -0.8415411736411734,
+    -1.7690067782406014,
+    0.08847191876082494
+   ],
+   "per_vendor": {
+    "claude": -0.7778141123882503,
+    "codex": 0.5062543695380772,
+    "qwen": -2.2676554653679655
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "held-out",
+   "clause": "none (corr_width reported)",
+   "measure": "in-unit corridor width (m)",
+   "n": 241,
+   "at_start": 0.10668745720510427,
+   "change": [
+    -0.0805792827504446,
+    -0.16679782481527095,
+    0.0057591073478969485
+   ],
+   "per_vendor": {
+    "claude": -0.062036314138058324,
+    "codex": 0.007887263339070591,
+    "qwen": -0.20471009700176368
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "held-out",
+   "clause": "none (held_out corridor_share is public only)",
+   "measure": "total corridor share (pp of plate)",
+   "n": 264,
+   "at_start": 8.584704061196465,
+   "change": [
+    -2.847952451607876,
+    -4.181911568374137,
+    -1.4643051863745706
+   ],
+   "per_vendor": {
+    "claude": -1.724523073369086,
+    "codex": -2.248013297135351,
+    "qwen": -4.565372231776394
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "held-out",
+   "clause": "none",
+   "measure": "public corridor no entrance door touches (0.10 m), plan flag",
+   "n": 264,
+   "at_start": 0.030303030303030304,
+   "change": [
+    0.01893939393939394,
+    -0.011237011066993326,
+    0.04980842911877394
+   ],
+   "per_vendor": {
+    "claude": 0.034482758620689655,
+    "codex": 0.011235955056179775,
+    "qwen": 0.011363636363636364
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "held-out",
+   "clause": "none",
+   "measure": "balcony off the outline (> 0.50 m), plan flag",
+   "n": 264,
+   "at_start": 0.0,
+   "change": [
+    0.011363636363636364,
+    0.0,
+    0.026515151515151516
+   ],
+   "per_vendor": {
+    "claude": 0.0,
+    "codex": 0.011235955056179775,
+    "qwen": 0.022727272727272728
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "held-out",
+   "clause": "none",
+   "measure": "kitchen reached from the living room only through an in-unit corridor, unit share",
+   "n": 240,
+   "at_start": -0.20982222222222224,
+   "change": [
+    0.35371362433862436,
+    0.30624912865546183,
+    0.4018252679859823
+   ],
+   "per_vendor": {
+    "claude": 0.15807334428024084,
+    "codex": 0.6210362047440698,
+    "qwen": 0.24791666666666667
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "held-out",
+   "clause": "M-KITCHEN-ATTACHED",
+   "measure": "kitchen not attached to the living room, unit share",
+   "n": 240,
+   "at_start": -0.28408412698412694,
+   "change": [
+    0.3526488095238095,
+    0.3050593962205913,
+    0.40251926838664465
+   ],
+   "per_vendor": {
+    "claude": 0.1602444809341361,
+    "codex": 0.6156679151061174,
+    "qwen": 0.2484375
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "held-out",
+   "clause": "M-LIVING-CORNER",
+   "measure": "living room holds no exposed corner, unit share",
+   "n": 254,
+   "at_start": 0.08697524054666911,
+   "change": [
+    0.06642450943632047,
+    0.024313414254590705,
+    0.11053556199113847
+   ],
+   "per_vendor": {
+    "claude": 0.06313628899835796,
+    "codex": 0.026359907258783663,
+    "qwen": 0.11580687830687832
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "held-out",
+   "clause": "M-LIVING-R1",
+   "measure": "living room area over its rectangle",
+   "n": 254,
+   "at_start": 0.03131135839921555,
+   "change": [
+    -0.03644017122859643,
+    -0.051907311748604065,
+    -0.02050906985382955
+   ],
+   "per_vendor": {
+    "claude": -0.03159461047254151,
+    "codex": -0.04571453183520599,
+    "qwen": -0.03126255189255189
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "held-out",
+   "clause": "M-STORAGE",
+   "measure": "no storeroom with two or more bedrooms, unit share",
+   "n": 229,
+   "at_start": -0.16285514205682275,
+   "change": [
+    0.10149719276356829,
+    0.04137889800316681,
+    0.16461834472204426
+   ],
+   "per_vendor": {
+    "claude": 0.14382716049382716,
+    "codex": 0.07099827882960413,
+    "qwen": 0.08769230769230768
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "held-out",
+   "clause": "M-BED-BATH-WALK",
+   "measure": "bedroom to bathroom walk (m)",
+   "n": 237,
+   "at_start": 0.8825363863287251,
+   "change": [
+    0.447710920233072,
+    0.17816617807539686,
+    0.7186002470932602
+   ],
+   "per_vendor": {
+    "claude": 0.4650216201423097,
+    "codex": 0.5493077849117175,
+    "qwen": 0.2747903981264638
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "held-out",
+   "clause": "M-HALL-OVERWIDTH",
+   "measure": "hallway area beyond 0.75 m of its centreline (m2)",
+   "n": 252,
+   "at_start": 0.583177771625446,
+   "change": [
+    0.11323614260519037,
+    -0.6909360654446972,
+    1.2670379603608628
+   ],
+   "per_vendor": {
+    "claude": -0.2770104907863528,
+    "codex": 0.24501301943998574,
+    "qwen": 0.40564818295739374
+   }
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "group": "held-out",
+   "clause": "held_out net_to_gross",
+   "measure": "net floor area over plate (pp)",
+   "n": 264,
+   "at_start": 0.07849945367223342,
+   "change": [
+    -1.8425626200682752,
+    -2.8460316261937173,
+    -0.9293864324421393
+   ],
+   "per_vendor": {
+    "claude": -0.5354303425797732,
+    "codex": -1.5412684977125335,
+    "qwen": -3.439559040876919
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "stated",
+   "clause": "R01",
+   "measure": "unit net area off its target, abs(net / target - 1) (pp)",
+   "n": 148,
+   "at_start": 19.445181790433043,
+   "change": [
+    -14.902149576985098,
+    -22.387265173255823,
+    -8.293030535842615
+   ],
+   "per_vendor": {
+    "claude": 0.481143472852551,
+    "codex": 0.5481233749715513,
+    "qwen": -25.122640442198477
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "stated",
+   "clause": "R14",
+   "measure": "room proportion, smallest per unit",
+   "n": 145,
+   "at_start": -9.501915708811418e-05,
+   "change": [
+    -0.010022749357921768,
+    -0.031745347145712866,
+    0.01207412272454402
+   ],
+   "per_vendor": {
+    "claude": -0.007674055829228245,
+    "codex": 0.040557222222222224,
+    "qwen": -0.0284589267967175
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "stated",
+   "clause": "R15",
+   "measure": "kitchen area (m2)",
+   "n": 144,
+   "at_start": 0.12677606922398585,
+   "change": [
+    0.6397200006783339,
+    -0.0918125088606231,
+    1.4787931477527596
+   ],
+   "per_vendor": {
+    "claude": 0.49396059113300467,
+    "codex": -0.16442460317460314,
+    "qwen": 0.9732654241183651
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "stated",
+   "clause": "R16",
+   "measure": "bathroom area (m2)",
+   "n": 141,
+   "at_start": -3.8057328042328042,
+   "change": [
+    2.8516795954242764,
+    0.08559762449222784,
+    7.06123809879691
+   ],
+   "per_vendor": {
+    "claude": -0.20242857142857149,
+    "codex": 0.12146269841269842,
+    "qwen": 4.930650860656958
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "stated",
+   "clause": "R17",
+   "measure": "smallest interior angle (deg)",
+   "n": 148,
+   "at_start": 3.8591157228657225,
+   "change": [
+    -4.633397765897766,
+    -6.602480588801811,
+    -2.855839509483845
+   ],
+   "per_vendor": {
+    "claude": -3.6172577996715933,
+    "codex": -3.908777777777778,
+    "qwen": -5.208753481225391
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "stated",
+   "clause": "R17",
+   "measure": "room edges aligned with the outline, share",
+   "n": 148,
+   "at_start": 0.003398648648648648,
+   "change": [
+    -0.017972972972972973,
+    -0.037339079934150386,
+    -0.0024732473222979566
+   ],
+   "per_vendor": {
+    "claude": -0.02586206896551724,
+    "codex": -0.00010000000000000009,
+    "qwen": -0.021426966292134832
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "stated",
+   "clause": "R18",
+   "measure": "public corridor share (pp of plate)",
+   "n": 148,
+   "at_start": 3.785852953654371,
+   "change": [
+    0.6649604076054,
+    0.14746206352257243,
+    1.176620468991568
+   ],
+   "per_vendor": {
+    "claude": 0.7004715648330674,
+    "codex": 0.04623856733363939,
+    "qwen": 0.8619472800610234
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "stated",
+   "clause": "R19",
+   "measure": "bathroom short side (m)",
+   "n": 141,
+   "at_start": -0.23946892941573786,
+   "change": [
+    0.17819682799470035,
+    0.017161715458896762,
+    0.3602656935889336
+   ],
+   "per_vendor": {
+    "claude": -0.009083743842364496,
+    "codex": -0.0031206349206349166,
+    "qwen": 0.31076585812561425
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "stated",
+   "clause": "R20",
+   "measure": "kitchen area over its rectangle",
+   "n": 144,
+   "at_start": 0.004013326719576714,
+   "change": [
+    -0.018290880223171886,
+    -0.0315717329824759,
+    -0.0070684770966880405
+   ],
+   "per_vendor": {
+    "claude": -0.005795484400656818,
+    "codex": 0.0013573809523809526,
+    "qwen": -0.02948869568340157
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "stated",
+   "clause": "R21",
+   "measure": "glazing, facade m per floor m2",
+   "n": 145,
+   "at_start": -0.046211819376026274,
+   "change": [
+    0.031112994147614835,
+    0.015750522913073325,
+    0.04785596295316882
+   ],
+   "per_vendor": {
+    "claude": 0.005285082101806243,
+    "codex": 0.024055611111111107,
+    "qwen": 0.04228428415253996
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "stated",
+   "clause": "R22",
+   "measure": "daylight reach share",
+   "n": 145,
+   "at_start": 0.002361337164750958,
+   "change": [
+    0.003508750242095071,
+    -0.005635316209775886,
+    0.013268228155055134
+   ],
+   "per_vendor": {
+    "claude": -0.002063834154351396,
+    "codex": -0.0009227142857142841,
+    "qwen": 0.006933737257574466
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "stated",
+   "clause": "R23",
+   "measure": "hallway end beyond the second door (m)",
+   "n": 140,
+   "at_start": 1.3150814625850342,
+   "change": [
+    -0.9907539115646261,
+    -3.2883348553483907,
+    0.20045031249999992
+   ],
+   "per_vendor": {
+    "claude": 0.05614860426929394,
+    "codex": -0.17161269841269836,
+    "qwen": -1.6689564961787187
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "stated",
+   "clause": "R24",
+   "measure": "storeroom over smallest bedroom",
+   "n": 27,
+   "at_start": 0.12909496124031006,
+   "change": [
+    0.03478395061728394,
+    -0.0457423161764706,
+    0.11057420138888886
+   ],
+   "per_vendor": {
+    "claude": -0.06450000000000002,
+    "codex": 0.16906249999999998,
+    "qwen": 0.03252314814814815
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "held-out",
+   "clause": "none (corr_share reported)",
+   "measure": "in-unit corridor share (pp of plate)",
+   "n": 148,
+   "at_start": 1.2025292876072602,
+   "change": [
+    1.0544736952148388,
+    -0.38705644319011334,
+    2.2641708907125278
+   ],
+   "per_vendor": {
+    "claude": 0.4125232701214774,
+    "codex": -0.9635847003508131,
+    "qwen": 1.9438929558291873
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "held-out",
+   "clause": "none (corr_share reported)",
+   "measure": "unit corridor share (pp of unit net area)",
+   "n": 148,
+   "at_start": 1.0848471632346632,
+   "change": [
+    1.7928048745173741,
+    0.5263394961734694,
+    3.088452353467539
+   ],
+   "per_vendor": {
+    "claude": 0.49964220032840695,
+    "codex": -1.3344811111111108,
+    "qwen": 3.2683138309256288
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "held-out",
+   "clause": "none (corr_width reported)",
+   "measure": "in-unit corridor width (m)",
+   "n": 133,
+   "at_start": 0.005117744610281924,
+   "change": [
+    0.005542487170306728,
+    -0.10126018973932284,
+    0.12270091314378608
+   ],
+   "per_vendor": {
+    "claude": -0.05452216748768471,
+    "codex": -0.0992542517006803,
+    "qwen": 0.06707121971595655
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "held-out",
+   "clause": "none (held_out corridor_share is public only)",
+   "measure": "total corridor share (pp of plate)",
+   "n": 148,
+   "at_start": 4.98838224126163,
+   "change": [
+    1.7194341028202382,
+    0.11819734073087289,
+    3.191711361915774
+   ],
+   "per_vendor": {
+    "claude": 1.1129948349545447,
+    "codex": -0.9173461330171738,
+    "qwen": 2.80584023589021
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "held-out",
+   "clause": "none",
+   "measure": "public corridor no entrance door touches (0.10 m), plan flag",
+   "n": 148,
+   "at_start": 0.060810810810810814,
+   "change": [
+    -0.006756756756756757,
+    -0.05925925925925926,
+    0.04412230081906178
+   ],
+   "per_vendor": {
+    "claude": 0.0,
+    "codex": 0.0,
+    "qwen": -0.011235955056179775
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "held-out",
+   "clause": "none",
+   "measure": "balcony off the outline (> 0.50 m), plan flag",
+   "n": 148,
+   "at_start": 0.013513513513513514,
+   "change": [
+    -0.006756756756756757,
+    -0.03145151659899689,
+    0.014492753623188406
+   ],
+   "per_vendor": {
+    "claude": 0.0,
+    "codex": 0.0,
+    "qwen": -0.011235955056179775
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "held-out",
+   "clause": "none",
+   "measure": "kitchen reached from the living room only through an in-unit corridor, unit share",
+   "n": 135,
+   "at_start": 0.15506172839506174,
+   "change": [
+    0.05833039388594944,
+    -0.0183518459713236,
+    0.12901798839213297
+   ],
+   "per_vendor": {
+    "claude": 0.11502463054187193,
+    "codex": -0.03111111111111112,
+    "qwen": 0.0720029239766082
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "held-out",
+   "clause": "M-KITCHEN-ATTACHED",
+   "measure": "kitchen not attached to the living room, unit share",
+   "n": 135,
+   "at_start": 0.08673721340388008,
+   "change": [
+    0.006743092298647849,
+    -0.07401024483867621,
+    0.08164453186780345
+   ],
+   "per_vendor": {
+    "claude": 0.11502463054187191,
+    "codex": -0.0033333333333333435,
+    "qwen": -0.030597326649958248
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "held-out",
+   "clause": "M-LIVING-CORNER",
+   "measure": "living room holds no exposed corner, unit share",
+   "n": 143,
+   "at_start": 0.1767121767121767,
+   "change": [
+    0.004606504606504604,
+    -0.05219166878478783,
+    0.06028499485035741
+   ],
+   "per_vendor": {
+    "claude": -0.07257799671592775,
+    "codex": -0.043888888888888894,
+    "qwen": 0.04857331821617535
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "held-out",
+   "clause": "M-LIVING-R1",
+   "measure": "living room area over its rectangle",
+   "n": 143,
+   "at_start": 0.008239418914418917,
+   "change": [
+    -0.021256697191697205,
+    -0.04238075846330134,
+    -0.0009659821587633694
+   ],
+   "per_vendor": {
+    "claude": -0.011342224958949093,
+    "codex": -0.02905702380952381,
+    "qwen": -0.021893719765684057
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "held-out",
+   "clause": "M-STORAGE",
+   "measure": "no storeroom with two or more bedrooms, unit share",
+   "n": 130,
+   "at_start": -0.09935897435897437,
+   "change": [
+    -0.0005860805860805849,
+    -0.08067452118588483,
+    0.07465061770977048
+   ],
+   "per_vendor": {
+    "claude": -0.0619047619047619,
+    "codex": 0.12873563218390802,
+    "qwen": -0.0284409654272668
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "held-out",
+   "clause": "M-BED-BATH-WALK",
+   "measure": "bedroom to bathroom walk (m)",
+   "n": 132,
+   "at_start": 1.8035838744588746,
+   "change": [
+    -0.13219372294372297,
+    -0.4872455282112845,
+    0.20912906486704783
+   ],
+   "per_vendor": {
+    "claude": 0.19094827586206903,
+    "codex": -0.5095730158730158,
+    "qwen": -0.10547782126549254
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "held-out",
+   "clause": "M-HALL-OVERWIDTH",
+   "measure": "hallway area beyond 0.75 m of its centreline (m2)",
+   "n": 140,
+   "at_start": 0.8727500000000001,
+   "change": [
+    -0.1772189909297051,
+    -2.0313232720722687,
+    1.0029803326153675
+   ],
+   "per_vendor": {
+    "claude": 0.040078817733990135,
+    "codex": -0.08660793650793651,
+    "qwen": -0.28857662159514014
+   }
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "group": "held-out",
+   "clause": "held_out net_to_gross",
+   "measure": "net floor area over plate (pp)",
+   "n": 148,
+   "at_start": -1.8751922326316808,
+   "change": [
+    0.1315317159635813,
+    -0.6467290394626037,
+    0.919662168482577
+   ],
+   "per_vendor": {
+    "claude": -0.011131640313227614,
+    "codex": 0.28750850296869707,
+    "qwen": 0.1254410836250863
+   }
+  }
+ ],
+ "groups": [
+  {
+   "contrast": "explicit-once - implicit-once",
+   "vendor": "claude",
+   "n": 87,
+   "stated": [
+    0.017352016036583352,
+    -0.03300487616245636,
+    0.06967543214717024
+   ],
+   "held_out": [
+    0.030762714328473866,
+    -0.020317779435607843,
+    0.08719132372042217
+   ],
+   "did": [
+    0.013410698291890514,
+    -0.059349137516270155,
+    0.08320790125202134
+   ],
+   "verdict_stated": "does not support",
+   "verdict_held_out": "supports (held-out flat)",
+   "verdict_did": "does not support"
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "vendor": "codex",
+   "n": 89,
+   "stated": [
+    -0.03745177552076629,
+    -0.09601026736825223,
+    0.021893806336801908
+   ],
+   "held_out": [
+    0.15284205841032414,
+    0.0828886312374497,
+    0.21993204085959858
+   ],
+   "did": [
+    0.19029383393109042,
+    0.09763885245457289,
+    0.2825069308998193
+   ],
+   "verdict_stated": "does not support",
+   "verdict_held_out": "supports (held-out worsens)",
+   "verdict_did": "supports"
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "vendor": "qwen",
+   "n": 88,
+   "stated": [
+    -0.004740437733841274,
+    -0.17661920927804908,
+    0.17955173928662418
+   ],
+   "held_out": [
+    -0.04257453670568513,
+    -0.21114678663109931,
+    0.13668859397830088
+   ],
+   "did": [
+    -0.03783409897184386,
+    -0.2366823154967195,
+    0.15126192111279457
+   ],
+   "verdict_stated": "does not support",
+   "verdict_held_out": "supports (held-out flat)",
+   "verdict_did": "does not support"
+  },
+  {
+   "contrast": "explicit-once - implicit-once",
+   "vendor": "pooled",
+   "n": 264,
+   "stated": [
+    -0.009007243845583539,
+    -0.07238877992410368,
+    0.05936878988536306
+   ],
+   "held_out": [
+    0.050605635020063926,
+    -0.009442330079060132,
+    0.11188022888675772
+   ],
+   "did": [
+    0.059612878865647465,
+    -0.011585864969906544,
+    0.1282288583371494
+   ],
+   "verdict_stated": "does not support",
+   "verdict_held_out": "supports (held-out flat)",
+   "verdict_did": "does not support"
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "vendor": "claude",
+   "n": 29,
+   "stated": [
+    -0.05387231756966315,
+    -0.12926572611066692,
+    0.021351417042816595
+   ],
+   "held_out": [
+    0.022009974438933527,
+    -0.06501815293072119,
+    0.10908037433482262
+   ],
+   "did": [
+    0.07588229200859668,
+    -0.035337506230008794,
+    0.1808676042643027
+   ],
+   "verdict_stated": "does not support",
+   "verdict_held_out": "supports (held-out flat)",
+   "verdict_did": "does not support"
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "vendor": "codex",
+   "n": 30,
+   "stated": [
+    0.07967237499659216,
+    0.016981529589572792,
+    0.1385143026674386
+   ],
+   "held_out": [
+    -0.07445316505140441,
+    -0.19745483287610924,
+    0.05036330529570719
+   ],
+   "did": [
+    -0.15412554004799656,
+    -0.2837502281492968,
+    -0.011479288142154587
+   ],
+   "verdict_stated": "contradicts",
+   "verdict_held_out": "supports (held-out flat)",
+   "verdict_did": "contradicts"
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "vendor": "qwen",
+   "n": 89,
+   "stated": [
+    -0.0727629506640674,
+    -0.18481942799215723,
+    0.035967227469371685
+   ],
+   "held_out": [
+    0.07778719165382973,
+    -0.06412693990232937,
+    0.22162071433266292
+   ],
+   "did": [
+    0.15055014231789715,
+    0.003024945381589522,
+    0.31848175732321604
+   ],
+   "verdict_stated": "does not support",
+   "verdict_held_out": "supports (held-out flat)",
+   "verdict_did": "supports"
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "vendor": "pooled",
+   "n": 148,
+   "stated": [
+    -0.04127878653835812,
+    -0.1131219402369856,
+    0.03157122081646014
+   ],
+   "held_out": [
+    0.03574997170261895,
+    -0.053188086241577386,
+    0.12198946115957018
+   ],
+   "did": [
+    0.07702875824097707,
+    -0.01742982736137706,
+    0.1832126074538298
+   ],
+   "verdict_stated": "does not support",
+   "verdict_held_out": "supports (held-out flat)",
+   "verdict_did": "does not support"
+  }
+ ],
+ "relocation_pooled": [
+  {
+   "contrast": "explicit-once - implicit-once",
+   "pairs": 264,
+   "floors": 90,
+   "public": [
+    -2.37098907756066,
+    -3.4375098076147923,
+    -1.4651203208466659
+   ],
+   "in_unit": [
+    -0.47696337404721667,
+    -1.4978161171558688,
+    0.5663472375456692
+   ],
+   "total": [
+    -2.847952451607875,
+    -4.197294987307616,
+    -1.4615800979829805
+   ],
+   "built_same_floors": [
+    0.436,
+    7.979,
+    8.414
+   ],
+   "verdict": "does not support"
+  },
+  {
+   "contrast": "explicit-grader - implicit-once",
+   "pairs": 149,
+   "floors": 89,
+   "public": [
+    -1.9178820742622757,
+    -3.5679013895654257,
+    -0.612992335739662
+   ],
+   "in_unit": [
+    0.317103583805562,
+    -1.1900012949533474,
+    1.6636048420688774
+   ],
+   "total": [
+    -1.6007784904567137,
+    -3.5344687282348346,
+    0.18224227479135133
+   ],
+   "built_same_floors": [
+    0.401,
+    8.16,
+    8.562
+   ],
+   "verdict": "does not support"
+  },
+  {
+   "contrast": "explicit-grader - explicit-once",
+   "pairs": 148,
+   "floors": 90,
+   "public": [
+    0.6649604076054001,
+    0.16064189978768906,
+    1.1832765756647055
+   ],
+   "in_unit": [
+    1.0544736952148388,
+    -0.33838218812502574,
+    2.3236754090986182
+   ],
+   "total": [
+    1.7194341028202382,
+    0.18668191041103555,
+    3.2058735377923084
+   ],
+   "built_same_floors": [
+    0.425,
+    8.186,
+    8.611
+   ],
+   "verdict": "contradicts"
+  },
+  {
+   "contrast": "implicit-tools - implicit-once",
+   "pairs": 261,
+   "floors": 90,
+   "public": [
+    -0.9486764554321757,
+    -2.037641320422081,
+    -0.046003473768136606
+   ],
+   "in_unit": [
+    -0.17635741758292786,
+    -1.0018145958073466,
+    0.5049828331857175
+   ],
+   "total": [
+    -1.1250338730151037,
+    -2.249843058230713,
+    -0.1336061749069819
+   ],
+   "built_same_floors": [
+    0.434,
+    7.879,
+    8.313
+   ],
+   "verdict": "placebo clean"
+  }
+ ],
+ "dose": {
+  "n": 147,
+  "stating step public": [
+   -2.6099535924948536,
+   -4.4852564930177,
+   -1.2579462433886142
+  ],
+  "stating step in-unit": [
+   -0.8722655928651923,
+   -2.561277662634713,
+   0.9285342015503779
+  ],
+  "grader step public": [
+   0.670969033052293,
+   0.16082519307110268,
+   1.197500876774413
+  ],
+  "grader step in-unit": [
+   1.1153276672044878,
+   -0.33542581739256827,
+   2.427709445049892
+  ],
+  "dose difference public (fall)": [
+   -3.280922625547148,
+   -5.384068754564789,
+   -1.6613337296871968
+  ],
+  "dose difference in-unit (rise)": [
+   1.9875932600696797,
+   -1.0413448068600704,
+   4.60850603798017
+  ]
+ },
+ "label_or_geometry": [
+  {
+   "cell": "explicit-once",
+   "vendor": "claude",
+   "floors": 37,
+   "geometry_failures": 4,
+   "enclosed": 0.06051645807471091,
+   "new": 0.5552987795840929,
+   "public_lost_now_in_unit": 0.16728037284661432,
+   "public_iou_median": 0.3776545338201831
+  },
+  {
+   "cell": "explicit-once",
+   "vendor": "codex",
+   "floors": 49,
+   "geometry_failures": 3,
+   "enclosed": 0.10243204164164732,
+   "new": 0.5458649731479893,
+   "public_lost_now_in_unit": 0.2275204511569692,
+   "public_iou_median": 0.3332801116875622
+  },
+  {
+   "cell": "explicit-once",
+   "vendor": "qwen",
+   "floors": 39,
+   "geometry_failures": 1,
+   "enclosed": 0.10470547684470496,
+   "new": 0.7556562544326106,
+   "public_lost_now_in_unit": 0.1559959050444252,
+   "public_iou_median": 0.13498092424689623
+  },
+  {
+   "cell": "explicit-once",
+   "vendor": "pooled",
+   "floors": 125,
+   "geometry_failures": 8,
+   "enclosed": 0.09257399026750988,
+   "new": 0.6177307913491207,
+   "public_lost_now_in_unit": 0.1847750577946789,
+   "public_iou_median": 0.2801458460027651
+  },
+  {
+   "cell": "explicit-grader",
+   "vendor": "claude",
+   "floors": 13,
+   "geometry_failures": 1,
+   "enclosed": 0.07431363994216986,
+   "new": 0.5516745927098468,
+   "public_lost_now_in_unit": 0.34626931929300325,
+   "public_iou_median": 0.3234462515727519
+  },
+  {
+   "cell": "explicit-grader",
+   "vendor": "codex",
+   "floors": 10,
+   "geometry_failures": 2,
+   "enclosed": 0.05203679990174265,
+   "new": 0.5278150352944228,
+   "public_lost_now_in_unit": 0.17803825268737733,
+   "public_iou_median": 0.25085078832448193
+  },
+  {
+   "cell": "explicit-grader",
+   "vendor": "qwen",
+   "floors": 54,
+   "geometry_failures": 2,
+   "enclosed": 0.11667902914868374,
+   "new": 0.7183896575632995,
+   "public_lost_now_in_unit": 0.19499215388878938,
+   "public_iou_median": 0.07875808921636235
+  },
+  {
+   "cell": "explicit-grader",
+   "vendor": "pooled",
+   "floors": 77,
+   "geometry_failures": 5,
+   "enclosed": 0.10123649746413241,
+   "new": 0.6660565443319467,
+   "public_lost_now_in_unit": 0.20433599903855015,
+   "public_iou_median": 0.15462826167484406
+  }
+ ],
+ "surplus": [
+  {
+   "set": "all parsed",
+   "vendor": "claude",
+   "cell": "implicit-once",
+   "n": 90,
+   "public": [
+    5.20776,
+    4.50806,
+    5.91618
+   ],
+   "in_unit": [
+    1.24015,
+    0.62082,
+    1.84637
+   ],
+   "total": [
+    6.44791,
+    5.47884,
+    7.42882
+   ],
+   "built_public": 0.438,
+   "built_in_unit": 8.006
+  },
+  {
+   "set": "all parsed",
+   "vendor": "claude",
+   "cell": "implicit-tools",
+   "n": 147,
+   "public": [
+    4.67267,
+    4.05977,
+    5.29725
+   ],
+   "in_unit": [
+    0.878,
+    0.37041,
+    1.37733
+   ],
+   "total": [
+    5.55067,
+    4.8083,
+    6.29357
+   ],
+   "built_public": 0.612,
+   "built_in_unit": 8.304
+  },
+  {
+   "set": "all parsed",
+   "vendor": "claude",
+   "cell": "explicit-once",
+   "n": 87,
+   "public": [
+    3.93237,
+    3.3654,
+    4.48869
+   ],
+   "in_unit": [
+    0.69003,
+    -0.05285,
+    1.41808
+   ],
+   "total": [
+    4.62241,
+    3.69984,
+    5.50355
+   ],
+   "built_public": 0.453,
+   "built_in_unit": 7.98
+  },
+  {
+   "set": "all parsed",
+   "vendor": "claude",
+   "cell": "explicit-grader",
+   "n": 30,
+   "public": [
+    3.96559,
+    2.98816,
+    4.88327
+   ],
+   "in_unit": [
+    0.99231,
+    -0.26285,
+    2.27869
+   ],
+   "total": [
+    4.9579,
+    3.42094,
+    6.54811
+   ],
+   "built_public": 0.392,
+   "built_in_unit": 8.483
+  },
+  {
+   "set": "all parsed",
+   "vendor": "codex",
+   "cell": "implicit-once",
+   "n": 90,
+   "public": [
+    7.64276,
+    6.62306,
+    8.69466
+   ],
+   "in_unit": [
+    2.97034,
+    2.10189,
+    3.79311
+   ],
+   "total": [
+    10.6131,
+    9.26999,
+    12.04771
+   ],
+   "built_public": 0.438,
+   "built_in_unit": 8.006
+  },
+  {
+   "set": "all parsed",
+   "vendor": "codex",
+   "cell": "implicit-tools",
+   "n": 150,
+   "public": [
+    5.98343,
+    5.43692,
+    6.51775
+   ],
+   "in_unit": [
+    2.74789,
+    2.17198,
+    3.31661
+   ],
+   "total": [
+    8.73132,
+    7.98397,
+    9.50023
+   ],
+   "built_public": 0.6,
+   "built_in_unit": 8.369
+  },
+  {
+   "set": "all parsed",
+   "vendor": "codex",
+   "cell": "explicit-once",
+   "n": 89,
+   "public": [
+    4.98546,
+    4.46003,
+    5.48731
+   ],
+   "in_unit": [
+    3.40957,
+    2.27305,
+    4.53255
+   ],
+   "total": [
+    8.39503,
+    7.18998,
+    9.58729
+   ],
+   "built_public": 0.443,
+   "built_in_unit": 8.019
+  },
+  {
+   "set": "all parsed",
+   "vendor": "codex",
+   "cell": "explicit-grader",
+   "n": 30,
+   "public": [
+    4.94644,
+    4.1484,
+    5.74021
+   ],
+   "in_unit": [
+    2.73825,
+    1.22663,
+    4.19309
+   ],
+   "total": [
+    7.6847,
+    6.08583,
+    9.27533
+   ],
+   "built_public": 0.392,
+   "built_in_unit": 8.483
+  },
+  {
+   "set": "all parsed",
+   "vendor": "qwen",
+   "cell": "implicit-once",
+   "n": 89,
+   "public": [
+    6.8516,
+    4.77117,
+    9.50694
+   ],
+   "in_unit": [
+    1.83391,
+    -0.17629,
+    4.13834
+   ],
+   "total": [
+    8.68552,
+    5.85809,
+    11.89575
+   ],
+   "built_public": 0.408,
+   "built_in_unit": 7.942
+  },
+  {
+   "set": "all parsed",
+   "vendor": "qwen",
+   "cell": "implicit-tools",
+   "n": 143,
+   "public": [
+    6.44306,
+    5.66091,
+    7.29657
+   ],
+   "in_unit": [
+    0.93647,
+    0.33399,
+    1.57783
+   ],
+   "total": [
+    7.37953,
+    6.37768,
+    8.45647
+   ],
+   "built_public": 0.616,
+   "built_in_unit": 8.22
+  },
+  {
+   "set": "all parsed",
+   "vendor": "qwen",
+   "cell": "explicit-once",
+   "n": 89,
+   "public": [
+    3.60025,
+    2.93133,
+    4.31346
+   ],
+   "in_unit": [
+    0.57721,
+    -1.10001,
+    2.54125
+   ],
+   "total": [
+    4.17747,
+    2.33822,
+    6.18357
+   ],
+   "built_public": 0.443,
+   "built_in_unit": 8.001
+  },
+  {
+   "set": "all parsed",
+   "vendor": "qwen",
+   "cell": "explicit-grader",
+   "n": 90,
+   "public": [
+    4.48697,
+    3.84126,
+    5.13437
+   ],
+   "in_unit": [
+    2.61268,
+    1.47717,
+    3.82913
+   ],
+   "total": [
+    7.09965,
+    5.82926,
+    8.43441
+   ],
+   "built_public": 0.438,
+   "built_in_unit": 8.006
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "claude",
+   "cell": "implicit-once",
+   "n": 16,
+   "public": [
+    4.83123,
+    3.43242,
+    5.95843
+   ],
+   "in_unit": [
+    2.03887,
+    0.91873,
+    3.22185
+   ],
+   "total": [
+    6.8701,
+    4.79553,
+    8.87096
+   ],
+   "built_public": 0.993,
+   "built_in_unit": 6.658
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "claude",
+   "cell": "implicit-tools",
+   "n": 17,
+   "public": [
+    2.73232,
+    0.67603,
+    4.31565
+   ],
+   "in_unit": [
+    1.25307,
+    -0.1099,
+    2.6727
+   ],
+   "total": [
+    3.98539,
+    1.56163,
+    5.91514
+   ],
+   "built_public": 1.253,
+   "built_in_unit": 8.318
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "claude",
+   "cell": "explicit-once",
+   "n": 68,
+   "public": [
+    3.95617,
+    3.33386,
+    4.5733
+   ],
+   "in_unit": [
+    0.74263,
+    -0.16835,
+    1.55852
+   ],
+   "total": [
+    4.69879,
+    3.67621,
+    5.69867
+   ],
+   "built_public": 0.579,
+   "built_in_unit": 7.84
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "claude",
+   "cell": "explicit-grader",
+   "n": 30,
+   "public": [
+    3.96559,
+    2.99473,
+    4.92248
+   ],
+   "in_unit": [
+    0.99231,
+    -0.2556,
+    2.30728
+   ],
+   "total": [
+    4.9579,
+    3.52526,
+    6.51968
+   ],
+   "built_public": 0.392,
+   "built_in_unit": 8.483
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "codex",
+   "cell": "implicit-once",
+   "n": 4,
+   "public": [
+    1.84226,
+    0.30491,
+    3.59767
+   ],
+   "in_unit": [
+    3.95841,
+    1.14812,
+    6.76869
+   ],
+   "total": [
+    5.80066,
+    2.48087,
+    9.39891
+   ],
+   "built_public": 1.284,
+   "built_in_unit": 6.804
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "codex",
+   "cell": "implicit-tools",
+   "n": 18,
+   "public": [
+    4.49899,
+    2.45984,
+    6.06673
+   ],
+   "in_unit": [
+    1.62859,
+    0.08638,
+    3.06317
+   ],
+   "total": [
+    6.12758,
+    4.05149,
+    8.00881
+   ],
+   "built_public": 1.186,
+   "built_in_unit": 8.795
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "codex",
+   "cell": "explicit-once",
+   "n": 52,
+   "public": [
+    4.53028,
+    3.85465,
+    5.2029
+   ],
+   "in_unit": [
+    2.67089,
+    1.15648,
+    4.09876
+   ],
+   "total": [
+    7.20117,
+    5.43416,
+    8.90468
+   ],
+   "built_public": 0.64,
+   "built_in_unit": 8.28
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "codex",
+   "cell": "explicit-grader",
+   "n": 30,
+   "public": [
+    4.94644,
+    4.11663,
+    5.7349
+   ],
+   "in_unit": [
+    2.73825,
+    1.24778,
+    4.11074
+   ],
+   "total": [
+    7.6847,
+    5.94658,
+    9.1887
+   ],
+   "built_public": 0.392,
+   "built_in_unit": 8.483
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "qwen",
+   "cell": "implicit-once",
+   "n": 3,
+   "public": [
+    3.70643,
+    1.91755,
+    6.10086
+   ],
+   "in_unit": [
+    1.12329,
+    -4.17669,
+    7.2077
+   ],
+   "total": [
+    4.82972,
+    -1.07582,
+    13.30856
+   ],
+   "built_public": 0.733,
+   "built_in_unit": 7.176
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "qwen",
+   "cell": "implicit-tools",
+   "n": 3,
+   "public": [
+    2.36168,
+    0.0,
+    6.2804
+   ],
+   "in_unit": [
+    0.92567,
+    -1.22171,
+    2.50543
+   ],
+   "total": [
+    3.28735,
+    1.49329,
+    5.05869
+   ],
+   "built_public": 0.871,
+   "built_in_unit": 5.688
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "qwen",
+   "cell": "explicit-once",
+   "n": 13,
+   "public": [
+    5.60638,
+    4.63994,
+    6.52764
+   ],
+   "in_unit": [
+    2.49193,
+    0.7313,
+    4.2617
+   ],
+   "total": [
+    8.09831,
+    5.97614,
+    10.25681
+   ],
+   "built_public": 0.948,
+   "built_in_unit": 6.663
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "qwen",
+   "cell": "explicit-grader",
+   "n": 70,
+   "public": [
+    4.22514,
+    3.50047,
+    4.88415
+   ],
+   "in_unit": [
+    2.6303,
+    1.4583,
+    3.86268
+   ],
+   "total": [
+    6.85544,
+    5.5286,
+    8.0975
+   ],
+   "built_public": 0.431,
+   "built_in_unit": 7.586
+  }
+ ],
+ "relocation": [
+  {
+   "vendor": "claude",
+   "cell": "explicit-once",
+   "against": "implicit-once",
+   "n": 87,
+   "public": [
+    -1.15265,
+    -1.90917,
+    -0.45164
+   ],
+   "in_unit": [
+    -0.57188,
+    -1.13308,
+    -0.03113
+   ],
+   "total": [
+    -1.72452,
+    -2.52617,
+    -0.93738
+   ],
+   "relocation": false,
+   "built_same_floors": [
+    0.453,
+    7.98
+   ]
+  },
+  {
+   "vendor": "claude",
+   "cell": "explicit-grader",
+   "against": "implicit-once",
+   "n": 30,
+   "public": [
+    -0.62259,
+    -1.61129,
+    0.46022
+   ],
+   "in_unit": [
+    -0.15124,
+    -0.94963,
+    0.65741
+   ],
+   "total": [
+    -0.77383,
+    -2.17198,
+    0.65289
+   ],
+   "relocation": false,
+   "built_same_floors": [
+    0.392,
+    8.483
+   ]
+  },
+  {
+   "vendor": "claude",
+   "cell": "explicit-grader",
+   "against": "explicit-once",
+   "n": 29,
+   "public": [
+    0.70047,
+    -0.1383,
+    1.69525
+   ],
+   "in_unit": [
+    0.41252,
+    -0.61956,
+    1.51469
+   ],
+   "total": [
+    1.11299,
+    -0.30976,
+    2.60563
+   ],
+   "relocation": false,
+   "built_same_floors": [
+    0.406,
+    8.448
+   ]
+  },
+  {
+   "vendor": "claude",
+   "cell": "implicit-tools",
+   "against": "implicit-once",
+   "n": 87,
+   "public": [
+    -0.83556,
+    -1.58877,
+    -0.02929
+   ],
+   "in_unit": [
+    -0.21677,
+    -0.59394,
+    0.19925
+   ],
+   "total": [
+    -1.05232,
+    -1.82427,
+    -0.27483
+   ],
+   "relocation": false,
+   "built_same_floors": [
+    0.453,
+    7.883
+   ]
+  },
+  {
+   "vendor": "codex",
+   "cell": "explicit-once",
+   "against": "implicit-once",
+   "n": 89,
+   "public": [
+    -2.67297,
+    -3.71749,
+    -1.72307
+   ],
+   "in_unit": [
+    0.42496,
+    -0.43935,
+    1.25925
+   ],
+   "total": [
+    -2.24801,
+    -3.50429,
+    -1.02463
+   ],
+   "relocation": false,
+   "built_same_floors": [
+    0.443,
+    8.019
+   ]
+  },
+  {
+   "vendor": "codex",
+   "cell": "explicit-grader",
+   "against": "implicit-once",
+   "n": 30,
+   "public": [
+    -1.89569,
+    -3.55606,
+    -0.37257
+   ],
+   "in_unit": [
+    -0.86326,
+    -2.28194,
+    0.43
+   ],
+   "total": [
+    -2.75895,
+    -4.61211,
+    -0.9571
+   ],
+   "relocation": false,
+   "built_same_floors": [
+    0.392,
+    8.483
+   ]
+  },
+  {
+   "vendor": "codex",
+   "cell": "explicit-grader",
+   "against": "explicit-once",
+   "n": 30,
+   "public": [
+    0.04624,
+    -0.8196,
+    0.91674
+   ],
+   "in_unit": [
+    -0.96358,
+    -2.32384,
+    0.55762
+   ],
+   "total": [
+    -0.91735,
+    -2.47499,
+    0.60024
+   ],
+   "relocation": false,
+   "built_same_floors": [
+    0.392,
+    8.483
+   ]
+  },
+  {
+   "vendor": "codex",
+   "cell": "implicit-tools",
+   "against": "implicit-once",
+   "n": 90,
+   "public": [
+    -1.38835,
+    -2.39969,
+    -0.46434
+   ],
+   "in_unit": [
+    0.13495,
+    -0.56271,
+    0.86243
+   ],
+   "total": [
+    -1.2534,
+    -2.43566,
+    -0.10836
+   ],
+   "relocation": false,
+   "built_same_floors": [
+    0.438,
+    8.006
+   ]
+  },
+  {
+   "vendor": "qwen",
+   "cell": "explicit-once",
+   "against": "implicit-once",
+   "n": 88,
+   "public": [
+    -3.27007,
+    -6.30327,
+    -1.06138
+   ],
+   "in_unit": [
+    -1.2953,
+    -4.07719,
+    1.63517
+   ],
+   "total": [
+    -4.56537,
+    -8.36727,
+    -1.15735
+   ],
+   "relocation": false,
+   "built_same_floors": [
+    0.412,
+    7.936
+   ]
+  },
+  {
+   "vendor": "qwen",
+   "cell": "explicit-grader",
+   "against": "implicit-once",
+   "n": 89,
+   "public": [
+    -2.36198,
+    -5.18177,
+    -0.33055
+   ],
+   "in_unit": [
+    0.87285,
+    -1.59124,
+    3.19519
+   ],
+   "total": [
+    -1.48913,
+    -4.96839,
+    1.53657
+   ],
+   "relocation": false,
+   "built_same_floors": [
+    0.408,
+    7.942
+   ]
+  },
+  {
+   "vendor": "qwen",
+   "cell": "explicit-grader",
+   "against": "explicit-once",
+   "n": 89,
+   "public": [
+    0.86195,
+    0.03201,
+    1.72342
+   ],
+   "in_unit": [
+    1.94389,
+    -0.20972,
+    3.87536
+   ],
+   "total": [
+    2.80584,
+    0.42356,
+    5.09487
+   ],
+   "relocation": false,
+   "built_same_floors": [
+    0.443,
+    8.001
+   ]
+  },
+  {
+   "vendor": "qwen",
+   "cell": "implicit-tools",
+   "against": "implicit-once",
+   "n": 84,
+   "public": [
+    -0.59476,
+    -3.47462,
+    1.9302
+   ],
+   "in_unit": [
+    -0.46805,
+    -2.68074,
+    1.33022
+   ],
+   "total": [
+    -1.06281,
+    -4.30048,
+    1.71113
+   ],
+   "relocation": false,
+   "built_same_floors": [
+    0.409,
+    7.74
+   ]
+  }
+ ],
+ "unit_gain": [
+  {
+   "vendor": "claude",
+   "cell": "implicit-once",
+   "n": 392,
+   "rho": -0.0144,
+   "p": 0.7767968494586038,
+   "mean_gain": 1.473,
+   "bands": {
+    "past limit": {
+     "n": 14,
+     "mean_gain": 1.369
+    },
+    "0-3": {
+     "n": 7,
+     "mean_gain": -3.639
+    },
+    "3-10": {
+     "n": 245,
+     "mean_gain": 1.186
+    },
+    ">=10": {
+     "n": 126,
+     "mean_gain": 2.326
+    }
+   }
+  },
+  {
+   "vendor": "claude",
+   "cell": "implicit-tools",
+   "n": 623,
+   "rho": -0.0864,
+   "p": 0.031053379064995022,
+   "mean_gain": 1.145,
+   "bands": {
+    "past limit": {
+     "n": 4,
+     "mean_gain": 3.564
+    },
+    "0-3": {
+     "n": 9,
+     "mean_gain": 3.78
+    },
+    "3-10": {
+     "n": 425,
+     "mean_gain": 1.412
+    },
+    ">=10": {
+     "n": 185,
+     "mean_gain": 0.353
+    }
+   }
+  },
+  {
+   "vendor": "claude",
+   "cell": "explicit-once",
+   "n": 364,
+   "rho": 0.0081,
+   "p": 0.8778805156905187,
+   "mean_gain": 0.695,
+   "bands": {
+    "past limit": {
+     "n": 5,
+     "mean_gain": 2.375
+    },
+    "0-3": {
+     "n": 8,
+     "mean_gain": 1.194
+    },
+    "3-10": {
+     "n": 272,
+     "mean_gain": 0.691
+    },
+    ">=10": {
+     "n": 79,
+     "mean_gain": 0.554
+    }
+   }
+  },
+  {
+   "vendor": "claude",
+   "cell": "explicit-grader",
+   "n": 129,
+   "rho": -0.065,
+   "p": 0.46457789651890735,
+   "mean_gain": 0.824,
+   "bands": {
+    "past limit": {
+     "n": 0,
+     "mean_gain": null
+    },
+    "0-3": {
+     "n": 8,
+     "mean_gain": 3.52
+    },
+    "3-10": {
+     "n": 90,
+     "mean_gain": 0.311
+    },
+    ">=10": {
+     "n": 31,
+     "mean_gain": 1.619
+    }
+   }
+  },
+  {
+   "vendor": "codex",
+   "cell": "implicit-once",
+   "n": 392,
+   "rho": 0.0075,
+   "p": 0.8817949844148888,
+   "mean_gain": 3.501,
+   "bands": {
+    "past limit": {
+     "n": 3,
+     "mean_gain": -0.969
+    },
+    "0-3": {
+     "n": 0,
+     "mean_gain": null
+    },
+    "3-10": {
+     "n": 188,
+     "mean_gain": 3.709
+    },
+    ">=10": {
+     "n": 201,
+     "mean_gain": 3.374
+    }
+   }
+  },
+  {
+   "vendor": "codex",
+   "cell": "implicit-tools",
+   "n": 641,
+   "rho": 0.0425,
+   "p": 0.2831164182233964,
+   "mean_gain": 3.652,
+   "bands": {
+    "past limit": {
+     "n": 0,
+     "mean_gain": null
+    },
+    "0-3": {
+     "n": 0,
+     "mean_gain": null
+    },
+    "3-10": {
+     "n": 338,
+     "mean_gain": 3.002
+    },
+    ">=10": {
+     "n": 303,
+     "mean_gain": 4.378
+    }
+   }
+  },
+  {
+   "vendor": "codex",
+   "cell": "explicit-once",
+   "n": 386,
+   "rho": 0.0463,
+   "p": 0.3643943617411802,
+   "mean_gain": 3.954,
+   "bands": {
+    "past limit": {
+     "n": 3,
+     "mean_gain": 8.851
+    },
+    "0-3": {
+     "n": 57,
+     "mean_gain": 2.015
+    },
+    "3-10": {
+     "n": 201,
+     "mean_gain": 4.429
+    },
+    ">=10": {
+     "n": 125,
+     "mean_gain": 3.958
+    }
+   }
+  },
+  {
+   "vendor": "codex",
+   "cell": "explicit-grader",
+   "n": 129,
+   "rho": -0.1519,
+   "p": 0.08581872736981787,
+   "mean_gain": 2.796,
+   "bands": {
+    "past limit": {
+     "n": 0,
+     "mean_gain": null
+    },
+    "0-3": {
+     "n": 32,
+     "mean_gain": 5.229
+    },
+    "3-10": {
+     "n": 40,
+     "mean_gain": 1.174
+    },
+    ">=10": {
+     "n": 57,
+     "mean_gain": 2.57
+    }
+   }
+  },
+  {
+   "vendor": "qwen",
+   "cell": "implicit-once",
+   "n": 386,
+   "rho": -0.1924,
+   "p": 0.00014217166341345665,
+   "mean_gain": 1.386,
+   "bands": {
+    "past limit": {
+     "n": 49,
+     "mean_gain": 4.559
+    },
+    "0-3": {
+     "n": 16,
+     "mean_gain": 2.854
+    },
+    "3-10": {
+     "n": 135,
+     "mean_gain": 1.343
+    },
+    ">=10": {
+     "n": 186,
+     "mean_gain": 0.454
+    }
+   }
+  },
+  {
+   "vendor": "qwen",
+   "cell": "implicit-tools",
+   "n": 603,
+   "rho": 0.0595,
+   "p": 0.1443947254804181,
+   "mean_gain": 1.315,
+   "bands": {
+    "past limit": {
+     "n": 1,
+     "mean_gain": 3.682
+    },
+    "0-3": {
+     "n": 5,
+     "mean_gain": -1.157
+    },
+    "3-10": {
+     "n": 342,
+     "mean_gain": 0.955
+    },
+    ">=10": {
+     "n": 255,
+     "mean_gain": 1.837
+    }
+   }
+  },
+  {
+   "vendor": "qwen",
+   "cell": "explicit-once",
+   "n": 388,
+   "rho": -0.1864,
+   "p": 0.00022148500615516318,
+   "mean_gain": -0.859,
+   "bands": {
+    "past limit": {
+     "n": 36,
+     "mean_gain": -3.943
+    },
+    "0-3": {
+     "n": 28,
+     "mean_gain": 1.286
+    },
+    "3-10": {
+     "n": 147,
+     "mean_gain": 1.34
+    },
+    ">=10": {
+     "n": 177,
+     "mean_gain": -2.397
+    }
+   }
+  },
+  {
+   "vendor": "qwen",
+   "cell": "explicit-grader",
+   "n": 392,
+   "rho": -0.0513,
+   "p": 0.31123809955317594,
+   "mean_gain": 3.395,
+   "bands": {
+    "past limit": {
+     "n": 4,
+     "mean_gain": 10.794
+    },
+    "0-3": {
+     "n": 64,
+     "mean_gain": 3.927
+    },
+    "3-10": {
+     "n": 204,
+     "mean_gain": 2.978
+    },
+    ">=10": {
+     "n": 120,
+     "mean_gain": 3.574
+    }
+   }
+  }
+ ],
+ "controlled": {
+  "coef": {
+   "const": 0.229792,
+   "area": 0.001285,
+   "bed1": -0.067738,
+   "bed2": -0.100718,
+   "bed3plus": -0.144666,
+   "prop": -0.036168,
+   "entry_depth_n": 0.031658
+  },
+  "built_units": 641,
+  "built_above": 0.0468,
+  "rows": [
+   {
+    "set": "all parsed",
+    "vendor": "claude",
+    "cell": "implicit-once",
+    "units": 391,
+    "floors": 90,
+    "above": [
+     0.05627,
+     0.02879,
+     0.08662
+    ],
+    "built_above": [
+     0.04337,
+     0.01877,
+     0.07197
+    ],
+    "built_units": 392
+   },
+   {
+    "set": "all parsed",
+    "vendor": "claude",
+    "cell": "implicit-tools",
+    "units": 623,
+    "floors": 147,
+    "above": [
+     0.06902,
+     0.04644,
+     0.09419
+    ],
+    "built_above": [
+     0.03852,
+     0.01683,
+     0.06417
+    ],
+    "built_units": 623
+   },
+   {
+    "set": "all parsed",
+    "vendor": "claude",
+    "cell": "explicit-once",
+    "units": 358,
+    "floors": 87,
+    "above": [
+     0.07263,
+     0.0342,
+     0.1186
+    ],
+    "built_above": [
+     0.0467,
+     0.01902,
+     0.07843
+    ],
+    "built_units": 364
+   },
+   {
+    "set": "all parsed",
+    "vendor": "claude",
+    "cell": "explicit-grader",
+    "units": 129,
+    "floors": 30,
+    "above": [
+     0.11628,
+     0.02325,
+     0.24828
+    ],
+    "built_above": [
+     0.07752,
+     0.024,
+     0.13514
+    ],
+    "built_units": 129
+   },
+   {
+    "set": "all parsed",
+    "vendor": "codex",
+    "cell": "implicit-once",
+    "units": 392,
+    "floors": 90,
+    "above": [
+     0.29847,
+     0.22513,
+     0.36868
+    ],
+    "built_above": [
+     0.04337,
+     0.01823,
+     0.07311
+    ],
+    "built_units": 392
+   },
+   {
+    "set": "all parsed",
+    "vendor": "codex",
+    "cell": "implicit-tools",
+    "units": 640,
+    "floors": 150,
+    "above": [
+     0.25938,
+     0.21841,
+     0.30347
+    ],
+    "built_above": [
+     0.0468,
+     0.02322,
+     0.07669
+    ],
+    "built_units": 641
+   },
+   {
+    "set": "all parsed",
+    "vendor": "codex",
+    "cell": "explicit-once",
+    "units": 386,
+    "floors": 89,
+    "above": [
+     0.32642,
+     0.25188,
+     0.3983
+    ],
+    "built_above": [
+     0.04404,
+     0.01847,
+     0.07408
+    ],
+    "built_units": 386
+   },
+   {
+    "set": "all parsed",
+    "vendor": "codex",
+    "cell": "explicit-grader",
+    "units": 129,
+    "floors": 30,
+    "above": [
+     0.26357,
+     0.17122,
+     0.36002
+    ],
+    "built_above": [
+     0.07752,
+     0.02439,
+     0.13434
+    ],
+    "built_units": 129
+   },
+   {
+    "set": "all parsed",
+    "vendor": "qwen",
+    "cell": "implicit-once",
+    "units": 304,
+    "floors": 89,
+    "above": [
+     0.18092,
+     0.12244,
+     0.24841
+    ],
+    "built_above": [
+     0.03886,
+     0.01526,
+     0.06813
+    ],
+    "built_units": 386
+   },
+   {
+    "set": "all parsed",
+    "vendor": "qwen",
+    "cell": "implicit-tools",
+    "units": 579,
+    "floors": 143,
+    "above": [
+     0.17271,
+     0.13502,
+     0.21608
+    ],
+    "built_above": [
+     0.0398,
+     0.01803,
+     0.06725
+    ],
+    "built_units": 603
+   },
+   {
+    "set": "all parsed",
+    "vendor": "qwen",
+    "cell": "explicit-once",
+    "units": 270,
+    "floors": 89,
+    "above": [
+     0.17778,
+     0.12592,
+     0.23193
+    ],
+    "built_above": [
+     0.04381,
+     0.01842,
+     0.07217
+    ],
+    "built_units": 388
+   },
+   {
+    "set": "all parsed",
+    "vendor": "qwen",
+    "cell": "explicit-grader",
+    "units": 379,
+    "floors": 90,
+    "above": [
+     0.27177,
+     0.20923,
+     0.33687
+    ],
+    "built_above": [
+     0.04337,
+     0.01777,
+     0.07178
+    ],
+    "built_units": 392
+   },
+   {
+    "set": "all-tier pass",
+    "vendor": "claude",
+    "cell": "implicit-once",
+    "units": 47,
+    "floors": 16,
+    "above": [
+     0.02128,
+     0.0,
+     0.06
+    ],
+    "built_above": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built_units": 47
+   },
+   {
+    "set": "all-tier pass",
+    "vendor": "claude",
+    "cell": "implicit-tools",
+    "units": 50,
+    "floors": 17,
+    "above": [
+     0.16,
+     0.04651,
+     0.26923
+    ],
+    "built_above": [
+     0.02,
+     0.0,
+     0.0566
+    ],
+    "built_units": 50
+   },
+   {
+    "set": "all-tier pass",
+    "vendor": "claude",
+    "cell": "explicit-once",
+    "units": 265,
+    "floors": 68,
+    "above": [
+     0.0717,
+     0.02974,
+     0.12143
+    ],
+    "built_above": [
+     0.02642,
+     0.00697,
+     0.05186
+    ],
+    "built_units": 265
+   },
+   {
+    "set": "all-tier pass",
+    "vendor": "claude",
+    "cell": "explicit-grader",
+    "units": 129,
+    "floors": 30,
+    "above": [
+     0.11628,
+     0.02344,
+     0.23531
+    ],
+    "built_above": [
+     0.07752,
+     0.02362,
+     0.13387
+    ],
+    "built_units": 129
+   },
+   {
+    "set": "all-tier pass",
+    "vendor": "codex",
+    "cell": "implicit-once",
+    "units": 8,
+    "floors": 4,
+    "above": [
+     0.25,
+     0.0,
+     0.5
+    ],
+    "built_above": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built_units": 8
+   },
+   {
+    "set": "all-tier pass",
+    "vendor": "codex",
+    "cell": "implicit-tools",
+    "units": 64,
+    "floors": 18,
+    "above": [
+     0.23438,
+     0.11765,
+     0.36066
+    ],
+    "built_above": [
+     0.03125,
+     0.0,
+     0.07812
+    ],
+    "built_units": 64
+   },
+   {
+    "set": "all-tier pass",
+    "vendor": "codex",
+    "cell": "explicit-once",
+    "units": 194,
+    "floors": 52,
+    "above": [
+     0.25258,
+     0.16129,
+     0.3458
+    ],
+    "built_above": [
+     0.0567,
+     0.0203,
+     0.10101
+    ],
+    "built_units": 194
+   },
+   {
+    "set": "all-tier pass",
+    "vendor": "codex",
+    "cell": "explicit-grader",
+    "units": 129,
+    "floors": 30,
+    "above": [
+     0.26357,
+     0.17051,
+     0.36003
+    ],
+    "built_above": [
+     0.07752,
+     0.02362,
+     0.13534
+    ],
+    "built_units": 129
+   },
+   {
+    "set": "all-tier pass",
+    "vendor": "qwen",
+    "cell": "implicit-once",
+    "units": 6,
+    "floors": 3,
+    "above": [
+     0.16667,
+     0.0,
+     0.5
+    ],
+    "built_above": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built_units": 6
+   },
+   {
+    "set": "all-tier pass",
+    "vendor": "qwen",
+    "cell": "implicit-tools",
+    "units": 8,
+    "floors": 3,
+    "above": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built_above": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built_units": 8
+   },
+   {
+    "set": "all-tier pass",
+    "vendor": "qwen",
+    "cell": "explicit-once",
+    "units": 36,
+    "floors": 13,
+    "above": [
+     0.13889,
+     0.0,
+     0.30565
+    ],
+    "built_above": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built_units": 36
+   },
+   {
+    "set": "all-tier pass",
+    "vendor": "qwen",
+    "cell": "explicit-grader",
+    "units": 272,
+    "floors": 70,
+    "above": [
+     0.24632,
+     0.17172,
+     0.32281
+    ],
+    "built_above": [
+     0.02206,
+     0.00382,
+     0.04271
+    ],
+    "built_units": 272
+   }
+  ]
+ },
+ "uncounted": [
+  {
+   "set": "all parsed",
+   "vendor": "claude",
+   "cell": "implicit-once",
+   "n": 90,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.02222,
+     0.0,
+     0.05556
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.02222,
+     0.0,
+     0.05556
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     0.46667,
+     0.35556,
+     0.56694
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "set": "all parsed",
+   "vendor": "claude",
+   "cell": "implicit-tools",
+   "n": 147,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.02041,
+     0.0,
+     0.04762
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.02041,
+     0.0,
+     0.04762
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     0.4898,
+     0.41497,
+     0.57823
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "set": "all parsed",
+   "vendor": "claude",
+   "cell": "explicit-once",
+   "n": 87,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.06897,
+     0.02299,
+     0.12644
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.05747,
+     0.01149,
+     0.11494
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     0.57471,
+     0.47126,
+     0.67816
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "set": "all parsed",
+   "vendor": "claude",
+   "cell": "explicit-grader",
+   "n": 30,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.03333,
+     0.0,
+     0.1
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.03333,
+     0.0,
+     0.1
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     0.4,
+     0.23333,
+     0.56667
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "set": "all parsed",
+   "vendor": "codex",
+   "cell": "implicit-once",
+   "n": 90,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.01111,
+     0.0,
+     0.03333
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.01111,
+     0.0,
+     0.03333
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     0.25556,
+     0.16667,
+     0.34444
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "set": "all parsed",
+   "vendor": "codex",
+   "cell": "implicit-tools",
+   "n": 150,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.02667,
+     0.00667,
+     0.05333
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.02667,
+     0.00667,
+     0.05333
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     0.42,
+     0.34667,
+     0.5
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "set": "all parsed",
+   "vendor": "codex",
+   "cell": "explicit-once",
+   "n": 89,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.01124,
+     0.0,
+     0.03371
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.01124,
+     0.0,
+     0.03371
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     0.2809,
+     0.19101,
+     0.37079
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.01124,
+     0.0,
+     0.03371
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "set": "all parsed",
+   "vendor": "codex",
+   "cell": "explicit-grader",
+   "n": 30,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     0.23333,
+     0.1,
+     0.36667
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "set": "all parsed",
+   "vendor": "qwen",
+   "cell": "implicit-once",
+   "n": 89,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.06742,
+     0.02247,
+     0.1236
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.06742,
+     0.02247,
+     0.1236
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     0.38202,
+     0.26966,
+     0.49438
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "set": "all parsed",
+   "vendor": "qwen",
+   "cell": "implicit-tools",
+   "n": 143,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.06294,
+     0.02797,
+     0.10507
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.06294,
+     0.02797,
+     0.1049
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     0.38462,
+     0.30769,
+     0.46171
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.01399,
+     0.0,
+     0.03497
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "set": "all parsed",
+   "vendor": "qwen",
+   "cell": "explicit-once",
+   "n": 89,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.08989,
+     0.03371,
+     0.1573
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.08989,
+     0.03371,
+     0.14607
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     0.39326,
+     0.29213,
+     0.49438
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.02247,
+     0.0,
+     0.05618
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "set": "all parsed",
+   "vendor": "qwen",
+   "cell": "explicit-grader",
+   "n": 90,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.07778,
+     0.03333,
+     0.13333
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.07778,
+     0.03333,
+     0.13333
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     0.4,
+     0.3,
+     0.5
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.01111,
+     0.0,
+     0.03333
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "claude",
+   "cell": "implicit-once",
+   "n": 16,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     0.6875,
+     0.4375,
+     0.875
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "claude",
+   "cell": "implicit-tools",
+   "n": 17,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     0.58824,
+     0.35294,
+     0.82353
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "claude",
+   "cell": "explicit-once",
+   "n": 68,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.05882,
+     0.01471,
+     0.11765
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.05882,
+     0.01471,
+     0.11765
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     0.54412,
+     0.42647,
+     0.66176
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "claude",
+   "cell": "explicit-grader",
+   "n": 30,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.03333,
+     0.0,
+     0.1
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.03333,
+     0.0,
+     0.1
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     0.4,
+     0.23333,
+     0.56667
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "codex",
+   "cell": "implicit-once",
+   "n": 4,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "codex",
+   "cell": "implicit-tools",
+   "n": 18,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     0.5,
+     0.27778,
+     0.72222
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "codex",
+   "cell": "explicit-once",
+   "n": 52,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     0.26923,
+     0.15385,
+     0.38462
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "codex",
+   "cell": "explicit-grader",
+   "n": 30,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     0.23333,
+     0.1,
+     0.3675
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "qwen",
+   "cell": "implicit-once",
+   "n": 3,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "qwen",
+   "cell": "implicit-tools",
+   "n": 3,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     0.66667,
+     0.0,
+     1.0
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "qwen",
+   "cell": "explicit-once",
+   "n": 13,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.07692,
+     0.0,
+     0.23077
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.07692,
+     0.0,
+     0.23077
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     0.15385,
+     0.0,
+     0.38462
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "qwen",
+   "cell": "explicit-grader",
+   "n": 70,
+   "corridor untouched 0.05 m": {
+    "plans": [
+     0.02857,
+     0.0,
+     0.07143
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "plans": [
+     0.02857,
+     0.0,
+     0.07143
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "plans": [
+     0.4,
+     0.28571,
+     0.51429
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "plans": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  }
+ ],
+ "uncounted_pairs": [
+  {
+   "vendor": "claude",
+   "cell": "explicit-once",
+   "against": "implicit-once",
+   "n": 87,
+   "corridor untouched 0.05 m": {
+    "change": [
+     4.5977,
+     0.0,
+     10.34483
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "change": [
+     3.44828,
+     -1.14943,
+     8.07471
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "change": [
+     9.1954,
+     -2.29885,
+     19.54023
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "change": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "vendor": "claude",
+   "cell": "explicit-grader",
+   "against": "implicit-once",
+   "n": 30,
+   "corridor untouched 0.05 m": {
+    "change": [
+     3.33333,
+     0.0,
+     10.0
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "change": [
+     3.33333,
+     0.0,
+     10.0
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "change": [
+     -3.33333,
+     -20.0,
+     13.33333
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "change": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "vendor": "claude",
+   "cell": "explicit-grader",
+   "against": "explicit-once",
+   "n": 29,
+   "corridor untouched 0.05 m": {
+    "change": [
+     -3.44828,
+     -13.7931,
+     6.89655
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "change": [
+     0.0,
+     -10.34483,
+     10.34483
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "change": [
+     -10.34483,
+     -31.03448,
+     10.34483
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "change": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "vendor": "claude",
+   "cell": "implicit-tools",
+   "against": "implicit-once",
+   "n": 87,
+   "corridor untouched 0.05 m": {
+    "change": [
+     0.0,
+     -4.5977,
+     4.5977
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "change": [
+     0.0,
+     -4.5977,
+     4.5977
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "change": [
+     5.74713,
+     -4.5977,
+     16.09195
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "change": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "vendor": "codex",
+   "cell": "explicit-once",
+   "against": "implicit-once",
+   "n": 89,
+   "corridor untouched 0.05 m": {
+    "change": [
+     1.1236,
+     0.0,
+     3.37079
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "change": [
+     1.1236,
+     0.0,
+     3.37079
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "change": [
+     2.24719,
+     -10.11236,
+     14.60674
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "change": [
+     1.1236,
+     0.0,
+     3.37079
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "vendor": "codex",
+   "cell": "explicit-grader",
+   "against": "implicit-once",
+   "n": 30,
+   "corridor untouched 0.05 m": {
+    "change": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "change": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "change": [
+     -6.66667,
+     -26.75,
+     16.66667
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "change": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "vendor": "codex",
+   "cell": "explicit-grader",
+   "against": "explicit-once",
+   "n": 30,
+   "corridor untouched 0.05 m": {
+    "change": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "change": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "change": [
+     0.0,
+     -16.66667,
+     16.66667
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "change": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "vendor": "codex",
+   "cell": "implicit-tools",
+   "against": "implicit-once",
+   "n": 90,
+   "corridor untouched 0.05 m": {
+    "change": [
+     1.11111,
+     0.0,
+     3.33333
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "change": [
+     1.11111,
+     0.0,
+     3.33333
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "change": [
+     17.77778,
+     5.55556,
+     30.0
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "change": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "vendor": "qwen",
+   "cell": "explicit-once",
+   "against": "implicit-once",
+   "n": 88,
+   "corridor untouched 0.05 m": {
+    "change": [
+     1.13636,
+     -6.81818,
+     7.95455
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "change": [
+     1.13636,
+     -5.68182,
+     7.95455
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "change": [
+     2.27273,
+     -11.36364,
+     14.80114
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "change": [
+     2.27273,
+     0.0,
+     5.68182
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "vendor": "qwen",
+   "cell": "explicit-grader",
+   "against": "implicit-once",
+   "n": 89,
+   "corridor untouched 0.05 m": {
+    "change": [
+     1.1236,
+     -5.61798,
+     8.98876
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "change": [
+     1.1236,
+     -5.64607,
+     8.98876
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "change": [
+     2.24719,
+     -12.35955,
+     16.85393
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "change": [
+     1.1236,
+     0.0,
+     3.37079
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "vendor": "qwen",
+   "cell": "explicit-grader",
+   "against": "explicit-once",
+   "n": 89,
+   "corridor untouched 0.05 m": {
+    "change": [
+     -1.1236,
+     -8.98876,
+     6.74157
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "change": [
+     -1.1236,
+     -8.98876,
+     6.74157
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "change": [
+     1.1236,
+     -11.23596,
+     13.48315
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "change": [
+     -1.1236,
+     -5.61798,
+     2.24719
+    ],
+    "built": 0.0
+   }
+  },
+  {
+   "vendor": "qwen",
+   "cell": "implicit-tools",
+   "against": "implicit-once",
+   "n": 84,
+   "corridor untouched 0.05 m": {
+    "change": [
+     1.19048,
+     -7.14286,
+     9.52381
+    ],
+    "built": 0.0
+   },
+   "corridor untouched 0.10 m": {
+    "change": [
+     1.19048,
+     -7.14286,
+     9.52381
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.05 m": {
+    "change": [
+     2.38095,
+     -10.71429,
+     15.47619
+    ],
+    "built": 0.0
+   },
+   "balcony off > 0.50 m": {
+    "change": [
+     2.38095,
+     0.0,
+     5.95238
+    ],
+    "built": 0.0
+   }
+  }
+ ],
+ "kitchen": [
+  {
+   "set": "all parsed",
+   "vendor": "claude",
+   "cell": "implicit-once",
+   "plans": 90,
+   "kitchen not joined": {
+    "share": [
+     0.02571,
+     0.00789,
+     0.04592
+    ],
+    "k": 10,
+    "n": 389,
+    "built_k": 158,
+    "built_n": 392
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.03599,
+     0.01772,
+     0.05742
+    ],
+    "k": 14,
+    "n": 389,
+    "built_k": 188,
+    "built_n": 392
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "k": 10,
+    "n": 10,
+    "built_k": 138,
+    "built_n": 158
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.11026,
+     0.07862,
+     0.1477
+    ],
+    "k": 43,
+    "n": 390,
+    "built_k": 18,
+    "built_n": 392
+   }
+  },
+  {
+   "set": "all parsed",
+   "vendor": "claude",
+   "cell": "implicit-tools",
+   "plans": 147,
+   "kitchen not joined": {
+    "share": [
+     0.03537,
+     0.02058,
+     0.05245
+    ],
+    "k": 22,
+    "n": 622,
+    "built_k": 242,
+    "built_n": 623
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.0418,
+     0.02525,
+     0.05928
+    ],
+    "k": 26,
+    "n": 622,
+    "built_k": 282,
+    "built_n": 623
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     0.68182,
+     0.47361,
+     0.88889
+    ],
+    "k": 15,
+    "n": 22,
+    "built_k": 204,
+    "built_n": 242
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.12841,
+     0.09872,
+     0.15848
+    ],
+    "k": 80,
+    "n": 623,
+    "built_k": 41,
+    "built_n": 623
+   }
+  },
+  {
+   "set": "all parsed",
+   "vendor": "claude",
+   "cell": "explicit-once",
+   "plans": 87,
+   "kitchen not joined": {
+    "share": [
+     0.19167,
+     0.13351,
+     0.25727
+    ],
+    "k": 69,
+    "n": 360,
+    "built_k": 139,
+    "built_n": 364
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.19167,
+     0.13119,
+     0.26063
+    ],
+    "k": 69,
+    "n": 360,
+    "built_k": 163,
+    "built_n": 364
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     0.97101,
+     0.92535,
+     1.0
+    ],
+    "k": 67,
+    "n": 69,
+    "built_k": 119,
+    "built_n": 139
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.19505,
+     0.13966,
+     0.25589
+    ],
+    "k": 71,
+    "n": 364,
+    "built_k": 16,
+    "built_n": 364
+   }
+  },
+  {
+   "set": "all parsed",
+   "vendor": "claude",
+   "cell": "explicit-grader",
+   "plans": 30,
+   "kitchen not joined": {
+    "share": [
+     0.24806,
+     0.16038,
+     0.33615
+    ],
+    "k": 32,
+    "n": 129,
+    "built_k": 52,
+    "built_n": 129
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.24806,
+     0.16296,
+     0.33333
+    ],
+    "k": 32,
+    "n": 129,
+    "built_k": 65,
+    "built_n": 129
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     0.96875,
+     0.88,
+     1.0
+    ],
+    "k": 31,
+    "n": 32,
+    "built_k": 48,
+    "built_n": 52
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.15504,
+     0.07143,
+     0.25
+    ],
+    "k": 20,
+    "n": 129,
+    "built_k": 9,
+    "built_n": 129
+   }
+  },
+  {
+   "set": "all parsed",
+   "vendor": "codex",
+   "cell": "implicit-once",
+   "plans": 90,
+   "kitchen not joined": {
+    "share": [
+     0.05115,
+     0.02631,
+     0.07833
+    ],
+    "k": 20,
+    "n": 391,
+    "built_k": 158,
+    "built_n": 392
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.06138,
+     0.03359,
+     0.09246
+    ],
+    "k": 24,
+    "n": 391,
+    "built_k": 188,
+    "built_n": 392
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     0.8,
+     0.6,
+     0.95
+    ],
+    "k": 16,
+    "n": 20,
+    "built_k": 138,
+    "built_n": 158
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.21429,
+     0.16502,
+     0.26406
+    ],
+    "k": 84,
+    "n": 392,
+    "built_k": 18,
+    "built_n": 392
+   }
+  },
+  {
+   "set": "all parsed",
+   "vendor": "codex",
+   "cell": "implicit-tools",
+   "plans": 150,
+   "kitchen not joined": {
+    "share": [
+     0.02184,
+     0.00985,
+     0.03465
+    ],
+    "k": 14,
+    "n": 641,
+    "built_k": 255,
+    "built_n": 641
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.02964,
+     0.01669,
+     0.04407
+    ],
+    "k": 19,
+    "n": 641,
+    "built_k": 296,
+    "built_n": 641
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     0.64286,
+     0.33333,
+     1.0
+    ],
+    "k": 9,
+    "n": 14,
+    "built_k": 216,
+    "built_n": 255
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.18565,
+     0.14543,
+     0.22274
+    ],
+    "k": 119,
+    "n": 641,
+    "built_k": 41,
+    "built_n": 641
+   }
+  },
+  {
+   "set": "all parsed",
+   "vendor": "codex",
+   "cell": "explicit-once",
+   "plans": 89,
+   "kitchen not joined": {
+    "share": [
+     0.63212,
+     0.53645,
+     0.72603
+    ],
+    "k": 244,
+    "n": 386,
+    "built_k": 157,
+    "built_n": 386
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.63212,
+     0.53283,
+     0.72561
+    ],
+    "k": 244,
+    "n": 386,
+    "built_k": 187,
+    "built_n": 386
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     0.97951,
+     0.95982,
+     0.9958
+    ],
+    "k": 239,
+    "n": 244,
+    "built_k": 137,
+    "built_n": 157
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.23575,
+     0.18297,
+     0.29016
+    ],
+    "k": 91,
+    "n": 386,
+    "built_k": 18,
+    "built_n": 386
+   }
+  },
+  {
+   "set": "all parsed",
+   "vendor": "codex",
+   "cell": "explicit-grader",
+   "plans": 30,
+   "kitchen not joined": {
+    "share": [
+     0.5969,
+     0.46096,
+     0.73285
+    ],
+    "k": 77,
+    "n": 129,
+    "built_k": 52,
+    "built_n": 129
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.5969,
+     0.45522,
+     0.74222
+    ],
+    "k": 77,
+    "n": 129,
+    "built_k": 65,
+    "built_n": 129
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     0.96104,
+     0.91998,
+     1.0
+    ],
+    "k": 74,
+    "n": 77,
+    "built_k": 48,
+    "built_n": 52
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.20155,
+     0.11999,
+     0.28571
+    ],
+    "k": 26,
+    "n": 129,
+    "built_k": 9,
+    "built_n": 129
+   }
+  },
+  {
+   "set": "all parsed",
+   "vendor": "qwen",
+   "cell": "implicit-once",
+   "plans": 89,
+   "kitchen not joined": {
+    "share": [
+     0.38397,
+     0.30232,
+     0.47083
+    ],
+    "k": 91,
+    "n": 237,
+    "built_k": 154,
+    "built_n": 386
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.38819,
+     0.30769,
+     0.47479
+    ],
+    "k": 92,
+    "n": 237,
+    "built_k": 184,
+    "built_n": 386
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     0.79121,
+     0.68179,
+     0.89011
+    ],
+    "k": 72,
+    "n": 91,
+    "built_k": 134,
+    "built_n": 154
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.16667,
+     0.1267,
+     0.20864
+    ],
+    "k": 50,
+    "n": 300,
+    "built_k": 18,
+    "built_n": 386
+   }
+  },
+  {
+   "set": "all parsed",
+   "vendor": "qwen",
+   "cell": "implicit-tools",
+   "plans": 143,
+   "kitchen not joined": {
+    "share": [
+     0.42953,
+     0.36752,
+     0.49023
+    ],
+    "k": 256,
+    "n": 596,
+    "built_k": 230,
+    "built_n": 603
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.43792,
+     0.3761,
+     0.49744
+    ],
+    "k": 261,
+    "n": 596,
+    "built_k": 270,
+    "built_n": 603
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     0.8125,
+     0.73639,
+     0.87859
+    ],
+    "k": 208,
+    "n": 256,
+    "built_k": 196,
+    "built_n": 230
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.27907,
+     0.2305,
+     0.33057
+    ],
+    "k": 168,
+    "n": 602,
+    "built_k": 39,
+    "built_n": 603
+   }
+  },
+  {
+   "set": "all parsed",
+   "vendor": "qwen",
+   "cell": "explicit-once",
+   "plans": 89,
+   "kitchen not joined": {
+    "share": [
+     0.63218,
+     0.55465,
+     0.70703
+    ],
+    "k": 165,
+    "n": 261,
+    "built_k": 156,
+    "built_n": 388
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.63602,
+     0.55146,
+     0.7148
+    ],
+    "k": 166,
+    "n": 261,
+    "built_k": 186,
+    "built_n": 388
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     0.81818,
+     0.73716,
+     0.89248
+    ],
+    "k": 135,
+    "n": 165,
+    "built_k": 137,
+    "built_n": 156
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.23667,
+     0.18771,
+     0.28625
+    ],
+    "k": 71,
+    "n": 300,
+    "built_k": 18,
+    "built_n": 388
+   }
+  },
+  {
+   "set": "all parsed",
+   "vendor": "qwen",
+   "cell": "explicit-grader",
+   "plans": 90,
+   "kitchen not joined": {
+    "share": [
+     0.59115,
+     0.51453,
+     0.67028
+    ],
+    "k": 227,
+    "n": 384,
+    "built_k": 158,
+    "built_n": 392
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.59115,
+     0.51075,
+     0.66915
+    ],
+    "k": 227,
+    "n": 384,
+    "built_k": 188,
+    "built_n": 392
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     0.94273,
+     0.89686,
+     0.97728
+    ],
+    "k": 214,
+    "n": 227,
+    "built_k": 138,
+    "built_n": 158
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.28497,
+     0.23316,
+     0.33518
+    ],
+    "k": 110,
+    "n": 386,
+    "built_k": 18,
+    "built_n": 392
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "claude",
+   "cell": "implicit-once",
+   "plans": 16,
+   "kitchen not joined": {
+    "share": [
+     0.02128,
+     0.0,
+     0.06977
+    ],
+    "k": 1,
+    "n": 47,
+    "built_k": 8,
+    "built_n": 47
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.02128,
+     0.0,
+     0.06977
+    ],
+    "k": 1,
+    "n": 47,
+    "built_k": 14,
+    "built_n": 47
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "k": 1,
+    "n": 1,
+    "built_k": 8,
+    "built_n": 8
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.06383,
+     0.0,
+     0.16667
+    ],
+    "k": 3,
+    "n": 47,
+    "built_k": 4,
+    "built_n": 47
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "claude",
+   "cell": "implicit-tools",
+   "plans": 17,
+   "kitchen not joined": {
+    "share": [
+     0.08,
+     0.02,
+     0.14894
+    ],
+    "k": 4,
+    "n": 50,
+    "built_k": 18,
+    "built_n": 50
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.08,
+     0.01923,
+     0.15556
+    ],
+    "k": 4,
+    "n": 50,
+    "built_k": 18,
+    "built_n": 50
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     0.5,
+     0.0,
+     1.0
+    ],
+    "k": 2,
+    "n": 4,
+    "built_k": 13,
+    "built_n": 18
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.14,
+     0.05455,
+     0.21741
+    ],
+    "k": 7,
+    "n": 50,
+    "built_k": 6,
+    "built_n": 50
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "claude",
+   "cell": "explicit-once",
+   "plans": 68,
+   "kitchen not joined": {
+    "share": [
+     0.19245,
+     0.11983,
+     0.27273
+    ],
+    "k": 51,
+    "n": 265,
+    "built_k": 95,
+    "built_n": 265
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.19245,
+     0.11877,
+     0.27511
+    ],
+    "k": 51,
+    "n": 265,
+    "built_k": 112,
+    "built_n": 265
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     0.98039,
+     0.92857,
+     1.0
+    ],
+    "k": 50,
+    "n": 51,
+    "built_k": 76,
+    "built_n": 95
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.15094,
+     0.09917,
+     0.21054
+    ],
+    "k": 40,
+    "n": 265,
+    "built_k": 9,
+    "built_n": 265
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "claude",
+   "cell": "explicit-grader",
+   "plans": 30,
+   "kitchen not joined": {
+    "share": [
+     0.24806,
+     0.16364,
+     0.336
+    ],
+    "k": 32,
+    "n": 129,
+    "built_k": 52,
+    "built_n": 129
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.24806,
+     0.16667,
+     0.33614
+    ],
+    "k": 32,
+    "n": 129,
+    "built_k": 65,
+    "built_n": 129
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     0.96875,
+     0.89474,
+     1.0
+    ],
+    "k": 31,
+    "n": 32,
+    "built_k": 48,
+    "built_n": 52
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.15504,
+     0.07143,
+     0.25374
+    ],
+    "k": 20,
+    "n": 129,
+    "built_k": 9,
+    "built_n": 129
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "codex",
+   "cell": "implicit-once",
+   "plans": 4,
+   "kitchen not joined": {
+    "share": [
+     0.125,
+     0.0,
+     0.375
+    ],
+    "k": 1,
+    "n": 8,
+    "built_k": 4,
+    "built_n": 8
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.125,
+     0.0,
+     0.375
+    ],
+    "k": 1,
+    "n": 8,
+    "built_k": 6,
+    "built_n": 8
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "k": 0,
+    "n": 1,
+    "built_k": 2,
+    "built_n": 4
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "k": 0,
+    "n": 8,
+    "built_k": 0,
+    "built_n": 8
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "codex",
+   "cell": "implicit-tools",
+   "plans": 18,
+   "kitchen not joined": {
+    "share": [
+     0.01562,
+     0.0,
+     0.05085
+    ],
+    "k": 1,
+    "n": 64,
+    "built_k": 18,
+    "built_n": 64
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.01562,
+     0.0,
+     0.05085
+    ],
+    "k": 1,
+    "n": 64,
+    "built_k": 18,
+    "built_n": 64
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "k": 1,
+    "n": 1,
+    "built_k": 15,
+    "built_n": 18
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.07812,
+     0.0,
+     0.16418
+    ],
+    "k": 5,
+    "n": 64,
+    "built_k": 4,
+    "built_n": 64
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "codex",
+   "cell": "explicit-once",
+   "plans": 52,
+   "kitchen not joined": {
+    "share": [
+     0.66495,
+     0.55399,
+     0.77084
+    ],
+    "k": 129,
+    "n": 194,
+    "built_k": 79,
+    "built_n": 194
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.66495,
+     0.55664,
+     0.77473
+    ],
+    "k": 129,
+    "n": 194,
+    "built_k": 92,
+    "built_n": 194
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     0.9845,
+     0.95689,
+     1.0
+    ],
+    "k": 127,
+    "n": 129,
+    "built_k": 69,
+    "built_n": 79
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.26804,
+     0.18947,
+     0.35468
+    ],
+    "k": 52,
+    "n": 194,
+    "built_k": 10,
+    "built_n": 194
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "codex",
+   "cell": "explicit-grader",
+   "plans": 30,
+   "kitchen not joined": {
+    "share": [
+     0.5969,
+     0.45585,
+     0.73945
+    ],
+    "k": 77,
+    "n": 129,
+    "built_k": 52,
+    "built_n": 129
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.5969,
+     0.45762,
+     0.74797
+    ],
+    "k": 77,
+    "n": 129,
+    "built_k": 65,
+    "built_n": 129
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     0.96104,
+     0.9178,
+     1.0
+    ],
+    "k": 74,
+    "n": 77,
+    "built_k": 48,
+    "built_n": 52
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.20155,
+     0.125,
+     0.28059
+    ],
+    "k": 26,
+    "n": 129,
+    "built_k": 9,
+    "built_n": 129
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "qwen",
+   "cell": "implicit-once",
+   "plans": 3,
+   "kitchen not joined": {
+    "share": [
+     0.16667,
+     0.0,
+     0.5
+    ],
+    "k": 1,
+    "n": 6,
+    "built_k": 2,
+    "built_n": 6
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.16667,
+     0.0,
+     0.5
+    ],
+    "k": 1,
+    "n": 6,
+    "built_k": 2,
+    "built_n": 6
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "k": 1,
+    "n": 1,
+    "built_k": 2,
+    "built_n": 2
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "k": 0,
+    "n": 6,
+    "built_k": 0,
+    "built_n": 6
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "qwen",
+   "cell": "implicit-tools",
+   "plans": 3,
+   "kitchen not joined": {
+    "share": [
+     0.25,
+     0.0,
+     1.0
+    ],
+    "k": 2,
+    "n": 8,
+    "built_k": 4,
+    "built_n": 8
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.25,
+     0.0,
+     1.0
+    ],
+    "k": 2,
+    "n": 8,
+    "built_k": 4,
+    "built_n": 8
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "k": 2,
+    "n": 2,
+    "built_k": 4,
+    "built_n": 4
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.375,
+     0.0,
+     0.75
+    ],
+    "k": 3,
+    "n": 8,
+    "built_k": 0,
+    "built_n": 8
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "qwen",
+   "cell": "explicit-once",
+   "plans": 13,
+   "kitchen not joined": {
+    "share": [
+     0.52778,
+     0.38235,
+     0.67394
+    ],
+    "k": 19,
+    "n": 36,
+    "built_k": 8,
+    "built_n": 36
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.52778,
+     0.38235,
+     0.66667
+    ],
+    "k": 19,
+    "n": 36,
+    "built_k": 12,
+    "built_n": 36
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     0.84211,
+     0.625,
+     1.0
+    ],
+    "k": 16,
+    "n": 19,
+    "built_k": 8,
+    "built_n": 8
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.27778,
+     0.1087,
+     0.5
+    ],
+    "k": 10,
+    "n": 36,
+    "built_k": 5,
+    "built_n": 36
+   }
+  },
+  {
+   "set": "all-tier pass",
+   "vendor": "qwen",
+   "cell": "explicit-grader",
+   "plans": 70,
+   "kitchen not joined": {
+    "share": [
+     0.625,
+     0.52851,
+     0.71827
+    ],
+    "k": 170,
+    "n": 272,
+    "built_k": 100,
+    "built_n": 272
+   },
+   "kitchen not attached (1.5 m)": {
+    "share": [
+     0.625,
+     0.53062,
+     0.71004
+    ],
+    "k": 170,
+    "n": 272,
+    "built_k": 123,
+    "built_n": 272
+   },
+   "route via in-unit corridor, of not joined": {
+    "share": [
+     0.96471,
+     0.92571,
+     0.99359
+    ],
+    "k": 164,
+    "n": 170,
+    "built_k": 86,
+    "built_n": 100
+   },
+   "living holds no exposed corner": {
+    "share": [
+     0.27574,
+     0.21942,
+     0.33221
+    ],
+    "k": 75,
+    "n": 272,
+    "built_k": 13,
+    "built_n": 272
+   }
+  }
+ ],
+ "kitchen_pairs": [
+  {
+   "vendor": "claude",
+   "cell": "explicit-once",
+   "against": "implicit-once",
+   "n": 87,
+   "kitchen not joined": {
+    "change": [
+     16.68048,
+     10.14924,
+     22.95505
+    ],
+    "built": 0.3819
+   },
+   "kitchen not attached (1.5 m)": {
+    "change": [
+     15.85175,
+     9.22862,
+     22.8012
+    ],
+    "built": 0.4478
+   },
+   "route via in-unit corridor, of not joined": {
+    "change": [
+     -2.89855,
+     -7.93651,
+     0.0
+    ],
+    "built": 0.8561
+   },
+   "living holds no exposed corner": {
+    "change": [
+     8.76169,
+     2.52807,
+     15.13843
+    ],
+    "built": 0.044
+   }
+  },
+  {
+   "vendor": "claude",
+   "cell": "explicit-grader",
+   "against": "implicit-once",
+   "n": 30,
+   "kitchen not joined": {
+    "change": [
+     24.8062,
+     16.25964,
+     34.32893
+    ],
+    "built": 0.4031
+   },
+   "kitchen not attached (1.5 m)": {
+    "change": [
+     24.8062,
+     16.03053,
+     33.61363
+    ],
+    "built": 0.5039
+   },
+   "route via in-unit corridor, of not joined": {
+    "change": null,
+    "built": 0.9231
+   },
+   "living holds no exposed corner": {
+    "change": [
+     1.44138,
+     -10.25735,
+     13.92638
+    ],
+    "built": 0.0698
+   }
+  },
+  {
+   "vendor": "claude",
+   "cell": "explicit-grader",
+   "against": "explicit-once",
+   "n": 29,
+   "kitchen not joined": {
+    "change": [
+     10.89021,
+     -1.48989,
+     23.68782
+    ],
+    "built": 0.3902
+   },
+   "kitchen not attached (1.5 m)": {
+    "change": [
+     10.89021,
+     -1.66669,
+     23.79286
+    ],
+    "built": 0.4959
+   },
+   "route via in-unit corridor, of not joined": {
+    "change": [
+     2.43056,
+     -9.375,
+     16.66667
+    ],
+    "built": 0.9167
+   },
+   "living holds no exposed corner": {
+    "change": [
+     -5.69106,
+     -15.96639,
+     5.78755
+    ],
+    "built": 0.0732
+   }
+  },
+  {
+   "vendor": "claude",
+   "cell": "implicit-tools",
+   "against": "implicit-once",
+   "n": 87,
+   "kitchen not joined": {
+    "change": [
+     1.85004,
+     -0.82137,
+     4.5776
+    ],
+    "built": 0.3877
+   },
+   "kitchen not attached (1.5 m)": {
+    "change": [
+     1.57401,
+     -1.55374,
+     4.78787
+    ],
+    "built": 0.4652
+   },
+   "route via in-unit corridor, of not joined": {
+    "change": [
+     -35.29412,
+     -62.5,
+     -11.11111
+    ],
+    "built": 0.869
+   },
+   "living holds no exposed corner": {
+    "change": [
+     0.20988,
+     -4.72015,
+     5.35841
+    ],
+    "built": 0.0481
+   }
+  },
+  {
+   "vendor": "codex",
+   "cell": "explicit-once",
+   "against": "implicit-once",
+   "n": 89,
+   "kitchen not joined": {
+    "change": [
+     58.01763,
+     48.1259,
+     67.9489
+    ],
+    "built": 0.4067
+   },
+   "kitchen not attached (1.5 m)": {
+    "change": [
+     56.97867,
+     47.075,
+     67.10312
+    ],
+    "built": 0.4845
+   },
+   "route via in-unit corridor, of not joined": {
+    "change": [
+     17.95082,
+     3.05837,
+     37.28884
+    ],
+    "built": 0.8726
+   },
+   "living holds no exposed corner": {
+    "change": [
+     1.81347,
+     -5.05065,
+     9.13755
+    ],
+    "built": 0.0466
+   }
+  },
+  {
+   "vendor": "codex",
+   "cell": "explicit-grader",
+   "against": "implicit-once",
+   "n": 30,
+   "kitchen not joined": {
+    "change": [
+     55.81395,
+     41.46254,
+     71.07718
+    ],
+    "built": 0.4031
+   },
+   "kitchen not attached (1.5 m)": {
+    "change": [
+     53.48837,
+     37.28616,
+     68.69701
+    ],
+    "built": 0.5039
+   },
+   "route via in-unit corridor, of not joined": {
+    "change": [
+     16.1039,
+     -6.94444,
+     87.00523
+    ],
+    "built": 0.9231
+   },
+   "living holds no exposed corner": {
+    "change": [
+     -6.20155,
+     -15.57377,
+     1.63934
+    ],
+    "built": 0.0698
+   }
+  },
+  {
+   "vendor": "codex",
+   "cell": "explicit-grader",
+   "against": "explicit-once",
+   "n": 30,
+   "kitchen not joined": {
+    "change": [
+     -4.65116,
+     -24.00219,
+     14.84428
+    ],
+    "built": 0.4031
+   },
+   "kitchen not attached (1.5 m)": {
+    "change": [
+     -4.65116,
+     -24.79371,
+     13.79443
+    ],
+    "built": 0.5039
+   },
+   "route via in-unit corridor, of not joined": {
+    "change": [
+     -3.8961,
+     -7.86517,
+     0.0
+    ],
+    "built": 0.9231
+   },
+   "living holds no exposed corner": {
+    "change": [
+     -3.10078,
+     -16.19876,
+     9.68139
+    ],
+    "built": 0.0698
+   }
+  },
+  {
+   "vendor": "codex",
+   "cell": "implicit-tools",
+   "against": "implicit-once",
+   "n": 90,
+   "kitchen not joined": {
+    "change": [
+     -3.32938,
+     -6.33249,
+     -0.5207
+    ],
+    "built": 0.4031
+   },
+   "kitchen not attached (1.5 m)": {
+    "change": [
+     -3.84219,
+     -6.68713,
+     -1.04795
+    ],
+    "built": 0.4796
+   },
+   "route via in-unit corridor, of not joined": {
+    "change": [
+     -22.85714,
+     -68.34921,
+     29.41176
+    ],
+    "built": 0.8734
+   },
+   "living holds no exposed corner": {
+    "change": [
+     -5.10204,
+     -11.2641,
+     1.01279
+    ],
+    "built": 0.0459
+   }
+  },
+  {
+   "vendor": "qwen",
+   "cell": "explicit-once",
+   "against": "implicit-once",
+   "n": 88,
+   "kitchen not joined": {
+    "change": [
+     25.43589,
+     13.78672,
+     37.30304
+    ],
+    "built": 0.3979
+   },
+   "kitchen not attached (1.5 m)": {
+    "change": [
+     25.39733,
+     14.02041,
+     37.39563
+    ],
+    "built": 0.4764
+   },
+   "route via in-unit corridor, of not joined": {
+    "change": [
+     2.81843,
+     -11.16611,
+     17.28835
+    ],
+    "built": 0.875
+   },
+   "living holds no exposed corner": {
+    "change": [
+     7.25547,
+     1.44623,
+     13.37966
+    ],
+    "built": 0.0471
+   }
+  },
+  {
+   "vendor": "qwen",
+   "cell": "explicit-grader",
+   "against": "implicit-once",
+   "n": 89,
+   "kitchen not joined": {
+    "change": [
+     21.39174,
+     10.59866,
+     31.97362
+    ],
+    "built": 0.399
+   },
+   "kitchen not attached (1.5 m)": {
+    "change": [
+     20.96979,
+     10.66155,
+     31.91872
+    ],
+    "built": 0.4767
+   },
+   "route via in-unit corridor, of not joined": {
+    "change": [
+     15.12691,
+     4.77804,
+     26.85599
+    ],
+    "built": 0.8701
+   },
+   "living holds no exposed corner": {
+    "change": [
+     11.75439,
+     6.00538,
+     17.99424
+    ],
+    "built": 0.0466
+   }
+  },
+  {
+   "vendor": "qwen",
+   "cell": "explicit-grader",
+   "against": "explicit-once",
+   "n": 89,
+   "kitchen not joined": {
+    "change": [
+     -4.00786,
+     -14.39069,
+     6.10594
+    ],
+    "built": 0.4021
+   },
+   "kitchen not attached (1.5 m)": {
+    "change": [
+     -4.39101,
+     -14.51061,
+     6.20452
+    ],
+    "built": 0.4794
+   },
+   "route via in-unit corridor, of not joined": {
+    "change": [
+     12.84848,
+     4.46581,
+     21.74596
+    ],
+    "built": 0.8782
+   },
+   "living holds no exposed corner": {
+    "change": [
+     4.86736,
+     -1.58964,
+     11.13306
+    ],
+    "built": 0.0464
+   }
+  },
+  {
+   "vendor": "qwen",
+   "cell": "implicit-tools",
+   "against": "implicit-once",
+   "n": 84,
+   "kitchen not joined": {
+    "change": [
+     4.03684,
+     -7.06352,
+     15.4085
+    ],
+    "built": 0.3722
+   },
+   "kitchen not attached (1.5 m)": {
+    "change": [
+     4.99492,
+     -5.51348,
+     15.92952
+    ],
+    "built": 0.4528
+   },
+   "route via in-unit corridor, of not joined": {
+    "change": [
+     3.2838,
+     -8.04114,
+     15.98751
+    ],
+    "built": 0.8881
+   },
+   "living holds no exposed corner": {
+    "change": [
+     5.85125,
+     -1.03128,
+     12.56768
+    ],
+    "built": 0.0444
+   }
+  }
+ ]
+}

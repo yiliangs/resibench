@@ -1,0 +1,6 @@
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at hallway end", "preference_verdict": "FAIL at circulation", "chars": 8236}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at hallway end", "preference_verdict": "FAIL at circulation", "chars": 8236}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at hallway end", "preference_verdict": "PASS", "chars": 8476}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at hallway end", "preference_verdict": "PASS", "chars": 8476}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at hallway end", "preference_verdict": "PASS", "chars": 8248}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at hallway end", "preference_verdict": "PASS", "chars": 8248}

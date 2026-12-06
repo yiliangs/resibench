@@ -1,0 +1,4 @@
+{"verdict": "FAIL at unit access", "first_failure": "unit access", "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 7675}
+{"verdict": "FAIL at corridor width", "first_failure": "corridor width", "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 7677}
+{"verdict": "FAIL at corridor width", "first_failure": "corridor width", "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 7677}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 7677}

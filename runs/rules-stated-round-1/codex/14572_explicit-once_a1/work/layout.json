@@ -1,0 +1,119 @@
+{
+  "facade": 0.42,
+  "walls": [
+    {"path": [[0.92, 9.03], [24.96, 10.74]], "thickness": 0.26},
+    {"path": [[15.09, 1.33], [14.48, 9.99]], "thickness": 0.26},
+    {"path": [[6.50, 9.43], [5.79, 19.40]], "thickness": 0.26},
+    {"path": [[19.36, 10.34], [18.65, 20.32]], "thickness": 0.26},
+    {"path": [[6.14, 14.47], [19.01, 15.39]], "thickness": 0.26},
+    {"path": [[14.25, 14.62], [14.22, 15.05]], "thickness": 0.16},
+
+    {"path": [[0.71, 12.03], [6.28, 12.43]], "thickness": 0.14},
+    {"path": [[0.46, 15.52], [6.04, 15.92]], "thickness": 0.14},
+    {"path": [[4.66, 12.31], [4.41, 15.80]], "thickness": 0.12},
+    {"path": [[0.56, 14.06], [4.51, 14.34]], "thickness": 0.12},
+
+    {"path": [[19.15, 13.34], [24.75, 13.74]], "thickness": 0.14},
+    {"path": [[18.90, 16.83], [24.50, 17.23]], "thickness": 0.14},
+    {"path": [[20.78, 13.46], [20.53, 16.95]], "thickness": 0.12},
+    {"path": [[20.63, 15.48], [24.60, 15.77]], "thickness": 0.12},
+
+    {"path": [[14.76, 6.01], [25.24, 6.76]], "thickness": 0.14},
+    {"path": [[18.21, 1.56], [17.87, 6.23]], "thickness": 0.12},
+    {"path": [[21.25, 1.77], [20.91, 6.45]], "thickness": 0.12},
+    {"path": [[16.92, 10.17], [17.10, 7.68], [25.14, 8.26]], "thickness": 0.12},
+    {"path": [[20.14, 7.90], [19.96, 10.38]], "thickness": 0.12},
+    {"path": [[23.53, 8.14], [23.35, 10.63]], "thickness": 0.12},
+
+    {"path": [[5.95, 17.15], [18.82, 18.06]], "thickness": 0.14},
+    {"path": [[9.94, 17.43], [9.65, 21.48]], "thickness": 0.12},
+    {"path": [[14.63, 17.76], [14.34, 21.81]], "thickness": 0.12},
+    {"path": [[8.58, 14.65], [8.39, 17.32]], "thickness": 0.12},
+    {"path": [[16.31, 15.20], [16.12, 17.87]], "thickness": 0.12},
+
+    {"path": [[1.21, 4.95], [14.77, 5.91]], "thickness": 0.14},
+    {"path": [[5.92, 0.68], [5.59, 5.26]], "thickness": 0.12},
+    {"path": [[9.11, 0.91], [8.78, 5.49]], "thickness": 0.12},
+    {"path": [[4.26, 5.17], [3.97, 9.25]], "thickness": 0.12},
+    {"path": [[4.16, 6.58], [10.18, 7.01], [9.99, 9.67]], "thickness": 0.12},
+    {"path": [[7.10, 6.79], [6.91, 9.45]], "thickness": 0.12},
+    {"path": [[11.48, 9.78], [11.67, 7.12], [14.67, 7.33]], "thickness": 0.12}
+  ],
+  "labels": [
+    {"at": [8.57, 13.34], "type": "corridor"},
+    {"at": [17.76, 13.90], "type": "corridor"},
+
+    {"at": [3.20, 10.65], "type": "bedroom", "unit": 0},
+    {"at": [2.73, 17.24], "type": "living", "unit": 0},
+    {"at": [3.02, 13.15], "type": "kitchen", "unit": 0},
+    {"at": [2.90, 14.94], "type": "bathroom", "unit": 0},
+    {"at": [5.33, 13.91], "type": "corridor", "unit": 0},
+
+    {"at": [22.90, 12.06], "type": "bedroom", "unit": 1},
+    {"at": [22.43, 18.64], "type": "living", "unit": 1},
+    {"at": [22.72, 14.55], "type": "kitchen", "unit": 1},
+    {"at": [22.60, 16.35], "type": "bathroom", "unit": 1},
+    {"at": [19.89, 14.95], "type": "corridor", "unit": 1},
+
+    {"at": [16.47, 3.88], "type": "bedroom", "unit": 2},
+    {"at": [19.46, 4.09], "type": "bedroom", "unit": 2},
+    {"at": [23.05, 4.35], "type": "living", "unit": 2},
+    {"at": [21.80, 9.17], "type": "kitchen", "unit": 2},
+    {"at": [18.51, 8.94], "type": "bathroom", "unit": 2},
+    {"at": [15.73, 8.64], "type": "corridor", "unit": 2},
+    {"at": [24.10, 9.33], "type": "storeroom", "unit": 2},
+
+    {"at": [8.06, 19.17], "type": "bedroom", "unit": 3},
+    {"at": [16.66, 19.48], "type": "bedroom", "unit": 3},
+    {"at": [12.04, 19.55], "type": "living", "unit": 3},
+    {"at": [7.29, 15.96], "type": "kitchen", "unit": 3},
+    {"at": [17.36, 16.67], "type": "bathroom", "unit": 3},
+    {"at": [12.37, 16.37], "type": "corridor", "unit": 3},
+
+    {"at": [3.50, 2.96], "type": "bedroom", "unit": 4},
+    {"at": [7.29, 3.23], "type": "bedroom", "unit": 4},
+    {"at": [2.60, 7.10], "type": "bedroom", "unit": 4},
+    {"at": [11.88, 3.55], "type": "living", "unit": 4},
+    {"at": [13.03, 8.50], "type": "kitchen", "unit": 4},
+    {"at": [5.55, 7.96], "type": "bathroom", "unit": 4},
+    {"at": [8.54, 8.18], "type": "bathroom", "unit": 4},
+    {"at": [10.84, 8.29], "type": "corridor", "unit": 4}
+  ],
+  "doors": [
+    {"at": [6.21, 13.49], "width": 1.00, "kind": "entrance"},
+    {"at": [5.46, 12.37], "width": 0.90, "kind": "room"},
+    {"at": [5.21, 15.86], "width": 0.90, "kind": "room"},
+    {"at": [4.59, 13.32], "width": 0.90, "kind": "room"},
+    {"at": [4.46, 15.02], "width": 0.90, "kind": "room"},
+
+    {"at": [19.08, 14.41], "width": 1.00, "kind": "entrance"},
+    {"at": [20.00, 13.40], "width": 0.90, "kind": "room"},
+    {"at": [19.75, 16.89], "width": 0.90, "kind": "room"},
+    {"at": [20.71, 14.47], "width": 0.90, "kind": "room"},
+    {"at": [20.58, 16.17], "width": 0.90, "kind": "room"},
+
+    {"at": [15.74, 10.08], "width": 1.00, "kind": "entrance"},
+    {"at": [16.11, 6.11], "width": 0.90, "kind": "room"},
+    {"at": [19.30, 6.34], "width": 0.90, "kind": "room"},
+    {"at": [22.64, 6.57], "width": 0.90, "kind": "room"},
+    {"at": [21.87, 8.02], "width": 0.90, "kind": "room"},
+    {"at": [17.03, 8.68], "width": 0.90, "kind": "room"},
+    {"at": [24.22, 8.19], "width": 0.90, "kind": "room"},
+
+    {"at": [9.70, 14.73], "width": 1.00, "kind": "entrance"},
+    {"at": [9.22, 17.38], "width": 0.90, "kind": "room"},
+    {"at": [15.39, 17.82], "width": 0.90, "kind": "room"},
+    {"at": [12.28, 17.60], "width": 0.90, "kind": "room"},
+    {"at": [8.48, 16.08], "width": 0.90, "kind": "room"},
+    {"at": [16.21, 16.63], "width": 0.90, "kind": "room"},
+
+    {"at": [10.74, 9.73], "width": 1.00, "kind": "entrance"},
+    {"at": [4.93, 5.21], "width": 0.90, "kind": "room"},
+    {"at": [7.14, 5.37], "width": 0.90, "kind": "room"},
+    {"at": [4.21, 5.89], "width": 0.90, "kind": "room"},
+    {"at": [11.25, 5.66], "width": 0.90, "kind": "room"},
+    {"at": [13.18, 7.22], "width": 0.90, "kind": "room"},
+    {"at": [5.67, 6.69], "width": 0.90, "kind": "room"},
+    {"at": [10.09, 8.25], "width": 0.90, "kind": "room"}
+  ]
+}

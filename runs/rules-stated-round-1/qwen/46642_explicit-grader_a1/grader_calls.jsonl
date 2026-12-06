@@ -1,0 +1,4 @@
+{"verdict": "FAIL at programme", "first_failure": "programme", "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 7620}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "PASS", "preference_verdict": "FAIL at circulation", "chars": 7672}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "PASS", "preference_verdict": "FAIL at circulation", "chars": 7672}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "chars": 7677}

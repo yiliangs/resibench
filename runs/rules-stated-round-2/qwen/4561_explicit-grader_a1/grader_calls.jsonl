@@ -1,0 +1,5 @@
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "FAIL at corridor.ends", "preference_verdict": "FAIL at access.no_room_as_passage", "architect_verdict": "FAIL at arch.circulation", "chars": 7056}
+{"verdict": "FAIL at corridor width", "first_failure": "corridor width", "practice_verdict": "FAIL at corridor.ends", "preference_verdict": "FAIL at corridor.width", "architect_verdict": "FAIL at arch.circulation", "chars": 7056}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "FAIL at corridor.ends", "preference_verdict": "FAIL at corridor.width", "architect_verdict": "FAIL at arch.circulation", "chars": 6811}
+{"verdict": "FAIL at demising", "first_failure": "demising", "practice_verdict": "PASS", "preference_verdict": "FAIL at access.no_room_as_passage", "architect_verdict": "FAIL at arch.circulation", "chars": 7115}
+{"verdict": "PASS", "first_failure": null, "practice_verdict": "PASS", "preference_verdict": "PASS", "architect_verdict": "PASS", "chars": 7115}

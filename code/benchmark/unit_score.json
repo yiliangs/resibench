@@ -1,0 +1,194 @@
+{
+ "title": "Architects' unit score: the graded definition of 2026-11-30 with the two corrections of 2026-12-01",
+ "date": "2026-12-03",
+ "record": ["records/benchmark-studies/architect-score-graded-definition-2026-11-30.md", "records/benchmark-studies/architect-score-graded-definition-correction-2026-11-30.md", "records/benchmark-studies/architect-score-corrections-2026-12-01.md"],
+ "readings": {
+  "at_least": "bands is a list of [bound, step] from the highest bound down; the first bound the value reaches (value >= bound) gives the step, else the step named by otherwise",
+  "up_to": "bounds b0 < b1 < ... < bn and steps s1 ... sn: none up to b0 inclusive, s1 above b0 up to b1 inclusive, and so on, the last step sn from bn inclusive",
+  "under": "bands is a list of [bound, step]; the first bound the value is under (value < bound) gives the least step of the room, else no change",
+  "tolerance": 1e-09,
+  "rounding": "every measured number is rounded to 3 decimals before a band reads it; unit scores are reported to 4 decimals",
+  "digits": 3,
+  "score_digits": 4,
+  "basis": "agent judgment, 2026-11-30: the readings restate the inclusive and exclusive bounds of the specification so that every band is applied by one function"
+ },
+ "measurement": {
+  "arm_clean_m": 0.03,
+  "port_share": 0.5,
+  "path_cap": 12,
+  "view_reach_m": 0.2,
+  "text": "arm_clean_m: an arm outside the inscribed rectangle is opened and closed by this width before it is read; port_share: a door or opening belongs to the arm when at least this share of it lies within archshape.PORT_IN of it; path_cap: at most this many shortest paths are listed between a kitchen, dining and living pair; view_reach_m: the two test points beside the entrance door lie this far beyond half its depth",
+  "basis": "carried unchanged from measure.py of the graded definition of 2026-11-30 (agent judgment of that day: reading tolerances of the measurement, not limits)"
+ },
+ "ladder": {
+  "steps": [
+   {"step": "none", "points": 0, "basis": "no cut"},
+   {"step": "slight", "points": 1, "basis": "the first author's words of 2026-11-30 ('if a room is slightly L but the main shape is intact, then that is a minor cut'); the point value is agent judgment, the unit of the ladder"},
+   {"step": "clear", "points": 2, "basis": "agent judgment, 2026-11-30: a step between his minor and solid cuts; his notes of the same day use 'moderate' for it"},
+   {"step": "solid", "points": 4, "basis": "the first author's words of 2026-11-30 ('this is a solid cut but won't cut it to death'); 4 rather than 3 is agent judgment, since the variant solid = 3 ranked the rated units no better (Spearman 0.743 against 0.746, second version, 2026-11-30)"},
+   {"step": "death", "points": 0, "disqualifies": true, "basis": "the first author's words of 2026-11-30 ('if the L is severe, then that becomes a deal breaker'; 'living-bedroom-kitchen, this is a death sentence')"}
+  ],
+  "extra": {"step": "extra", "basis": "the cut of further main rooms of the shape family carries its own point count (see shape.further_rooms)"},
+  "constant": {"value": 11, "basis": "agent judgment, 2026-11-30: near the least-squares value 10.6 on the 93 rated units (10.0 to 11.4 with one floor left out); at 11 one solid cut alone stays below 7 and four slight cuts stay above 7"},
+  "floor": {"value": 1, "basis": "the floor of the 1 to 10 scale on which the first author rated the units (2026-11-29 and 2026-11-30)"},
+  "top": {"value": 10, "basis": "the top of the same scale"},
+  "formula": {"text": "score = floor + (top - floor) * product over the non-death cuts of (1 - points / constant); the cuts are applied largest first, each taking points / constant of what is left above the floor", "basis": "the first author asked on 2026-11-30 for a formula in which a few small faults cannot drive a unit to the floor; the form is that of the combined ratings table of 38 CFR 4.25 and of the CVSS v3.1 impact sub-score"},
+  "death_cap": {"value": 3, "basis": "agent judgment, 2026-11-30: a disqualified unit scores at most 3, below every acceptable rating; the variant with a cap of 5 ranked the rated units worse (Spearman 0.732 against 0.746, second version)"},
+  "plan": {"text": "a plan is disqualified when one of its units is; plan score = mean of its unit scores, the lowest unit score reported beside it", "basis": "kept from the first definition of 2026-11-30 (agent judgment: a mean alone would hide one failed unit among good ones)"}
+ },
+ "shape": {
+  "quantity": "d = 1 - inscribed share (area of the largest inscribed rectangle over the room's area)",
+  "rooms": {
+   "bedroom": {"reading": "at_least", "bands": [[0.40, "death"], [0.30, "solid"], [0.20, "clear"], [0.10, "slight"]], "otherwise": "none", "basis": "the first author's words of 2026-11-30 on slight and severe L rooms; bounds agent judgment from the built rooms: the first band near the 90th to 95th percentile of built bedrooms, death beyond the 99th"},
+   "dining": {"reading": "at_least", "bands": [[0.40, "death"], [0.30, "solid"], [0.20, "clear"], [0.10, "slight"]], "otherwise": "none", "basis": "as the bedroom (agent judgment, 2026-11-30: the 18 built dining rooms are too few for bands of their own)"},
+   "living": {"reading": "at_least", "bands": [[0.50, "death"], [0.42, "solid"], [0.33, "clear"], [0.25, "slight"]], "otherwise": "none", "basis": "the first author's words of 2026-11-30 on slight and severe L rooms; bounds agent judgment: the first band at the 75th percentile of built living rooms, because built living rooms with a dining corner are L by design, death beyond the 99th"},
+   "kitchen": {"reading": "at_least", "bands": [[0.40, "solid"], [0.30, "clear"], [0.20, "slight"]], "otherwise": "none", "basis": "agent judgment from the built kitchens, 2026-11-30: the first band near the 90th to 95th percentile; no death step, since no note calls a kitchen's shape a deal breaker"}
+  },
+  "living_fill": {"quantity": "room area over the area of its minimum rotated rectangle", "reading": "under", "bands": [[0.60, "solid"], [0.75, "clear"]], "basis": "agent judgment, set from the built quantiles and the rated units, 2026-11-30"},
+  "living_pinch": {"step": "solid", "test": "the grader's pinch test (archplan._pinched with the values of arch.living_pinch)", "basis": "agent judgment, set from the built quantiles and the rated units, 2026-11-30"},
+  "passage_relief": {"min_ports": 1, "min_width_m": 0.90, "max_share": 0.20, "steps_milder": 1, "basis": "the first author's statement of 2026-11-29 that an L is acceptable when the arm is small and works as a passage; the three thresholds are agent judgment, 2026-11-30"},
+  "narrow_floor": {"step": "solid", "basis": "agent judgment, 2026-11-30: a narrow piece in a main room is at least a solid cut, worse when the narrow-width ladder says so (his note of 2026-11-30: 'the tiny sleeve is a deal breaker to me')"},
+  "further_rooms": {"min_step": "clear", "points_each": 1, "max_points": 2, "basis": "agent judgment, 2026-11-30: a second or third ill-shaped main room adds to the unit's cut, bounded so that shape alone cannot dominate the score"}
+ },
+ "narrow_width": {"quantity": "narrowest width in m of a narrow piece (diameter of the largest inscribed disc)", "reading": "at_least", "bands": [[0.80, "slight"], [0.60, "clear"], [0.45, "solid"]], "otherwise": "death", "basis": "the first author's note of 2026-11-30 ('the tiny sleeve is a deal breaker to me'); bounds agent judgment, the death step set beyond the range of the built units"},
+ "narrow_other_rooms": {"types": ["corridor", "bathroom", "storeroom"], "once_per_unit": "the narrowest", "basis": "agent judgment, 2026-11-30: a narrow piece outside the main rooms is read on the narrow-width ladder alone, once per unit"},
+ "connectivity": {
+  "through": [
+   {"through": "bedroom", "reached": ["bathroom", "storeroom", "balcony"], "step": "none", "basis": "agent judgment, 2026-11-30: a bedroom's own bathroom, store or balcony is reached through it by design"},
+   {"through": "bedroom", "reached": "*", "step": "death", "basis": "the first author's words of 2026-11-30 ('living-bedroom-kitchen, this is a death sentence')"},
+   {"through": "bathroom", "reached": ["balcony"], "step": "none", "basis": "agent judgment, set from the built quantiles and the rated units, 2026-11-30"},
+   {"through": "bathroom", "reached": ["storeroom"], "step": "clear", "basis": "agent judgment, set from the built quantiles and the rated units, 2026-11-30"},
+   {"through": "bathroom", "reached": "*", "step": "death", "basis": "agent judgment, 2026-11-30: a bathroom used as a passage is read as a bedroom used as one"},
+   {"through": "kitchen", "reached": ["living", "bedroom", "bathroom", "corridor"], "step": "death", "basis": "the first author's words of 2026-11-30 ('living-bedroom-kitchen, this is a death sentence') and his note on a unit of the same review ('pass through the kitchen. This disqualifies this plan.')"},
+   {"through": "kitchen", "reached": ["dining"], "step": "solid", "basis": "the first author's words of 2026-11-30 ('if the connectivity map is broken by dining-living-kitchen, this is a solid cut but won't cut it to death')"},
+   {"through": "kitchen", "reached": ["storeroom", "balcony"], "step": "none", "basis": "agent judgment, set from the built quantiles and the rated units, 2026-11-30"},
+   {"through": "dining", "reached": ["living"], "step": "solid", "basis": "the first author's words of 2026-11-30 on dining-living-kitchen (a solid cut, not death)"},
+   {"through": "dining", "reached": ["bedroom", "bathroom"], "step": "death", "basis": "agent judgment, 2026-11-30: a private room reached only through a public room other than the living room is read as one reached through the kitchen"},
+   {"through": "dining", "reached": ["corridor"], "step": "clear", "basis": "agent judgment, set from the built quantiles and the rated units, 2026-11-30"},
+   {"through": "dining", "reached": ["storeroom"], "step": "slight", "basis": "agent judgment, set from the built quantiles and the rated units, 2026-11-30"},
+   {"through": "dining", "reached": ["kitchen"], "step": "none", "basis": "agent judgment, 2026-11-30: a kitchen behind its dining room is the usual arrangement"},
+   {"through": "living", "reached": ["bedroom", "bathroom"], "step": "slight", "basis": "agent judgment, set from the built quantiles and the rated units, 2026-11-30"},
+   {"through": "living", "reached": "*", "step": "none", "basis": "agent judgment, 2026-11-30: the living room is the public room through which the others may be reached"},
+   {"through": "storeroom", "reached": "*", "step": "clear", "basis": "agent judgment, set from the built quantiles and the rated units, 2026-11-30"}
+  ],
+  "through_other_types": {"step": "none", "basis": "agent judgment, 2026-11-30: a type the table does not list as a through room (corridor, balcony) costs nothing here"},
+  "entry": {
+   "rules": {"bedroom": "death", "bathroom": "death", "kitchen": "death", "dining": "solid", "living": "none", "corridor": "none"},
+   "basis": "agent judgment, set from the built quantiles and the rated units, 2026-11-30; the entrance door opening into a private room or the kitchen is read as passing through it"
+  },
+  "pairs": {
+   "kitchen-dining": {"not_joined": "solid", "unless_death_in_family": true, "basis": "the first author's words of 2026-11-30 on dining-living-kitchen (a solid cut, not death)"},
+   "dining-living": {"via_corridor_only": "clear", "via_kitchen": "solid", "otherwise": "none", "basis": "the first author's words of 2026-11-30 on dining-living-kitchen (a solid cut, not death); the milder step through a corridor is agent judgment"},
+   "kitchen-living": {"no_path": "death", "basis": "agent judgment, 2026-11-30: a kitchen that cannot be reached from the living room breaks the unit"}
+  },
+  "statements": [
+   {"statement": "arch.bedroom_entry", "step": "death", "basis": "kept from the first definition of 2026-11-30 (clause basis of 2026-11-27: it fails a plan)"},
+   {"statement": "arch.island", "step": "death", "basis": "kept from the first definition of 2026-11-30 (clause basis: an island is forbidden)"},
+   {"statement": "arch.balcony_access", "step": "clear", "basis": "the first author's note of 2026-11-30 ('kitchen block the way from Living to the balcony ... moderately bad'), fifth version"},
+   {"statement": "arch.kitchen_link", "step": "solid", "basis": "clause basis of 2026-11-28 (a hard failure); the step is agent judgment, 2026-11-30, read as a broken dining-living-kitchen map"}
+  ],
+  "fallback": {"statement": "arch.circulation", "step": "solid", "when": "it fails on the unit and no other cut of the connectivity family is solid or death", "basis": "agent judgment, 2026-11-30: the grader's own circulation test sees routes the typed triples do not, so it stands in when they find nothing as severe"}
+ },
+ "quantities": [
+  {"family": "size", "kind": "living_too_small", "combine": "worse", "parts": [
+    {"source": "sizes.living_over_bedroom", "label": "living over largest bedroom", "reading": "at_least", "bands": [[1.10, "none"], [1.00, "slight"], [0.85, "clear"], [0.60, "solid"]], "otherwise": "death", "basis": "the first author's words of 2026-11-30 ('living room equal to bedroom is a minor to moderate cut, living room is the same size as storage is a deal breaker'); bounds agent judgment, death set beyond the range of the built units"},
+    {"source": "sizes.living_share", "label": "living rooms over net area, low", "reading": "at_least", "bands": [[0.19, "none"], [0.16, "slight"]], "otherwise": "clear", "basis": "the first author's notes of 2026-11-30 ('Living is also too small', 'Pressed the living room too small'); bounds agent judgment, set from the built quantiles and the rated units"}
+  ]},
+  {"family": "size", "kind": "kitchen_too_large", "combine": "worse", "parts": [
+    {"source": "sizes.kitchen_over_living", "label": "largest kitchen over largest living room", "reading": "up_to", "bounds": [0.68, 0.80, 1.00, 1.40], "steps": ["slight", "clear", "solid", "death"], "basis": "the first author's words of 2026-11-30 that intensity matters; none up to 0.68 is the bound of arch.kitchen_size, the further bounds agent judgment, death set beyond the range of the built units"},
+    {"source": "sizes.kitchen_share", "label": "kitchens over net area, high", "reading": "at_least", "bands": [[0.28, "solid"], [0.22, "clear"], [0.18, "slight"]], "otherwise": "none", "basis": "his notes of 2026-11-30 naming kitchens too large; bounds agent judgment, set from the built quantiles and the rated units"}
+  ]},
+  {"family": "size", "kind": "kitchen_too_small", "parts": [
+    {"source": "sizes.kitchen_share", "label": "kitchens over net area, low", "reading": "at_least", "bands": [[0.05, "none"], [0.04, "slight"], [0.025, "clear"]], "otherwise": "solid", "basis": "his notes naming kitchens too small; bounds agent judgment, set from the built quantiles and the rated units, 2026-11-30"}
+  ]},
+  {"family": "size", "kind": "bathroom_share", "parts": [
+    {"source": "notes.bath_total_share", "label": "all bathrooms over net area", "reading": "at_least", "bands": [[0.25, "death"], [0.18, "solid"], [0.14, "clear"], [0.115, "slight"]], "otherwise": "none", "basis": "his notes naming bathrooms too large; bounds agent judgment, set from the built quantiles and the rated units, 2026-11-30, death set beyond the range of the built units"}
+  ]},
+  {"family": "size", "kind": "living_proportion", "parts": [
+    {"source": "sizes.living_long_over_short", "aggregate": "max", "label": "living room, long over short side", "reading": "up_to", "bounds": [2.05, 2.40, 2.80, 3.50], "steps": ["slight", "clear", "solid", "death"], "basis": "none up to 2.05 is the bound of arch.living_proportion; further bounds agent judgment, set from the built quantiles and the rated units, 2026-11-30, death set beyond the range of the built units"}
+  ]},
+  {"family": "size", "kind": "corridor_share", "parts": [
+    {"source": "sizes.corridor_share", "label": "corridors over net area", "reading": "up_to", "bounds": [0.16, 0.20, 0.26, 0.33], "steps": ["slight", "clear", "solid", "death"], "basis": "none up to 0.16 is the bound of arch.corridor_waste; further bounds agent judgment, set from the built quantiles and the rated units, 2026-11-30, death set beyond the range of the built units"}
+  ]},
+  {"family": "size", "kind": "dining_over_living", "parts": [
+    {"source": "notes.dining_over_living", "label": "largest dining room over largest living room", "reading": "at_least", "bands": [[1.10, "death"], [0.85, "solid"], [0.65, "clear"], [0.55, "slight"]], "otherwise": "none", "basis": "the first author's note of 2026-11-30 on a unit at 0.69 ('the dining and kitchen are too large to cut only 0.6'), sixth version; bounds agent judgment"}
+  ]},
+  {"family": "size", "kind": "corridor_mean_width", "parts": [
+    {"source": "notes.corridor_mean_width_m", "label": "corridor area over centre-line length, m", "reading": "at_least", "bands": [[2.30, "clear"], [1.85, "slight"]], "otherwise": "none", "basis": "his notes naming corridors too wide; bounds agent judgment, set from the built quantiles and the rated units, 2026-11-30"}
+  ]}
+ ],
+ "yes_no": [
+  {"family": "notes", "kind": "kitchen_open_living_closed", "source": "notes.kitchen_open_living_closed", "step": "clear", "text": "the kitchen is open 0.80 m or more to a corridor while the living room is open less than 0.80 m to every corridor and joined to one by a door", "basis": "his notes naming no wall between corridor and kitchen; step agent judgment from the ratings of those units, 2026-11-30"},
+  {"family": "notes", "kind": "two_two_none_own", "source": "notes.two_two_none_own", "step": "slight", "text": "2 or more bathrooms and 2 or more bedrooms, and no bathroom joined to exactly one bedroom and nothing else", "basis": "his notes that a bathroom should belong to a bedroom; step agent judgment from the ratings of those units, 2026-11-30"},
+  {"family": "notes", "kind": "view_any_door", "source": "notes.view_door_hits", "min": 1, "step": "slight", "text": "a room door in straight view of the entrance door; replaces the flat cut of arch.entrance_view", "basis": "his decision of 2026-11-29 that a door in view of the entrance is a minor flaw, widened to every door from his notes; agent judgment, 2026-11-30"},
+  {"family": "notes", "kind": "bath_corner", "source": "notes.bath_corner_no_bed", "step": "solid", "text": "a bathroom holds an exposed corner of the unit and no bedroom holds one", "basis": "the first author's note of 2026-11-30 ('bath taking the corner rather than bed, is a major cut'), sixth version"}
+ ],
+ "flat": [
+  {"statement": "arch.bathrooms_side_by_side", "step": "slight", "basis": "clause basis of 2026-11-29 (a small issue); his note of 2026-11-30 ('bath side by side ... minor cuts')"},
+  {"statement": "arch.living_corner", "step": "slight", "basis": "his note of 2026-11-30 ('L not taking the corner is a minor cut')"},
+  {"statement": "arch.corridor_end", "step": "slight", "basis": "his statement of 2026-11-30 ('great except for this failure') on units rated 7 and 8"},
+  {"statement": "arch.corridor_boxy", "step": "slight", "basis": "his statement of 2026-11-30 that corridor efficiency is cosmetic"},
+  {"statement": "arch.corridor_leg", "step": "slight", "basis": "his statement of 2026-11-30 that corridor efficiency is cosmetic"},
+  {"statement": "arch.corridor_unneeded", "step": "slight", "basis": "his statement of 2026-11-30 that corridor efficiency is cosmetic"},
+  {"statement": "arch.kitchen_attached", "step": "slight", "basis": "clause basis of 2026-11-28 (a soft failure)"},
+  {"statement": "arch.bedroom_width", "step": "slight", "basis": "agent judgment, set from the built quantiles and the rated units, 2026-11-30"},
+  {"statement": "arch.bathroom_facade", "step": "slight", "basis": "his statement of 2026-11-30 that a service room on the facade is cosmetic"},
+  {"statement": "arch.storeroom", "step": "slight", "basis": "agent judgment, set from the built quantiles and the rated units, 2026-11-30"},
+  {"statement": "arch.kitchen_proportion", "step": "slight", "basis": "agent judgment, set from the built quantiles and the rated units, 2026-11-30"},
+  {"statement": "arch.bathroom_proportion", "step": "slight", "basis": "clause basis of 2026-11-28 (scored, not failing)"},
+  {"statement": "living.doors", "step": "slight", "basis": "agent judgment, set from the built quantiles and the rated units, 2026-11-30"},
+  {"statement": "arch.balcony_kitchen", "step": "slight", "basis": "agent judgment, set from the built quantiles and the rated units, 2026-11-30"},
+  {"statement": "arch.corridor_facade", "step": "clear", "basis": "clause basis of 2026-11-28 (a corridor can never end at the facade; it costs facade and not only area)"},
+  {"statement": "arch.living_far", "step": "clear", "basis": "agent judgment, set from the built quantiles and the rated units, 2026-11-30"},
+  {"statement": "arch.area_order", "step": "clear", "basis": "agent judgment, set from the built quantiles and the rated units, 2026-11-30"},
+  {"statement": "arch.one_dining", "step": "solid", "basis": "clause basis: only one is allowed; step agent judgment, 2026-11-30"},
+  {"statement": "arch.one_kitchen", "step": "solid", "basis": "clause basis: only one is allowed; step agent judgment, 2026-11-30"},
+  {"statement": "arch.one_living", "step": "solid", "basis": "clause basis: only one is allowed; step agent judgment, 2026-11-30"}
+ ],
+ "no_cost": [
+  {"statement": "arch.room_niche", "read_by": "shape"},
+  {"statement": "arch.facade_niche", "read_by": "shape"},
+  {"statement": "arch.living_fill", "read_by": "shape"},
+  {"statement": "arch.living_pinch", "read_by": "shape"},
+  {"statement": "arch.narrow_piece", "read_by": "shape and narrow_width"},
+  {"statement": "arch.kitchen_size", "read_by": "kitchen_too_large"},
+  {"statement": "arch.kitchen_over_living", "read_by": "kitchen_too_large"},
+  {"statement": "arch.living_size", "read_by": "living_too_small"},
+  {"statement": "arch.living_proportion", "read_by": "living_proportion"},
+  {"statement": "arch.corridor_waste", "read_by": "corridor_share"},
+  {"statement": "arch.circulation", "read_by": "connectivity (but for its fallback)"},
+  {"statement": "arch.dining_only", "read_by": "connectivity"},
+  {"statement": "arch.dining_private", "read_by": "connectivity"},
+  {"statement": "arch.living_access", "read_by": "connectivity"},
+  {"statement": "arch.kitchen_dining", "read_by": "connectivity"},
+  {"statement": "arch.entrance_dining", "read_by": "connectivity"},
+  {"statement": "bedroom.off_corridor", "read_by": "connectivity"},
+  {"statement": "living.bathroom", "read_by": "connectivity"},
+  {"statement": "kitchen.bathroom", "read_by": "connectivity"},
+  {"statement": "arch.entrance_view", "read_by": "view_any_door"}
+ ],
+ "no_cost_basis": "agent judgment, 2026-11-30: each of these statements tests a quantity that a graded cut reads, so a flat cost would count the fault twice",
+ "placement": {"text": "a statement fails on a unit when its by_unit marks that unit as failing; a statement without by_unit fails on the units its detail names ('unit N'), else on every unit of the plan", "basis": "agent judgment, 2026-11-30, as the first definition of the same day, without its check of the text's own unit count"},
+ "corrections": {
+  "programme": {
+   "needed": ["kitchen", "living", "bathroom"],
+   "family": "programme",
+   "kind_prefix": "missing_",
+   "step": "death",
+   "text": "a unit with no room typed exactly kitchen, living or bathroom (the grader's programme rule, benchmark/grade.py check_programme, clause:V2-UNIT-PROGRAMME, without its room-count and net-area parts; a WC is typed bathroom, a dining room is not a living room) takes one death cut per missing type",
+   "basis": "author decision, 2026-12-01 ('no living room, no kitchen, no bath all automatically disqualify'), shown the counts of such units per plan set (architect-score-corrections-2026-12-01.md, Table M)"
+  },
+  "bedroom_door": {
+   "statement": "arch.bedroom_entry",
+   "family": "connectivity",
+   "kind": "bedroom_second_door",
+   "class_step": {"bedroom": "slight", "storeroom shared": "slight", "bathroom shared": "clear", "kitchen": "solid"},
+   "other_step": "solid",
+   "text": "when arch.bedroom_entry fails on a unit, its death cut stays only where a bedroom has no link to a room of grade.PUBLIC_TYPES; otherwise it is replaced by one cut at the worst step of the bedroom's further links the rule does not allow (a link is allowed to a public room, a balcony, or a grade.BED_OWN room reached from that bedroom only), by the room on the other side (class_step, else other_step); a further link whose room pair already carries a through-room cut adds no step",
+   "basis": "author decision, 2026-12-01 ('2nd bedroom door won't be a deal breaker, but cut the score accordingly ... if it connects to something it is not allowed to, cut it harder'; a bedroom entered only through a storeroom stays a deal breaker); the four class steps and the rule against counting one fault twice are agent judgment of 2026-12-01, read from his sentence and two built units he had rated (architect-score-corrections-2026-12-01.md)"
+  }
+ },
+ "dropped": [
+  {"what": "crooked room: a jog is an outline segment longer than 0.03 m and shorter than 0.60 m; bedroom, dining room, kitchen 2 or 3 jogs slight, 4 or more clear; living room 3 or 4 slight, 5 or more clear", "basis": "a trial of the sixth version, 2026-11-30, kept only if it marked the living rooms of the three units his notes call crooked without marking many rooms of units rated 8 or more; it marked none of the three living rooms and marked rooms on many units rated 8 to 10, so it was dropped by its own criterion"}
+ ]
+}
