@@ -16,7 +16,5 @@ authors:
     given-names: Wenzhuo
     affiliation: "Skidmore, Owings & Merrill"
 repository-code: "https://github.com/yiliangs/resibench"
-license:
-  - CC-BY-4.0
-  - MIT
+license: CC-BY-4.0
 abstract: "Runs of three coding agents on a whole-floor residential layout benchmark, in every batch of the paper: one row per run with its verdicts under the freeze-18 grader, and per run the answer, the grade and the files the agent wrote; the grades of the built plan of each floor; the rules of rule sets v1 and v2. The data is released under CC BY 4.0; the code in code/ (the grader, the harness and the number scripts) under the MIT licence."
